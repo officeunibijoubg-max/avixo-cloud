@@ -1,0 +1,364 @@
+<!-- =====================================================================
+     КОЛЕДА · 5 АРАБСКИ ПАРФЮМА × 50 МЛ + ПОДАРЪК ИЗНЕНАДА · 29,90 € — ЛЕНДИНГ
+     Един HTML (code) блок най-отгоре. Префикс xm-.
+     Чекаутът е най-долу на същата страница (отделен елемент) – бутоните плъзгат до него.
+     ===================================================================== -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600;700;800&display=swap');
+#xm, #xm *, #xm *::before, #xm *::after { box-sizing:border-box !important; }
+#xm#xm * { float:none !important; }
+#xm { --pine:#0b3a2c; --pine2:#06271d; --red:#c8102e; --red2:#e3243f; --gold:#d8ac55; --gold2:#f3d58c; --cream:#fff8ee; --ink:#1d1a16; --muted:rgba(29,26,22,.68); display:block !important; width:100% !important; max-width:100% !important; margin:0 !important; padding:0 0 10px !important; overflow:hidden !important; position:relative !important; background:linear-gradient(180deg,#fffaf2,#fff4e4) !important; color:var(--ink) !important; font-family:'Golos Text',Arial,sans-serif !important; line-height:1.55 !important; text-align:center !important; -webkit-font-smoothing:antialiased !important; }
+#xm h1, #xm h2, #xm h3, #xm p, #xm div, #xm section, #xm header, #xm span, #xm a, #xm img, #xm b, #xm i, #xm em, #xm small, #xm strong, #xm details, #xm summary { margin:0 !important; padding:0 !important; border-width:0 !important; border-style:none !important; background:none !important; }
+#xm i, #xm em { font-style:normal !important; }
+#xm img { max-width:100% !important; height:auto !important; display:block !important; }
+#xm .xm-wrap { max-width:760px !important; margin:0 auto !important; padding:0 16px !important; position:relative !important; z-index:2 !important; }
+#xm .xm-sr { position:absolute !important; width:1px !important; height:1px !important; padding:0 !important; margin:-1px !important; overflow:hidden !important; clip:rect(0,0,0,0) !important; white-space:nowrap !important; border:0 !important; }
+#xm h2 { font:800 30px/1.12 'Playfair Display',Georgia,serif !important; color:var(--pine) !important; margin-bottom:8px !important; text-wrap:balance !important; }
+#xm h2 em { color:var(--red) !important; font-style:italic !important; }
+#xm .xm-lead { font-size:15.5px !important; color:var(--muted) !important; max-width:520px !important; margin:0 auto !important; }
+#xm .xm-tag { display:inline-flex !important; align-items:center !important; gap:6px !important; font:600 12.5px/1 'Oswald',sans-serif !important; letter-spacing:2.5px !important; text-transform:uppercase !important; color:var(--red) !important; margin-bottom:10px !important; }
+#xm .xm-tag::before, #xm .xm-tag::after { content:'' !important; width:22px !important; height:1.5px !important; background:var(--gold) !important; }
+
+/* ---------- горна лента ---------- */
+#xm .xm-top { background:var(--red) !important; border-bottom:2px solid var(--gold) !important; overflow:hidden !important; white-space:nowrap !important; padding:8px 0 !important; position:relative !important; z-index:5 !important; }
+#xm .xm-run { display:flex !important; width:max-content !important; align-items:center !important; gap:18px !important; padding-left:18px !important; animation:xmRun 30s linear infinite !important; }
+#xm .xm-run b { font:600 13.5px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; text-transform:uppercase !important; color:#fff !important; }
+#xm .xm-run em { font:600 13.5px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; text-transform:uppercase !important; color:var(--gold2) !important; }
+#xm .xm-run i { font-size:12px !important; line-height:1 !important; }
+@keyframes xmRun { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+/* ---------- бутони ---------- */
+#xm .xm-btnw { margin-top:20px !important; }
+#xm a.xm-cta { position:relative !important; display:block !important; width:100% !important; max-width:480px !important; margin:0 auto !important; padding:17px 14px 15px !important; border-radius:16px !important; overflow:hidden !important; background:linear-gradient(180deg,#ef2c47,#c8102e 55%,#a30c24) !important; color:#fff !important; text-decoration:none !important; text-align:center !important; font:700 20px/1.15 'Oswald',Impact,sans-serif !important; letter-spacing:1.2px !important; text-transform:uppercase !important; white-space:nowrap !important; cursor:pointer !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); animation:xmPulse 2.4s ease-in-out infinite !important; }
+#xm a.xm-cta::after { content:'' !important; position:absolute !important; top:0 !important; left:0 !important; width:30% !important; height:100% !important; background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent) !important; animation:xmShine 3.4s ease-in-out infinite !important; pointer-events:none !important; }
+#xm a.xm-cta small { display:block !important; margin-top:4px !important; font:600 12px/1.2 'Golos Text',sans-serif !important; letter-spacing:.3px !important; text-transform:none !important; color:#ffe7b0 !important; white-space:normal !important; }
+@keyframes xmPulse { 0%,100% { transform:scale(1); box-shadow:0 12px 26px -12px rgba(200,16,46,.75); } 50% { transform:scale(1.022); box-shadow:0 16px 34px -10px rgba(200,16,46,.95); } }
+@keyframes xmShine { 0% { transform:translateX(-120%) skewX(-18deg); } 60%,100% { transform:translateX(380%) skewX(-18deg); } }
+#xm .xm-safe { margin-top:9px !important; font-size:12.5px !important; color:var(--muted) !important; }
+
+/* ---------- първи екран ---------- */
+#xm .xm-hero { position:relative !important; padding:0 0 22px !important; color:#fff !important; overflow:hidden !important; background:radial-gradient(520px 300px at 50% 18%, rgba(216,172,85,.28), transparent 65%), radial-gradient(500px 360px at 0% 100%, rgba(200,16,46,.25), transparent 60%), linear-gradient(180deg,#0e4434,#06271d) !important; }
+#xm .xm-snow { position:absolute !important; inset:0 !important; pointer-events:none !important; z-index:1 !important; opacity:.85; background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 80px 120px,#fff,transparent),radial-gradient(2.5px 2.5px at 150px 60px,#fff,transparent),radial-gradient(1.5px 1.5px at 210px 160px,#fff,transparent),radial-gradient(2px 2px at 260px 20px,#fff,transparent),radial-gradient(1px 1px at 120px 190px,#fff,transparent) !important; background-size:280px 210px !important; animation:xmSnow 14s linear infinite; }
+#xm .xm-snow.xm-s2 { background-size:190px 170px !important; opacity:.5; animation-duration:22s; }
+@keyframes xmSnow { from { background-position:0 0; } to { background-position:40px 210px; } }
+#xm .xm-lights { position:relative !important; z-index:3 !important; display:flex !important; justify-content:space-between !important; padding:0 6px !important; height:26px !important; margin-bottom:4px !important; background:radial-gradient(120% 34px at 50% -12px, transparent 70%, rgba(216,172,85,.75) 71%, transparent 75%) 0 0/72px 26px repeat-x !important; }
+#xm .xm-lights i { width:9px !important; height:13px !important; border-radius:50% 50% 50% 50% / 60% 60% 40% 40% !important; margin-top:11px !important; background:var(--gold2) !important; box-shadow:0 0 10px 2px rgba(243,213,140,.8); animation:xmBlink 1.6s ease-in-out infinite !important; }
+#xm .xm-lights i:nth-child(3n+1) { background:#ff4d63 !important; box-shadow:0 0 10px 2px rgba(255,77,99,.85); animation-delay:.5s !important; }
+#xm .xm-lights i:nth-child(3n+2) { background:#7fe0a3 !important; box-shadow:0 0 10px 2px rgba(127,224,163,.8); animation-delay:1s !important; }
+@keyframes xmBlink { 0%,100% { opacity:1; } 50% { opacity:.35; } }
+#xm .xm-hero .xm-wrap { z-index:3 !important; }
+#xm .xm-label { display:inline-block !important; font:600 13px/1 'Oswald',sans-serif !important; letter-spacing:3px !important; text-transform:uppercase !important; color:var(--gold2) !important; margin:4px 0 8px !important; }
+#xm h1 { font:800 35px/1.08 'Playfair Display',Georgia,serif !important; color:#fff !important; text-wrap:balance !important; }
+#xm h1 em { display:block !important; font-style:italic !important; color:var(--gold2) !important; }
+#xm .xm-sub { margin:8px auto 0 !important; font:500 16px/1.35 'Golos Text',sans-serif !important; color:rgba(255,255,255,.88) !important; max-width:460px !important; }
+#xm .xm-sub b { color:#fff !important; }
+#xm .xm-stage { position:relative !important; isolation:isolate !important; max-width:440px !important; margin:14px auto 0 !important; padding:18px 8px 10px !important; border-radius:22px !important; background:radial-gradient(120% 80% at 50% 0%, #fff, #fff6e6 70%, #f8e7c6) !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); box-shadow:0 24px 46px -22px rgba(0,0,0,.65); }
+#xm .xm-row { display:flex !important; align-items:flex-end !important; justify-content:center !important; }
+#xm .xm-row img { mix-blend-mode:multiply !important; }
+#xm .xm-row .xm-hm { width:29% !important; margin-right:-3% !important; }
+#xm .xm-row .xm-lr { width:46% !important; position:relative !important; z-index:2 !important; }
+#xm .xm-row .xm-bn { width:29% !important; margin-left:-3% !important; }
+#xm .xm-badge { position:absolute !important; z-index:4 !important; right:-8px !important; top:-16px !important; width:92px !important; height:92px !important; border-radius:50% !important; background:radial-gradient(circle at 35% 30%,#ef2c47,#a30c24) !important; color:#fff !important; display:flex !important; flex-direction:column !important; align-items:center !important; justify-content:center !important; border-width:3px !important; border-style:solid !important; border-color:var(--gold2); transform:rotate(9deg); box-shadow:0 10px 20px -8px rgba(0,0,0,.6); animation:xmWob 4s ease-in-out infinite !important; }
+#xm .xm-badge small { font:600 11px/1 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; }
+#xm .xm-badge b { font:700 25px/1 'Oswald',sans-serif !important; margin-top:3px !important; color:var(--gold2) !important; }
+@keyframes xmWob { 0%,100% { transform:rotate(9deg) scale(1); } 50% { transform:rotate(3deg) scale(1.06); } }
+#xm .xm-ltd { position:absolute !important; z-index:4 !important; left:-8px !important; top:-12px !important; background:var(--gold2) !important; color:var(--pine2) !important; font:700 12px/1 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; padding:7px 11px !important; border-radius:6px !important; transform:rotate(-6deg); box-shadow:0 6px 14px -6px rgba(0,0,0,.6); }
+#xm .xm-gift { display:inline-flex !important; align-items:center !important; gap:4px !important; background:#fff !important; border-width:1.5px !important; border-style:solid !important; border-color:var(--red); border-radius:99px !important; padding:3px 10px 3px 3px !important; font:700 12px/1 'Oswald',sans-serif !important; letter-spacing:.8px !important; text-transform:uppercase !important; color:var(--red) !important; box-shadow:0 6px 14px -8px rgba(0,0,0,.5); }
+#xm .xm-gift img { width:30px !important; height:30px !important; mix-blend-mode:multiply !important; }
+#xm .xm-ml { display:flex !important; align-items:center !important; justify-content:center !important; flex-wrap:wrap !important; gap:8px !important; margin-top:8px !important; font:600 12.5px/1 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; color:var(--pine) !important; }
+#xm .xm-price { display:flex !important; align-items:center !important; justify-content:center !important; gap:10px !important; margin:14px 0 0 !important; }
+#xm .xm-price span { font:600 13px/1.2 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; text-align:right !important; color:rgba(255,255,255,.85) !important; }
+#xm .xm-price b { font:700 46px/1 'Oswald',sans-serif !important; color:var(--pine2) !important; background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; padding:5px 14px 3px !important; border-radius:12px !important; box-shadow:0 8px 18px -8px rgba(0,0,0,.6); }
+#xm .xm-hero .xm-btnw { margin-top:14px !important; }
+#xm .xm-chips { display:grid !important; grid-template-columns:repeat(3,1fr) !important; gap:7px !important; max-width:480px !important; margin:12px auto 0 !important; }
+#xm .xm-chips div { display:flex !important; flex-direction:column !important; align-items:center !important; gap:3px !important; padding:8px 4px !important; border-radius:12px !important; background:rgba(255,255,255,.08) !important; border-width:1px !important; border-style:solid !important; border-color:rgba(243,213,140,.35); font:600 11.5px/1.25 'Golos Text',sans-serif !important; color:#fff !important; }
+#xm .xm-chips i { font-size:18px !important; line-height:1 !important; }
+
+/* ---------- разделител (бонбон-бастунче) ---------- */
+#xm .xm-cane { display:flex !important; align-items:center !important; gap:10px !important; max-width:520px !important; margin:6px auto !important; padding:0 16px !important; }
+#xm .xm-cane::before, #xm .xm-cane::after { content:'' !important; flex:1 !important; height:8px !important; border-radius:99px !important; background:repeating-linear-gradient(135deg,var(--red) 0 9px,#fff 9px 18px) !important; box-shadow:inset 0 0 0 1px rgba(200,16,46,.25); }
+#xm .xm-cane i { font-size:20px !important; line-height:1 !important; }
+
+/* ---------- секции ---------- */
+#xm .xm-sec { padding:24px 0 30px !important; position:relative !important; }
+#xm .xm-card { position:relative !important; background:#fff !important; border-radius:20px !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.45); box-shadow:0 16px 36px -24px rgba(60,30,0,.45); }
+
+/* без да се чудиш */
+#xm .xm-who { display:grid !important; gap:10px !important; margin-top:16px !important; }
+#xm .xm-who .xm-card { display:flex !important; align-items:center !important; gap:14px !important; padding:14px 16px !important; text-align:left !important; }
+#xm .xm-who i { flex:none !important; width:52px !important; height:52px !important; border-radius:50% !important; display:flex !important; align-items:center !important; justify-content:center !important; font-size:26px !important; background:linear-gradient(180deg,#fff4df,#f6e2b8) !important; border-width:1.5px !important; border-style:solid !important; border-color:var(--gold); }
+#xm .xm-who b { display:block !important; font:700 19px/1.2 'Playfair Display',Georgia,serif !important; color:var(--pine) !important; }
+#xm .xm-who span { font-size:14px !important; color:var(--muted) !important; line-height:1.4 !important; }
+
+/* ароматите */
+#xm .xm-grp { margin:18px 0 10px !important; font:600 14px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; text-transform:uppercase !important; color:var(--pine) !important; }
+#xm .xm-pf { display:grid !important; gap:10px !important; }
+#xm .xm-pf .xm-card { display:flex !important; gap:12px !important; padding:12px !important; text-align:left !important; align-items:flex-start !important; }
+#xm .xm-pimg { flex:none !important; width:92px !important; height:124px !important; border-radius:14px !important; background:#fff !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.35); display:flex !important; align-items:center !important; justify-content:center !important; overflow:hidden !important; }
+#xm .xm-pimg img { width:100% !important; height:100% !important; object-fit:contain !important; }
+#xm .xm-lara { width:35px !important; height:118px !important; background-image:url(https://content.app-sources.com/s/698084040813523351/uploads/Images/ddc979fab335aa32_photo_1-9278260.webp?format=webp) !important; background-size:auto 104% !important; background-repeat:no-repeat !important; }
+#xm .xm-pt b { display:block !important; font:700 20px/1.1 'Playfair Display',Georgia,serif !important; color:var(--ink) !important; }
+#xm .xm-pt small { display:inline-block !important; margin:5px 0 6px !important; font:600 11px/1 'Oswald',sans-serif !important; letter-spacing:1.3px !important; text-transform:uppercase !important; color:#fff !important; background:var(--red) !important; padding:4px 8px !important; border-radius:99px !important; }
+#xm .xm-pf .xm-m small { background:var(--pine) !important; }
+#xm .xm-pt p { font-size:13.5px !important; line-height:1.45 !important; color:var(--muted) !important; }
+#xm .xm-notes { margin-top:7px !important; display:grid !important; gap:3px !important; font-size:12.5px !important; line-height:1.35 !important; color:var(--ink) !important; }
+#xm .xm-notes span { color:var(--gold) !important; font-weight:800 !important; letter-spacing:.5px !important; text-transform:uppercase !important; font-size:11px !important; margin-right:4px !important; }
+#xm .xm-plus { font:700 32px/1 'Oswald',sans-serif !important; color:var(--red) !important; margin:12px 0 2px !important; }
+#xm .xm-sur { display:flex !important; align-items:center !important; gap:14px !important; padding:14px 16px !important; text-align:left !important; border-width:2px !important; border-style:dashed !important; border-color:var(--red); background:linear-gradient(180deg,#fff,#fff3f3) !important; }
+#xm .xm-sur img { flex:none !important; width:84px !important; height:84px !important; mix-blend-mode:multiply !important; animation:xmWob2 3s ease-in-out infinite !important; }
+@keyframes xmWob2 { 0%,100% { transform:rotate(-4deg); } 50% { transform:rotate(4deg) translateY(-3px); } }
+#xm .xm-sur b { display:block !important; font:700 21px/1.15 'Playfair Display',Georgia,serif !important; color:var(--red) !important; }
+#xm .xm-sur span { font-size:14px !important; color:var(--muted) !important; }
+
+/* готов за подаряване */
+#xm .xm-steps { display:grid !important; gap:10px !important; margin-top:16px !important; text-align:left !important; }
+#xm .xm-steps div { display:flex !important; gap:12px !important; align-items:center !important; background:#fff !important; border-radius:16px !important; padding:12px 14px !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.4); }
+#xm .xm-steps i { flex:none !important; width:36px !important; height:36px !important; border-radius:50% !important; background:var(--pine) !important; color:var(--gold2) !important; display:flex !important; align-items:center !important; justify-content:center !important; font:700 17px/1 'Oswald',sans-serif !important; }
+#xm .xm-steps b { display:block !important; font-size:15px !important; color:var(--ink) !important; }
+#xm .xm-steps span { font-size:13.5px !important; color:var(--muted) !important; line-height:1.4 !important; }
+
+/* оферта */
+#xm .xm-offer { margin-top:18px !important; padding:22px 16px 20px !important; color:#fff !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); background:radial-gradient(400px 200px at 50% 0%, rgba(216,172,85,.25), transparent 70%), linear-gradient(180deg,#0e4434,#06271d) !important; overflow:hidden !important; }
+#xm .xm-offer h3 { font:700 26px/1.15 'Playfair Display',Georgia,serif !important; color:#fff !important; }
+#xm .xm-offer .xm-big { display:inline-block !important; margin:12px 0 4px !important; font:700 58px/1 'Oswald',sans-serif !important; color:var(--pine2) !important; background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; padding:6px 18px 3px !important; border-radius:14px !important; box-shadow:0 10px 22px -10px rgba(0,0,0,.7); }
+#xm .xm-offer .xm-per { font-size:13px !important; color:rgba(255,255,255,.75) !important; }
+#xm .xm-pts { display:grid !important; gap:8px !important; max-width:400px !important; margin:16px auto 0 !important; text-align:left !important; }
+#xm .xm-pts div { display:flex !important; gap:10px !important; align-items:center !important; font-weight:600 !important; font-size:15px !important; color:#fff !important; }
+#xm .xm-pts i { flex:none !important; width:24px !important; height:24px !important; border-radius:50% !important; background:var(--gold2) !important; color:var(--pine2) !important; display:flex !important; align-items:center !important; justify-content:center !important; font-size:13px !important; font-weight:800 !important; }
+#xm .xm-limit { margin:16px auto 0 !important; max-width:420px !important; display:flex !important; gap:10px !important; align-items:center !important; text-align:left !important; background:rgba(200,16,46,.22) !important; border-width:1px !important; border-style:solid !important; border-color:rgba(255,120,135,.55); border-radius:12px !important; padding:10px 12px !important; font-size:13.5px !important; line-height:1.4 !important; color:#fff !important; }
+#xm .xm-limit i { font-size:20px !important; flex:none !important; }
+#xm .xm-offer a.xm-cta { margin-top:16px !important; }
+#xm .xm-offer .xm-safe { color:rgba(255,255,255,.7) !important; }
+
+/* отзиви / въпроси */
+#xm .xm-otz { max-width:720px !important; margin:14px auto 0 !important; border-radius:16px !important; overflow:hidden !important; background:#fff !important; box-shadow:0 18px 40px -20px rgba(60,30,0,.4); }
+#xm .xm-otz iframe { display:block !important; width:100% !important; height:520px !important; border:0 !important; }
+#xm .xm-faq { display:grid !important; gap:8px !important; margin-top:14px !important; text-align:left !important; }
+#xm .xm-faq details { padding:14px 16px !important; border-radius:14px !important; background:#fff !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.45); }
+#xm .xm-faq summary { cursor:pointer !important; list-style:none !important; font-weight:700 !important; font-size:15px !important; color:var(--ink) !important; display:flex !important; justify-content:space-between !important; gap:10px !important; }
+#xm .xm-faq summary::-webkit-details-marker { display:none !important; }
+#xm .xm-faq summary::after { content:'+' !important; color:var(--red) !important; font-size:20px !important; line-height:1 !important; }
+#xm .xm-faq details[open] summary::after { content:'–' !important; }
+#xm .xm-faq p { margin-top:8px !important; font-size:14px !important; color:var(--muted) !important; }
+
+/* финал */
+#xm .xm-final { padding:24px 16px 22px !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); background:linear-gradient(180deg,#fff,#fff6e6) !important; }
+#xm .xm-final .xm-row { max-width:340px !important; margin:12px auto 0 !important; }
+#xm .xm-final .xm-sum { font:600 15px/1.4 'Golos Text',sans-serif !important; color:var(--ink) !important; margin-top:10px !important; }
+#xm .xm-final .xm-big { display:inline-block !important; margin-top:10px !important; font:700 52px/1 'Oswald',sans-serif !important; color:var(--pine2) !important; background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; padding:6px 16px 3px !important; border-radius:14px !important; }
+#xm .xm-foot { margin-top:18px !important; font-size:12.5px !important; color:var(--muted) !important; }
+
+/* залепен бутон (телефон) */
+#xm .xm-sticky { display:none !important; }
+@media (max-width:768px) {
+  #xm { padding-bottom:84px !important; }
+  #xm .xm-sticky { display:block !important; position:fixed !important; left:0 !important; right:0 !important; bottom:0 !important; z-index:999 !important; padding:10px 12px calc(10px + env(safe-area-inset-bottom)) !important; background:rgba(6,39,29,.96) !important; border-top:2px solid var(--gold) !important; box-shadow:0 -8px 20px -10px rgba(0,0,0,.45); transform:translateY(120%); transition:transform .3s !important; }
+  #xm .xm-sticky.xm-on { transform:none; }
+  #xm .xm-sticky a.xm-cta { font-size:18px !important; padding:13px 10px !important; animation:none !important; }
+}
+@media (max-width:768px) { #xm h1 { font-size:32px !important; } }
+@media (max-width:380px) { #xm h1 { font-size:29px !important; } #xm a.xm-cta { font-size:18px !important; letter-spacing:.8px !important; } #xm h2 { font-size:27px !important; } }
+@media (min-width:769px) {
+  #xm h1 { font-size:46px !important; } #xm h2 { font-size:36px !important; }
+  #xm .xm-who { grid-template-columns:repeat(3,1fr) !important; } #xm .xm-who .xm-card { flex-direction:column !important; text-align:center !important; }
+  #xm .xm-pf { grid-template-columns:1fr 1fr !important; }
+}
+@media (prefers-reduced-motion:reduce) { #xm#xm *, #xm#xm *::before, #xm#xm *::after { animation-duration:.001ms !important; animation-iteration-count:1 !important; } }
+</style>
+
+<div id="xm">
+  <div class="xm-top" aria-hidden="true"><div class="xm-run"><b>🎄 Коледна оферта</b><i>✦</i><em>5 парфюма + изненада</em><i>✦</i><b>Само 29,90 €</b><i>✦</i><em>Ограничени комплекти</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i><b>🎄 Коледна оферта</b><i>✦</i><em>5 парфюма + изненада</em><i>✦</i><b>Само 29,90 €</b><i>✦</i><em>Ограничени комплекти</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i><b>🎄 Коледна оферта</b><i>✦</i><em>5 парфюма + изненада</em><i>✦</i><b>Само 29,90 €</b><i>✦</i><em>Ограничени комплекти</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i><b>🎄 Коледна оферта</b><i>✦</i><em>5 парфюма + изненада</em><i>✦</i><b>Само 29,90 €</b><i>✦</i><em>Ограничени комплекти</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i></div></div>
+
+  <!-- 1. ПЪРВИ ЕКРАН -->
+  <header class="xm-hero" id="xmHero">
+    <div class="xm-snow"></div><div class="xm-snow xm-s2"></div>
+    <div class="xm-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="xm-wrap">
+      <div class="xm-label">🎄 Коледна оферта 🎄</div>
+      <h1>Коледният подарък <em>е решен.</em></h1>
+      <p class="xm-sub"><b>5 арабски парфюма × 50 мл</b> + подарък изненада – в кутия, готов за подаряване.</p>
+
+      <div class="xm-stage">
+        <div class="xm-ltd">Ограничени комплекти</div>
+        <div class="xm-badge"><small>Само</small><b>29,90 €</b></div>
+        <div class="xm-row" aria-label="Humrah, Lara Candy, Lara White, Lara Pink и Humrah Buni">
+          <img class="xm-hm" src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-ab39d92cc185749616a9dd75b9bf41312b6c560b404dc765478f2f958251245f_22a373766b1-4375222.webp?format=webp" alt="Humrah 50 мл" width="1122" height="1402">
+          <img class="xm-lr" src="https://content.app-sources.com/s/698084040813523351/uploads/Images/ddc979fab335aa32_photo_1-9278260.webp?format=webp" alt="Lara Candy, Lara White и Lara Pink 50 мл" width="688" height="688">
+          <img class="xm-bn" src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-347e9bbe8edc2701593be6a2dc30e7ff3a9deabb8d623dfe30b5223c34fe5a41_22a3737f0f8-4375217.webp?format=webp" alt="Humrah Buni 50 мл" width="1122" height="1402">
+        </div>
+        <div class="xm-ml"><span class="xm-gift"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/2458160d-07f8-4d8e-a176-9b5b9a1600b2-7570212.png?format=webp" alt="" width="480" height="480">+ изненада</span><span>3 дамски + 2 мъжки · 5 × 50 мл</span></div>
+      </div>
+
+      <div class="xm-price"><span>Коледна цена<br>за комплекта</span><b>29,90 €</b></div>
+      <div class="xm-btnw"><a href="#" class="xm-cta" data-go>Поръчай за Коледа<small>Плащаш при получаване · доставка с Еконт</small></a></div>
+      <div class="xm-chips">
+        <div><i>🎁</i>5 парфюма + изненада</div>
+        <div><i>📦</i>В кутия, готов за подаряване</div>
+        <div><i>💶</i>Наложен платеж</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. БЕЗ ДА СЕ ЧУДИШ -->
+  <section class="xm-sec"><div class="xm-wrap">
+    <div class="xm-tag">Коледа без стрес</div>
+    <h2>Без да се чудиш <em>какво да купиш</em></h2>
+    <p class="xm-lead">Не обикаляш магазините и не гадаеш. Един комплект – и подаръкът е готов: за нея, за него или за цялото семейство.</p>
+    <div class="xm-who">
+      <div class="xm-card"><i>🎀</i><div><b>За нея</b><span>3 дамски аромата – свеж, сладък и плодово-гурме.</span></div></div>
+      <div class="xm-card"><i>🎩</i><div><b>За него</b><span>2 мъжки ориенталски аромата – топъл и мек.</span></div></div>
+      <div class="xm-card"><i>🎄</i><div><b>За цялото семейство</b><span>Подари целия комплект или зарадвай няколко души наведнъж.</span></div></div>
+    </div>
+    <div class="xm-btnw"><a href="#" class="xm-cta" data-go>Искам този подарък<small>29,90 € за целия комплект</small></a></div>
+  </div></section>
+
+  <div class="xm-cane" aria-hidden="true"><i>🎄</i></div>
+
+  <!-- 3. В КОМПЛЕКТА -->
+  <section class="xm-sec"><div class="xm-wrap">
+    <div class="xm-tag">В комплекта</div>
+    <h2>5 аромата за Коледа <em>+ изненада</em></h2>
+    <p class="xm-lead">Пет от най-продаваните ни арабски парфюма, всеки по 50 мл. Аромат за всяко настроение – за деня, за срещите и за празничната вечер.</p>
+
+    <div class="xm-grp">🌸 3 дамски аромата</div>
+    <div class="xm-pf">
+      <div class="xm-card"><div class="xm-pimg"><div class="xm-lara" style="background-position:-86px 50% !important" role="img" aria-label="Lara Pink"></div></div><div class="xm-pt">
+        <b>Lara Pink</b><small>Плодово-гурме</small>
+        <p>Нежен, женствен и модерен – плодова свежест, цветна мекота и сладък гурме характер.</p>
+        <div class="xm-notes"><div><span>Връх</span>ябълка, кокос, хелиотроп, орхидея, мандарина</div><div><span>Сърце</span>жасмин, роза, гурме акорди, тропически плодове</div><div><span>База</span>сандалово дърво, кашмир, ванилия, мускус</div></div>
+      </div></div>
+      <div class="xm-card"><div class="xm-pimg"><div class="xm-lara" style="background-position:-5px 50% !important" role="img" aria-label="Lara Candy"></div></div><div class="xm-pt">
+        <b>Lara Candy</b><small>Сладко-гурме</small>
+        <p>Сладък, игрив и женствен – свежо начало, апетитно сърце и чувствен финал.</p>
+        <div class="xm-notes"><div><span>Връх</span>мандарина, касис</div><div><span>Сърце</span>ягодов бонбон, гардения</div><div><span>База</span>ванилия, мускус, амбър</div></div>
+      </div></div>
+      <div class="xm-card"><div class="xm-pimg"><div class="xm-lara" style="background-position:-45px 50% !important" role="img" aria-label="Lara White"></div></div><div class="xm-pt">
+        <b>Lara White</b><small>Свеж цветно-дървесен</small>
+        <p>Чист, свеж и елегантен – лек цветно-дървесен характер за ненатрапчиво присъствие.</p>
+        <div class="xm-notes"><div><span>Връх</span>лимон, зелена ябълка, кедрово дърво</div><div><span>Сърце</span>жасмин, бамбук, бяла роза</div><div><span>База</span>кехлибар, мускус, кедър</div></div>
+      </div></div>
+    </div>
+
+    <div class="xm-grp">🖤 2 мъжки аромата</div>
+    <div class="xm-pf">
+      <div class="xm-card xm-m"><div class="xm-pimg"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-ab39d92cc185749616a9dd75b9bf41312b6c560b404dc765478f2f958251245f_22a373766b1-4375222.webp?format=webp" alt="Humrah 50 мл" width="1122" height="1402" loading="lazy"></div><div class="xm-pt">
+        <b>Humrah</b><small>Топъл ориенталски</small>
+        <p>Плътен, топъл и характерен – сладки акорди, кожени нюанси и ориенталски финал.</p>
+        <div class="xm-notes"><div><span>Връх</span>карамел, ванилия</div><div><span>Сърце</span>кожени нюанси, дървесни акорди</div><div><span>База</span>ориенталска сладост, топли смоли</div></div>
+      </div></div>
+      <div class="xm-card xm-m"><div class="xm-pimg"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-347e9bbe8edc2701593be6a2dc30e7ff3a9deabb8d623dfe30b5223c34fe5a41_22a3737f0f8-4375217.webp?format=webp" alt="Humrah Buni 50 мл" width="1122" height="1402" loading="lazy"></div><div class="xm-pt">
+        <b>Humrah Buni</b><small>Мек ориенталски</small>
+        <p>По-мек и елегантен – сладък, дървесен характер с уютен завършек за вечерта.</p>
+        <div class="xm-notes"><div><span>Връх</span>карамел, ориенталски подправки</div><div><span>Сърце</span>дървесни тонове, кожа</div><div><span>База</span>ванилия, смоли, топла сладост</div></div>
+      </div></div>
+    </div>
+
+    <div class="xm-plus">+</div>
+    <div class="xm-card xm-sur"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/2458160d-07f8-4d8e-a176-9b5b9a1600b2-7570212.png?format=webp" alt="" width="480" height="480" loading="lazy"><div><b>Подарък изненада 🎁</b><span>Още един подарък в кутията. Какъв е – ще разбереш, когато я отвориш.</span></div></div>
+    <div class="xm-btnw"><a href="#" class="xm-cta" data-go>Поръчай за Коледа<small>5 парфюма + изненада · 29,90 €</small></a></div>
+  </div></section>
+
+  <div class="xm-cane" aria-hidden="true"><i>⭐</i></div>
+
+  <!-- 4. ГОТОВ ЗА ПОДАРЯВАНЕ + ОФЕРТА -->
+  <section class="xm-sec"><div class="xm-wrap">
+    <div class="xm-tag">Готов за подаряване</div>
+    <h2>Поръчваш, получаваш <em>и подаряваш</em></h2>
+    <div class="xm-steps">
+      <div><i>1</i><p><b>Поръчваш за минута</b><span>Само име, телефон и офис на Еконт или адрес.</span></p></div>
+      <div><i>2</i><p><b>Получаваш с Еконт</b><span>Плащаш на куриера при получаване – без карта и без предплащане.</span></p></div>
+      <div><i>3</i><p><b>Слагаш го под елхата</b><span>Комплектът пристига в кутия – добави панделка и картичка и подаръкът е готов.</span></p></div>
+    </div>
+
+    <div class="xm-card xm-offer">
+      <h3>Коледният комплект</h3>
+      <div class="xm-big">29,90 €</div>
+      <div class="xm-per">за целия комплект</div>
+      <div class="xm-pts">
+        <div><i>✓</i>5 арабски парфюма × 50 мл (250 мл)</div>
+        <div><i>✓</i>3 дамски + 2 мъжки аромата</div>
+        <div><i>✓</i>+ подарък изненада</div>
+        <div><i>✓</i>В кутия, готов за подаряване</div>
+        <div><i>✓</i>Плащаш при получаване</div>
+      </div>
+      <div class="xm-limit"><i>⏳</i><span><b>Ограничени комплекти.</b> Коледните комплекти са ограничен брой – когато свършат, офертата спира.</span></div>
+      <a href="#" class="xm-cta" data-go>Поръчай за Коледа<small>Плащаш при получаване</small></a>
+      <div class="xm-safe">🚚 Еконт до офис или адрес · 💶 Наложен платеж</div>
+    </div>
+  </div></section>
+
+  <!-- 5. ОТЗИВИ -->
+  <section class="xm-sec" style="padding-top:8px !important"><div class="xm-wrap">
+    <div class="xm-tag">Отзиви</div>
+    <h2>Какво казват <em>клиентите</em></h2>
+    <p class="xm-lead">Отзиви от клиенти, които вече получиха поръчката си.</p>
+    <div class="xm-otz"><iframe src="https://potvardi.com/otzivi.php?k=97bc78218d48de8b&embed=1" title="Отзиви от клиенти" loading="lazy"></iframe></div>
+    <div class="xm-btnw"><a href="#" class="xm-cta" data-go>Поръчай за Коледа<small>29,90 € · плащаш при получаване</small></a></div>
+  </div></section>
+
+  <!-- 6. ВЪПРОСИ -->
+  <section class="xm-sec" style="padding-top:6px !important"><div class="xm-wrap">
+    <div class="xm-tag">Въпроси</div>
+    <h2>Често задавани <em>въпроси</em></h2>
+    <div class="xm-faq">
+      <details><summary>Какво включва комплектът?</summary><p>5 арабски парфюма по 50 мл – Lara Pink, Lara Candy и Lara White (дамски) и Humrah и Humrah Buni (мъжки) – плюс подарък изненада. Всичко пристига в една кутия.</p></details>
+      <details><summary>Подходящ ли е за подарък?</summary><p>Да – затова го направихме. Комплектът пристига в кутия, готов за подаряване. Кутията не е подаръчна опаковка – ако искаш, добави панделка и картичка.</p></details>
+      <details><summary>Как плащам?</summary><p>С наложен платеж – плащаш на куриера, когато получиш пратката. Нищо не плащаш предварително.</p></details>
+      <details><summary>Как се доставя?</summary><p>С Еконт – до офис или до адрес. Цената на доставката виждаш във формата, преди да потвърдиш поръчката. Поръчай навреме, за да е при теб за празниците.</p></details>
+      <details><summary>Мога ли да сменя някой от ароматите?</summary><p>Не. Комплектът е готов и включва точно тези 5 аромата + подарък изненада.</p></details>
+    </div>
+    <div class="xm-btnw"><a href="#" class="xm-cta" data-go>Поръчай за Коледа<small>29,90 € за комплекта</small></a></div>
+  </div></section>
+
+  <div class="xm-cane" aria-hidden="true"><i>🎁</i></div>
+
+  <!-- 7. ФИНАЛ -->
+  <section class="xm-sec" id="xmFinal"><div class="xm-wrap">
+    <div class="xm-card xm-final">
+      <div class="xm-tag">Коледна оферта</div>
+      <h2>Подари Коледа <em>с аромат</em></h2>
+      <div class="xm-row">
+        <img class="xm-hm" src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-ab39d92cc185749616a9dd75b9bf41312b6c560b404dc765478f2f958251245f_22a373766b1-4375222.webp?format=webp" alt="" width="1122" height="1402" loading="lazy">
+        <img class="xm-lr" src="https://content.app-sources.com/s/698084040813523351/uploads/Images/ddc979fab335aa32_photo_1-9278260.webp?format=webp" alt="" width="688" height="688" loading="lazy">
+        <img class="xm-bn" src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-347e9bbe8edc2701593be6a2dc30e7ff3a9deabb8d623dfe30b5223c34fe5a41_22a3737f0f8-4375217.webp?format=webp" alt="" width="1122" height="1402" loading="lazy">
+      </div>
+      <div class="xm-sum">5 арабски парфюма × 50 мл + подарък изненада</div>
+      <div class="xm-big">29,90 €</div>
+      <div class="xm-btnw"><a href="#" class="xm-cta" data-go>Поръчай за Коледа<small>Формата е точно отдолу</small></a></div>
+      <div class="xm-safe">⏳ Ограничени комплекти · 💶 Плащаш при получаване</div>
+    </div>
+  </div></section>
+
+  <div class="xm-sticky" id="xmSticky"><a href="#" class="xm-cta" data-go>🎄 Поръчай · 29,90 €</a></div>
+</div>
+
+<script>
+/* ▼▼▼ НАСТРОЙКИ ▼▼▼
+   XM_CHECKOUT_URL – празно = бутоните плъзгат до чекаута най-долу на същата страница;
+                     иначе пълен адрес на отделна чекаут страница.
+   XM_PIXEL       – true = праща ViewContent и InitiateCheckout към Facebook Pixel (ако е зареден), по веднъж.
+                     Purchase НЕ се праща оттук – него го праща платформата след истинска поръчка.        */
+var XM_CHECKOUT_URL = '';
+var XM_PIXEL = true;
+(function(){
+  var root=document.getElementById('xm'); if(!root) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function co(){ return document.querySelector('.xmc')||document.querySelector('.widget-checkout'); }
+  function px(ev){ try{ if(!XM_PIXEL||!window.fbq) return; var k='xm_'+ev; if(window[k]) return; window[k]=1; fbq('track',ev,{content_name:'Коледен комплект – 5 парфюма',value:29.90,currency:'EUR'}); }catch(e){} }
+  px('ViewContent');
+  root.querySelectorAll('a[data-go]').forEach(function(a){
+    if(XM_CHECKOUT_URL){ a.setAttribute('href',XM_CHECKOUT_URL); a.setAttribute('target','_top'); }
+    a.addEventListener('click',function(e){
+      px('InitiateCheckout');
+      if(XM_CHECKOUT_URL) return;
+      var c=co(); if(!c) return; e.preventDefault();
+      c.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+      setTimeout(function(){ if(Math.abs(c.getBoundingClientRect().top)>40) c.scrollIntoView({behavior:'smooth',block:'start'}); },1200);
+    });
+  });
+  /* залепеният бутон: показва се след първия екран, скрива се при чекаута */
+  var st=document.getElementById('xmSticky'), hero=document.getElementById('xmHero');
+  function onScroll(){ var c=co(), past=hero.getBoundingClientRect().bottom<0, atCo=c&&c.getBoundingClientRect().top<innerHeight*.9&&c.getBoundingClientRect().bottom>0; if(st) st.classList.toggle('xm-on',past&&!atCo); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+})();
+</script>

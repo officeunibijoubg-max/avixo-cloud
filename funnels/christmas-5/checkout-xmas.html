@@ -1,0 +1,710 @@
+<!-- =====================================================================
+     КОЛЕДА · 5 ПАРФЮМА × 50 МЛ + ИЗНЕНАДА · 29,90 € · ЧЕКАУТ – ВСИЧКО В ЕДИН КОД
+     Слага се в ЕДИН HTML (code) блок точно НАД checkout widget-а (най-долу на страницата).
+     ===================================================================== -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600;700;800&display=swap');
+.xmc.xmc.xmc.xmc *{ float:none !important; }
+.xmc{ font-family:'Golos Text',Arial,sans-serif !important; color:#1d1a16 !important; background:linear-gradient(180deg,#fff4e4,#fffaf2) !important; line-height:1.5 !important; position:relative !important; overflow:hidden !important; text-align:center !important; }
+.xmc *{ box-sizing:border-box !important; }
+.xmc .xmc-wrap{ max-width:640px !important; margin:0 auto !important; padding:0 16px !important; }
+.xmc .xmc-top{ position:relative !important; padding:0 0 18px !important; }
+.xmc .xmc-cane{ height:9px !important; background:repeating-linear-gradient(135deg,#c8102e 0 10px,#fff 10px 20px) !important; border-bottom:2px solid #d8ac55 !important; margin-bottom:18px !important; }
+.xmc .xmc-steps{ display:flex !important; align-items:center !important; justify-content:center !important; gap:8px !important; max-width:340px !important; margin:0 auto 14px !important; }
+.xmc .xmc-st{ display:flex !important; flex-direction:column !important; align-items:center !important; gap:5px !important; font:700 11px/1.2 'Golos Text',sans-serif !important; letter-spacing:1px !important; text-transform:uppercase !important; color:rgba(29,26,22,.5) !important; }
+.xmc .xmc-st i{ width:30px !important; height:30px !important; border-radius:50% !important; display:flex !important; align-items:center !important; justify-content:center !important; font-style:normal !important; font-size:13px !important; border:2px solid rgba(29,26,22,.2) !important; background:#fff !important; color:#1d1a16 !important; }
+.xmc .xmc-st.xmc-done i{ background:#0b3a2c !important; border-color:#0b3a2c !important; color:#f3d58c !important; }
+.xmc .xmc-st.xmc-now{ color:#c8102e !important; }
+.xmc .xmc-st.xmc-now i{ background:#c8102e !important; border-color:#c8102e !important; color:#fff !important; }
+.xmc .xmc-ln{ flex:1 !important; height:2px !important; background:#c8102e !important; margin-bottom:20px !important; }
+.xmc .xmc-ln.xmc-off{ background:rgba(29,26,22,.15) !important; }
+.xmc h2.xmc-h{ font:800 30px/1.1 'Playfair Display',Georgia,serif !important; color:#0b3a2c !important; margin:0 0 8px !important; }
+.xmc h2.xmc-h em{ font-style:italic !important; color:#c8102e !important; }
+.xmc .xmc-sub{ font-size:15px !important; color:rgba(29,26,22,.7) !important; margin:0 auto 14px !important; max-width:480px !important; }
+.xmc .xmc-set{ position:relative !important; color:#fff !important; background:radial-gradient(360px 160px at 50% 0%,rgba(216,172,85,.25),transparent 70%),linear-gradient(180deg,#0e4434,#06271d) !important; border:2px solid #d8ac55 !important; border-radius:18px !important; padding:18px 14px 16px !important; margin:0 auto 12px !important; max-width:480px !important; }
+.xmc .xmc-set-k{ font:600 12px/1 'Oswald',sans-serif !important; letter-spacing:2.5px !important; text-transform:uppercase !important; color:#f3d58c !important; }
+.xmc .xmc-set-name{ margin-top:8px !important; font:700 20px/1.25 'Playfair Display',Georgia,serif !important; color:#fff !important; }
+.xmc .xmc-set-list{ margin-top:6px !important; font-size:13px !important; color:rgba(255,255,255,.78) !important; }
+.xmc .xmc-set-price{ display:inline-block !important; margin-top:12px !important; font:700 40px/1 'Oswald',sans-serif !important; color:#06271d !important; background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; padding:5px 16px 3px !important; border-radius:12px !important; }
+.xmc .xmc-cod{ display:flex !important; align-items:center !important; gap:12px !important; text-align:left !important; background:#fff !important; border:1.5px solid rgba(216,172,85,.55) !important; border-radius:14px !important; padding:12px 14px !important; max-width:480px !important; margin:0 auto 10px !important; }
+.xmc .xmc-cod i{ flex:none !important; font-style:normal !important; font-size:24px !important; }
+.xmc .xmc-cod b{ display:block !important; font-size:15px !important; color:#1d1a16 !important; }
+.xmc .xmc-cod span{ font-size:13px !important; color:rgba(29,26,22,.7) !important; }
+.xmc .xmc-down{ margin-top:12px !important; font:700 14px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; text-transform:uppercase !important; color:#c8102e !important; }
+.xmc .xmc-down em{ display:block !important; font-style:normal !important; font-size:22px !important; margin-top:4px !important; animation:xmcBob 1.4s ease-in-out infinite; }
+@keyframes xmcBob{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(6px); } }
+.xmc.xmc-bottom{ background:transparent !important; padding:20px 0 6px !important; }
+.xmc .xmc-qa{ display:grid !important; gap:8px !important; text-align:left !important; margin-top:12px !important; }
+.xmc .xmc-qa details{ background:#fff !important; border:1px solid rgba(216,172,85,.5) !important; border-radius:12px !important; padding:12px 14px !important; }
+.xmc .xmc-qa summary{ cursor:pointer !important; font-weight:700 !important; font-size:14.5px !important; color:#1d1a16 !important; }
+.xmc .xmc-qa p{ margin:8px 0 0 !important; font-size:13.5px !important; color:rgba(29,26,22,.72) !important; }
+.xmc .xmc-up{ display:block !important; margin:14px auto 0 !important; font:700 13px/1 'Golos Text',sans-serif !important; color:#c8102e !important; text-decoration:none !important; }
+.xmc .xmc-foot{ margin-top:18px !important; padding-top:14px !important; border-top:1px solid rgba(29,26,22,.12) !important; }
+.xmc .xmc-foot b{ display:block !important; font:700 18px/1 'Oswald',sans-serif !important; letter-spacing:4px !important; color:#0b3a2c !important; }
+.xmc .xmc-foot span{ font-size:12px !important; color:rgba(29,26,22,.5) !important; }
+/* без bump „продукт изненада“ – JS го намира по текста */
+.widget-checkout .bump-wrapper.xmc-nobump{ display:none !important; }
+
+/* ===================== ДИЗАЙН НА ЧЕКАУТА (.widget-checkout) ===================== */
+.widget-checkout .checkout-info[data-step="info"] {
+  background: #FFFDF8 !important;
+  border-radius: 16px !important;
+  padding: 32px 28px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+  border: 1px solid rgba(200, 16, 46,0.35) !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+  color: #1A1612 !important;
+}
+.widget-checkout .checkout-info-inner {
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+  color: #1A1612 !important;
+}
+.widget-checkout .checkout-info h2,
+.widget-checkout .checkout-info h3 {
+  font-family: 'Georgia', serif !important;
+  color: #1A1612 !important;
+  font-size: 20px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.5px !important;
+  margin: 0 0 18px 0 !important;
+  padding: 0 0 12px 0 !important;
+  border-bottom: 1px solid rgba(200, 16, 46,0.35) !important;
+  line-height: 1.3 !important;
+}
+.widget-checkout .checkout-info h3::before {
+  content: "\25C6  " !important;
+  color: #C8102E !important;
+  font-size: 13px !important;
+  vertical-align: middle !important;
+  margin-right: 6px !important;
+}
+.widget-checkout .checkout-info input[type="text"],
+.widget-checkout .checkout-info input[type="email"],
+.widget-checkout .checkout-info input[type="password"],
+.widget-checkout .checkout-info input[type="tel"],
+.widget-checkout .checkout-info input[type="number"],
+.widget-checkout .checkout-info select {
+  background: #FFFFFF !important;
+  border: 1.5px solid rgba(200, 16, 46, 0.45) !important;
+  border-radius: 8px !important;
+  padding: 14px 16px !important;
+  font-size: 15px !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+  color: #1A1612 !important;
+  margin-bottom: 12px !important;
+  transition: all 0.2s ease !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  height: auto !important;
+  line-height: 1.4 !important;
+}
+.widget-checkout .checkout-info input:focus,
+.widget-checkout .checkout-info select:focus {
+  border-color: #C8102E !important;
+  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.25) !important;
+  outline: none !important;
+  background: #FFFFFF !important;
+}
+.widget-checkout .checkout-info input::placeholder {
+  color: rgba(0, 0, 0, 0.4) !important;
+  font-weight: 400 !important;
+  opacity: 1 !important;
+}
+.widget-checkout .checkout-info select {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3e%3cpath fill='%23A87A2A' d='M6 8L0 0h12z'/%3e%3c/svg%3e") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 16px center !important;
+  background-size: 12px !important;
+  padding-right: 40px !important;
+}
+.widget-checkout .checkout-info .input-row {
+  display: flex !important;
+  gap: 12px !important;
+  margin-bottom: 0 !important;
+}
+.widget-checkout .checkout-info .input-row > * {
+  flex: 1 !important;
+}
+.widget-checkout .checkout-steps {
+  margin-bottom: 22px !important;
+}
+.widget-checkout .steps-breadcrumbs-inner {
+  background: linear-gradient(90deg, #FFF6E0 0%, #F1E2C3 50%, #FFF6E0 100%) !important;
+  border: 1px solid rgba(200, 16, 46,0.35) !important;
+  border-radius: 10px !important;
+  padding: 14px 18px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  flex-wrap: wrap !important;
+}
+.widget-checkout .checkout-style-1 .checkout-step {
+  color: rgba(0, 0, 0, 0.35) !important;
+  font-weight: 600 !important;
+  letter-spacing: 1.5px !important;
+  text-transform: uppercase !important;
+  font-size: 11px !important;
+  border: none !important;
+  padding: 0 !important;
+}
+.widget-checkout .checkout-style-1 .checkout-step.active {
+  color: #9E0B22 !important;
+}
+.widget-checkout .checkout-steps svg {
+  fill: rgba(200, 16, 46, 0.6) !important;
+  width: 18px !important;
+  height: 18px !important;
+}
+.widget-checkout .login-question {
+  font-size: 13px !important;
+  color: rgba(0, 0, 0, 0.6) !important;
+}
+.widget-checkout .login-question a,
+.widget-checkout .toggle-fields {
+  color: #9E0B22 !important;
+  font-weight: 600 !important;
+  text-decoration: underline !important;
+}
+.widget-checkout .tick-wrapper.small {
+  background: transparent !important;
+  border: none !important;
+  padding: 8px 0 !important;
+  margin-bottom: 0 !important;
+  font-size: 13px !important;
+  color: rgba(0, 0, 0, 0.65) !important;
+}
+.widget-checkout .tick-wrapper.small input[type="checkbox"] {
+  margin-right: 8px !important;
+  accent-color: #C8102E !important;
+}
+.widget-checkout .payment-mehtods-wrapper .tick-wrapper {
+  background: #FFFFFF !important;
+  border: 1.5px solid rgba(200, 16, 46, 0.45) !important;
+  border-radius: 10px !important;
+  padding: 16px 20px !important;
+  margin-bottom: 12px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  font-size: 15px !important;
+  color: #1A1612 !important;
+  font-weight: 500 !important;
+}
+.widget-checkout .payment-mehtods-wrapper .tick-wrapper:hover {
+  border-color: #C8102E !important;
+  box-shadow: 0 5px 15px rgba(200, 16, 46, 0.25) !important;
+  transform: translateY(-1px) !important;
+  background: rgba(200, 16, 46, 0.06) !important;
+}
+.widget-checkout .payment-mehtods-wrapper .tick-wrapper input[type="radio"] {
+  accent-color: #C8102E !important;
+  width: 18px !important;
+  height: 18px !important;
+  cursor: pointer !important;
+}
+.widget-checkout .payment-mehtods-wrapper .tick-wrapper > span {
+  flex: 1 !important;
+}
+.widget-checkout .payment-mehtods-wrapper .tick-wrapper * {
+  color: #1A1612 !important;
+}
+.widget-checkout [data-role="next-step"],
+.widget-checkout [data-role="continue"] {
+  background: #C8102E !important;
+  color: #000000 !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  letter-spacing: 2.5px !important;
+  text-transform: uppercase !important;
+  border-radius: 14px !important;
+  padding: 20px 32px !important;
+  border: none !important;
+  box-shadow: 0 18px 60px -20px rgba(200, 16, 46, 0.6) !important;
+  transition: all 0.3s ease !important;
+  margin-top: 14px !important;
+  display: block !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+.widget-checkout [data-role="next-step"]:hover,
+.widget-checkout [data-role="continue"]:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 25px 60px -15px rgba(200, 16, 46, 0.7) !important;
+  background: #C99A45 !important;
+}
+.widget-checkout [data-role="continue"] i {
+  margin-left: 8px !important;
+}
+.widget-checkout [data-role="back"] {
+  color: rgba(0, 0, 0, 0.55) !important;
+  text-decoration: underline !important;
+  font-size: 13px !important;
+  margin-top: 14px !important;
+  display: inline-block !important;
+}
+.widget-checkout [data-role="back"]:hover {
+  color: #9E0B22 !important;
+}
+.widget-checkout .checkout-summary,
+.widget-checkout .checkout-summary.cart-items-wrapper {
+  background: #FFFDF8 !important;
+  border-radius: 14px !important;
+  padding: 28px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08) !important;
+  border: 1px solid rgba(200, 16, 46,0.35) !important;
+  margin-top: 25px !important;
+  color: #1A1612 !important;
+}
+.widget-checkout .checkout-summary h3 {
+  font-family: 'Georgia', serif !important;
+  color: #1A1612 !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 0 18px 0 !important;
+  letter-spacing: 0.5px !important;
+}
+.widget-checkout .checkout-summary h3::before {
+  content: none !important;
+}
+.widget-checkout .cart-container .cart-labels {
+  background: #FFF6E0 !important;
+  border: 1px solid rgba(200, 16, 46, 0.25) !important;
+  padding: 10px 14px !important;
+  border-radius: 6px !important;
+  margin-bottom: 12px !important;
+}
+.widget-checkout .cart-container .cart-labels span {
+  font-size: 11px !important;
+  letter-spacing: 1.5px !important;
+  color: #9E0B22 !important;
+  text-transform: uppercase !important;
+  font-weight: 700 !important;
+}
+.widget-checkout .cart-container .product-info,
+.widget-checkout .cart-container .product-info a {
+  color: #1A1612 !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+.widget-checkout .cart-container .qty,
+.widget-checkout .cart-container .row-total {
+  color: #1A1612 !important;
+  font-size: 14px !important;
+}
+.widget-checkout .subtotal-wrapper {
+  padding: 6px 0 !important;
+}
+.widget-checkout .subtotal-wrapper .subtotal {
+  color: rgba(0, 0, 0, 0.6) !important;
+  font-size: 14px !important;
+}
+.widget-checkout .subtotal-wrapper .subtotal-price {
+  color: #1A1612 !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+.widget-checkout .grand-total-wrapper {
+  padding: 16px 0 8px 0 !important;
+  border-top: 2px solid rgba(200, 16, 46, 0.5) !important;
+  margin-top: 10px !important;
+}
+.widget-checkout .grand-total-wrapper .subtotal {
+  color: #1A1612 !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1.5px !important;
+}
+.widget-checkout .grand-total-wrapper .subtotal-price.grand-total {
+  color: #9E0B22 !important;
+  font-family: 'Georgia', serif !important;
+  font-size: 30px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+}
+.widget-checkout .promo-code-toggle-btn {
+  color: #9E0B22 !important;
+  font-weight: 600 !important;
+  text-decoration: underline !important;
+  font-size: 13px !important;
+  cursor: pointer !important;
+}
+.widget-checkout .discount-code-btn {
+  background: rgba(200, 16, 46, 0.12) !important;
+  color: #9E0B22 !important;
+  padding: 12px 20px !important;
+  border: 1px solid rgba(200, 16, 46, 0.5) !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  transition: all 0.2s ease !important;
+}
+.widget-checkout .discount-code-btn:hover {
+  background: #C8102E !important;
+  color: #000000 !important;
+}
+.widget-checkout .secured-checkout-wrapper {
+  margin-top: 22px !important;
+  padding-top: 18px !important;
+  border-top: 1px solid rgba(200, 16, 46, 0.35) !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+}
+.widget-checkout .secured-checkout-wrapper > div {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+.widget-checkout .secured-checkout-wrapper svg {
+  fill: #C8102E !important;
+  width: 20px !important;
+  height: 20px !important;
+}
+.widget-checkout .secured-checkout-wrapper span {
+  color: rgba(0, 0, 0, 0.6) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+}
+.widget-checkout .store-policies a {
+  color: #9E0B22 !important;
+  font-size: 12px !important;
+  text-decoration: underline !important;
+  margin-right: 14px !important;
+  display: inline-block !important;
+  margin-bottom: 8px !important;
+}
+.widget-checkout .store-policies a:hover {
+  color: #C8102E !important;
+}
+.widget-checkout .error-message {
+  color: #e25041 !important;
+  font-size: 13px !important;
+  margin-top: 8px !important;
+}
+.widget-checkout .checkout-spinner {
+  border-color: #C8102E !important;
+}
+.widget-checkout .free-shipping-bar {
+  display: none !important;
+}
+/* Само Наложен платеж — скрий всички други методи на плащане */
+.widget-checkout .payment-mehtods-wrapper .tick-wrapper {
+  display: none !important;
+}
+.widget-checkout .payment-mehtods-wrapper .tick-wrapper[data-payment="cod"] {
+  display: flex !important;
+}
+/* Скрий бутона "Следваща стъпка" — да остане само "Завърши поръчката" */
+.widget-checkout [data-role="next-step"] {
+  display: none !important;
+}
+/* Скрий всички полета за парола, login и регистрация */
+.widget-checkout [data-role="member-login"],
+.widget-checkout [data-role="password"],
+.widget-checkout [data-role="password-fields"],
+.widget-checkout [data-role="login-btn"],
+.widget-checkout [data-role="prompt-login"],
+.widget-checkout .password-fields-wrapper,
+.widget-checkout .checkout-info input[type="password"] {
+  display: none !important;
+}
+/* Скрий country selector / флагче към телефонния номер */
+.iti__flag,
+.iti__flag-container,
+.iti__selected-flag,
+.iti__arrow,
+.iti__country-list,
+.iti__dropdown-content,
+.iti--allow-dropdown .iti__flag-container,
+.iti--separate-dial-code .iti__selected-flag,
+.intl-tel-input .flag-container,
+.intl-tel-input .selected-flag,
+.intl-tel-input .country-list,
+.intl-tel-input .flag,
+.intl-tel-input .iti-flag,
+.intl-tel-input .arrow,
+select[name="phoneCountry"],
+select[name="phoneCountryCode"],
+select[name="phone_country"],
+select[name="phoneCountryIso"],
+.phone-country-select,
+.phone-country-wrapper,
+.phone-flag-wrapper,
+.country-flag,
+.country-code-select,
+.flag-dropdown,
+[class*="country-flag"],
+[class*="phoneCountry"],
+[class*="phone-country"],
+[class*="phone-flag"] {
+  display: none !important;
+}
+.widget-checkout input[type="tel"]::before,
+.widget-checkout input[type="tel"] + *::before,
+.widget-checkout .iti::before,
+.widget-checkout .intl-tel-input::before {
+  content: none !important;
+  display: none !important;
+}
+.widget-checkout .iti,
+.widget-checkout .intl-tel-input,
+.widget-checkout .iti--allow-dropdown,
+.widget-checkout .iti--separate-dial-code {
+  width: 100% !important;
+  display: block !important;
+  padding-left: 0 !important;
+}
+.widget-checkout .iti input[type="tel"],
+.widget-checkout .iti input.phone-input,
+.widget-checkout .intl-tel-input input[type="tel"],
+.widget-checkout .iti--allow-dropdown input[type="tel"],
+.widget-checkout .iti--separate-dial-code input[type="tel"],
+.widget-checkout input[type="tel"] {
+  padding-left: 16px !important;
+  margin-left: 0 !important;
+  width: 100% !important;
+  position: static !important;
+  background-image: none !important;
+}
+@media screen and (max-width: 768px) {
+  .widget-checkout .checkout-info[data-step="info"] {
+    padding: 22px 18px !important;
+    border-radius: 12px !important;
+  }
+  .widget-checkout .checkout-summary {
+    padding: 22px 18px !important;
+  }
+  .widget-checkout .checkout-info h3 {
+    font-size: 18px !important;
+  }
+  .widget-checkout .grand-total-wrapper .subtotal-price.grand-total {
+    font-size: 26px !important;
+  }
+  .widget-checkout [data-role="next-step"],
+  .widget-checkout [data-role="continue"] {
+    padding: 18px 24px !important;
+    font-size: 14px !important;
+    letter-spacing: 2px !important;
+  }
+}
+@media screen and (max-width: 480px) {
+  .widget-checkout .checkout-info .input-row {
+    flex-direction: column !important;
+    gap: 0 !important;
+  }
+  .widget-checkout .steps-breadcrumbs-inner {
+    padding: 10px 14px !important;
+    gap: 8px !important;
+  }
+  .widget-checkout .checkout-style-1 .checkout-step {
+    font-size: 10px !important;
+    letter-spacing: 1px !important;
+  }
+}
+
+/* ===== ДОПЪЛНЕНИЯ ЗА ТОЗИ ЧЕКАУТ (извън тествания шаблон) ===== */
+/* Доставка: Еконт / Pigeon */
+.widget-checkout #mw-shipping .mw-couriers-choose {
+  background: #FFFFFF !important;
+  border: 1.5px solid rgba(200, 16, 46, 0.35) !important;
+  border-radius: 10px !important;
+  padding: 12px 14px !important;
+  margin-bottom: 10px !important;
+  color: #1A1612 !important;
+}
+.widget-checkout #mw-shipping .mw-couriers-choose.mw-couriers-selected {
+  border-color: #C8102E !important;
+  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.18) !important;
+}
+.widget-checkout #mw-shipping .mw-table td,
+.widget-checkout #mw-shipping .mw-couriers-text,
+.widget-checkout #mw-shipping .mw-couriers-text i {
+  color: #1A1612 !important;
+  font-size: 15px !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+}
+.widget-checkout #mw-shipping input[type="radio"] {
+  accent-color: #C8102E !important;
+}
+.widget-checkout #mw-shipping .mw-couriers-menu {
+  border: 1.5px solid rgba(200, 16, 46, 0.45) !important;
+  border-radius: 8px !important;
+  background: #FFFFFF !important;
+}
+.widget-checkout #mw-shipping .mw-couriers-dd,
+.widget-checkout #mw-shipping .mw-couriers-dd-menu {
+  background: #FFFFFF !important;
+  color: #1A1612 !important;
+}
+.widget-checkout #mw-shipping .mw-couriers-office {
+  color: #1A1612 !important;
+  font-size: 13px !important;
+}
+.widget-checkout #mw-shipping .mw-couriers-office:hover {
+  background: #FFF6E0 !important;
+}
+.widget-checkout #mw-shipping .mw-error {
+  color: #e25041 !important;
+  font-size: 13px !important;
+}
+/* Допълнителни оферти (bump) */
+.widget-checkout .bump-wrapper > .tick-wrapper {
+  background: #FFF6E0 !important;
+  border-color: rgba(200, 16, 46, 0.55) !important;
+  border-radius: 14px !important;
+  color: #1A1612 !important;
+}
+.widget-checkout .bump-wrapper .bump-badge {
+  display: inline-block !important;
+  background: #C8102E !important;
+  color: #000000 !important;
+  font-weight: 800 !important;
+  font-size: 11px !important;
+  letter-spacing: 1.5px !important;
+  border-radius: 99px !important;
+  padding: 6px 12px !important;
+}
+.widget-checkout .bump-wrapper .bump-title,
+.widget-checkout .bump-wrapper h4 {
+  color: #1A1612 !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+}
+.widget-checkout .bump-wrapper .bump-description span {
+  color: rgba(0, 0, 0, 0.65) !important;
+  font-size: 13px !important;
+}
+.widget-checkout .bump-wrapper input[type="checkbox"] {
+  accent-color: #C8102E !important;
+}
+.widget-checkout .bump-wrapper .bump-add.inactive-bump {
+  background: #C8102E !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+  border-radius: 8px !important;
+  padding: 10px 16px !important;
+}
+.widget-checkout .bump-wrapper .bump-add.active-bump {
+  background: #1A1612 !important;
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+  border-radius: 8px !important;
+  padding: 10px 16px !important;
+}
+.widget-checkout .bump-wrapper .remove-bump {
+  color: #9E0B22 !important;
+  text-decoration: underline !important;
+}
+
+/* Телефон: скрит избор на държава (нова версия на полето) */
+.widget-checkout .iti__country-container,
+.widget-checkout .iti__selected-country,
+.widget-checkout .iti__dropdown-content {
+  display: none !important;
+}
+/* скритото поле остава скрито, когато полето с код е заредило */
+.widget-checkout input.phone-input-hidden:has(+ .iti) {
+  display: none !important;
+}
+
+/* червен бутон за поръчка */
+.widget-checkout [data-role="continue"] {
+  background: linear-gradient(100deg, #a50b23, #d4152f 50%, #a50b23) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 14px 34px -12px rgba(200, 16, 46, 0.7) !important;
+}
+.widget-checkout [data-role="continue"]:hover {
+  background: #e3263f !important;
+}
+/* Количка: снимка на продукта */
+.widget-checkout .cart-container .cart-row .image img {
+  border-radius: 8px !important;
+}
+</style>
+
+<div class="xmc">
+  <div class="xmc-cane" aria-hidden="true"></div>
+  <div class="xmc-top"><div class="xmc-wrap">
+    <div class="xmc-steps" aria-label="Стъпки на поръчката">
+      <div class="xmc-st xmc-done"><i>✓</i>Комплект</div><div class="xmc-ln"></div>
+      <div class="xmc-st xmc-now"><i>2</i>Данни</div><div class="xmc-ln xmc-off"></div>
+      <div class="xmc-st"><i>3</i>Готово</div>
+    </div>
+    <h2 class="xmc-h">Още една стъпка <em>до подаръка</em></h2>
+    <p class="xmc-sub">Име, телефон, населено място и офис на Еконт или адрес – това е всичко. Нищо не плащаш сега.</p>
+    <div class="xmc-set">
+      <div class="xmc-set-k">🎄 Коледен комплект</div>
+      <div class="xmc-set-name">5 арабски парфюма × 50 мл<br>+ подарък изненада</div>
+      <div class="xmc-set-list">3 дамски + 2 мъжки · в кутия, готов за подаряване</div>
+      <div class="xmc-set-price">29,90 €</div>
+    </div>
+    <div class="xmc-cod"><i>💶</i><div><b>Наложен платеж</b><span>Без карта и без предплащане – плащаш на куриера при получаване.</span></div></div>
+    <div class="xmc-down">Попълни формата<em>↓</em></div>
+  </div></div>
+</div>
+
+<div class="xmc xmc-bottom" id="xmcBottom" style="display:none">
+  <div class="xmc-wrap">
+    <div class="xmc-qa">
+      <details><summary>Трябва ли да платя сега?</summary><p>Не. Плащаш с наложен платеж на куриера, когато получиш пратката.</p></details>
+      <details><summary>Колко струва доставката?</summary><p>Зависи дали е до офис на Еконт или до адрес. Сумата се вижда във формата, преди да потвърдиш.</p></details>
+      <details><summary>Готов ли е за подарък?</summary><p>Да. Комплектът пристига в кутия, готов за подаряване. Кутията не е подаръчна опаковка – добави панделка и картичка, ако искаш.</p></details>
+    </div>
+    <a href="#" class="xmc-up" id="xmcUp">↑ Обратно към формата</a>
+    <div class="xmc-foot"><b>UNI ARABIAN</b><span>© 2026 · Всички права запазени</span></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function wc(){ return document.querySelector('.widget-checkout'); }
+  /* 1. Блокът с въпросите отива точно под чекаута */
+  function placeBottom(){
+    var b=document.getElementById('xmcBottom'), w=wc();
+    if(!b||!w) return false;
+    var host=w.querySelector('.main-widget-content')||w;
+    if(b.parentNode!==host||host.lastElementChild!==b) host.appendChild(b);
+    b.style.display='';
+    return true;
+  }
+  /* 2. Телефонът винаги с България (+359), флагчето е скрито */
+  function phoneBG(){
+    var api=window.intlTelInput||window.intlTelInputGlobals; if(!api||!api.getInstance) return;
+    document.querySelectorAll('.widget-checkout input.iti__tel-input').forEach(function(inp){
+      try{ var it=api.getInstance(inp); if(it&&it.getSelectedCountryData&&it.getSelectedCountryData().iso2!=='bg') it.setCountry('bg'); }catch(e){}
+    });
+  }
+  /* 3. Наложен платеж е избран по подразбиране */
+  function codDefault(){
+    var cod=document.querySelector('.widget-checkout [data-payment="cod"] input[type="radio"]');
+    if(cod&&!cod.checked) cod.click();
+  }
+  /* 4. Без bump „продукт изненада“ (подаръкът изненада вече е в коледния комплект) */
+  function noSurprise(){
+    document.querySelectorAll('.widget-checkout .bump-wrapper').forEach(function(w){
+      if(/изненада/i.test(w.textContent)){ w.classList.add('xmc-nobump'); var cb=w.querySelector('input[type="checkbox"]'); if(cb&&cb.checked) cb.click(); }
+    });
+  }
+  var up=document.getElementById('xmcUp');
+  if(up) up.addEventListener('click',function(e){ var w=wc(); if(w){ e.preventDefault(); w.scrollIntoView({behavior:'smooth',block:'start'}); } });
+  var tries=0;
+  (function tick(){
+    var ok=placeBottom(); phoneBG(); codDefault(); noSurprise();
+    if(++tries<20&&!(ok&&tries>6)) setTimeout(tick,500);
+  })();
+})();
+</script>
