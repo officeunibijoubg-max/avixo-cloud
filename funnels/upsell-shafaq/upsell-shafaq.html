@@ -1,0 +1,277 @@
+<!-- ===================== ЪПСЕЛ · SHAFAQ + SHAFAQ INTENSE 2 × 100 ML · 13.90 € ===================== -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Montserrat:wght@400;500;600;700;800&display=swap');
+/* платформата слага float на някои елементи – тук не ни трябва */
+#sq#sq *{ float:none !important; }
+#sq{ --pink:#b5536b; --pink-rgb:181,83,107; --gold:#b8922c; --gold-rgb:184,146,44; --hot:#e9a8b6; --ink:#fffafa; --card:#ffffff; --text:#2a1a0e; --muted:rgba(42,26,14,.66); --ok:#1fa463; --goldd:#8a6a12; font-family:'Montserrat',Arial,sans-serif !important; color:var(--text) !important; background:var(--ink) !important; line-height:1.55 !important; overflow:hidden !important; position:relative !important; }
+#sq *{ box-sizing:border-box !important; }
+#sq img{ max-width:100% !important; display:block !important; }
+#sq .sq-wrap{ max-width:760px !important; margin:0 auto !important; padding:0 16px !important; position:relative !important; z-index:2 !important; }
+#sq .sq-bg{ position:absolute !important; inset:0 !important; z-index:0 !important; pointer-events:none !important; background:radial-gradient(520px 380px at 0% 0%, rgba(var(--pink-rgb),.14), transparent 70%), radial-gradient(520px 380px at 100% 35%, rgba(var(--gold-rgb),.20), transparent 70%), radial-gradient(520px 380px at 10% 95%, rgba(var(--pink-rgb),.10), transparent 70%), linear-gradient(180deg,#fffaf8,#fdeff0) !important; }
+
+@keyframes sqNeon{
+  0%,28%  { border-color:var(--pink); box-shadow:0 0 0 3px rgba(var(--pink-rgb),.12),0 10px 34px rgba(var(--pink-rgb),.28); }
+  33%,61% { border-color:var(--gold); box-shadow:0 0 0 3px rgba(var(--gold-rgb),.18),0 10px 34px rgba(var(--gold-rgb),.38); }
+  66%,95% { border-color:var(--hot);  box-shadow:0 0 0 3px rgba(233,168,182,.18),0 10px 34px rgba(233,168,182,.35); }
+  100%    { border-color:var(--pink); box-shadow:0 0 0 3px rgba(var(--pink-rgb),.12),0 10px 34px rgba(var(--pink-rgb),.28); }
+}
+@keyframes sqNeonText{
+  0%,28%  { text-shadow:0 0 14px rgba(var(--pink-rgb),.35); }
+  33%,61% { text-shadow:0 0 14px rgba(var(--gold-rgb),.55); }
+  66%,95% { text-shadow:0 0 14px rgba(233,168,182,.5); }
+  100%    { text-shadow:0 0 14px rgba(var(--pink-rgb),.35); }
+}
+@keyframes sqFlicker{ 0%,18%,22%,25%,53%,57%,100%{opacity:1} 20%,24%,55%{opacity:.35} }
+@keyframes sqGrad{ 0%,100%{background-position:0 0} 50%{background-position:100% 0} }
+@keyframes sqPulse{ 0%,100%{ transform:scale(1) } 50%{ transform:scale(1.03) } }
+@keyframes sqShake{ 0%,90%,100%{ transform:rotate(0) } 92%{ transform:rotate(-3deg) } 94%{ transform:rotate(3deg) } 96%{ transform:rotate(-2deg) } 98%{ transform:rotate(2deg) } }
+@keyframes sqBurst{ to{ transform:translate(var(--x),var(--y)) rotate(160deg) scale(.5); opacity:0 } }
+#sq .sq-neon{ border-width:2px !important; border-style:solid !important; border-color:var(--pink); animation:sqNeon 7.5s linear infinite !important; }
+#sq .sq-neon.sq-d1{ animation-delay:-2.5s !important; } #sq .sq-neon.sq-d2{ animation-delay:-5s !important; }
+#sq .sq-nt{ color:#fff !important; animation:sqNeonText 7.5s linear infinite, sqFlicker 6s linear infinite !important; }
+
+/* горна лента: поръчката е приета */
+#sq .sq-okbar{ position:relative !important; z-index:3 !important; display:flex !important; align-items:center !important; justify-content:center !important; gap:10px !important; padding:12px 14px !important; background:#06140d !important; border-bottom:1px solid rgba(62,224,143,.5) !important; font:800 13px/1.3 'Montserrat',sans-serif !important; color:var(--ok) !important; text-align:center !important; }
+#sq .sq-okbar i{ flex:none !important; width:24px !important; height:24px !important; border-radius:50% !important; display:flex !important; align-items:center !important; justify-content:center !important; font-style:normal !important; color:#000 !important; background:var(--ok) !important; box-shadow:0 0 12px rgba(62,224,143,.8); }
+
+/* стъпки */
+#sq .sq-steps{ display:flex !important; align-items:center !important; justify-content:center !important; gap:8px !important; margin:22px auto 10px !important; max-width:460px !important; }
+#sq .sq-st{ display:flex !important; flex-direction:column !important; align-items:center !important; gap:6px !important; font:700 10px/1.2 'Montserrat',sans-serif !important; letter-spacing:1.3px !important; text-transform:uppercase !important; color:var(--muted) !important; text-align:center !important; }
+#sq .sq-st b{ width:32px !important; height:32px !important; border-radius:50% !important; display:flex !important; align-items:center !important; justify-content:center !important; font:700 13px/1 'Unbounded',sans-serif !important; border-width:2px !important; border-style:solid !important; border-color:rgba(255,255,255,.2); color:var(--muted) !important; }
+#sq .sq-st.sq-done b{ background:var(--ok) !important; border-color:var(--ok); color:#000 !important; }
+#sq .sq-st.sq-now{ color:var(--text) !important; }
+#sq .sq-st.sq-now b{ background:var(--pink) !important; border-color:var(--pink); color:#000 !important; box-shadow:0 0 16px rgba(var(--pink-rgb),.9); }
+#sq .sq-ln{ flex:1 !important; max-width:60px !important; height:2px !important; margin-bottom:22px !important; border-radius:2px !important; background:linear-gradient(90deg,var(--ok),var(--pink)) !important; }
+#sq .sq-ln.sq-off{ background:rgba(255,255,255,.15) !important; }
+
+/* заглавие */
+#sq .sq-head{ text-align:center !important; padding:6px 0 4px !important; }
+#sq .sq-wait{ display:inline-block !important; font:900 clamp(30px,9vw,54px)/1 'Unbounded',sans-serif !important; letter-spacing:1px !important; margin:6px 0 10px !important; color:var(--gold) !important; text-shadow:0 0 14px rgba(var(--gold-rgb),.9),0 0 34px rgba(var(--gold-rgb),.6); animation:sqShake 4s ease-in-out infinite !important; }
+#sq .sq-kicker{ font:800 12px/1.4 'Montserrat',sans-serif !important; letter-spacing:2.5px !important; text-transform:uppercase !important; color:var(--muted) !important; margin:0 0 10px !important; }
+#sq .sq-h1{ font:900 clamp(22px,6.4vw,40px)/1.12 'Unbounded',sans-serif !important; margin:0 0 12px !important; text-wrap:balance !important; }
+#sq .sq-lead{ max-width:540px !important; margin:0 auto 22px !important; color:var(--muted) !important; font-size:16px !important; }
+#sq .sq-lead b{ color:var(--text) !important; }
+
+/* оферта */
+#sq .sq-offer{ border-radius:26px !important; padding:10px 10px 22px !important; background:var(--card) !important; text-align:center !important; }
+#sq .sq-img{ position:relative !important; border-radius:18px !important; overflow:hidden !important; margin-bottom:18px !important; }
+#sq .sq-img-go{ cursor:pointer !important; }
+#sq .sq-mini .sq-ph img{ object-fit:contain !important; }
+#sq .sq-never{ display:inline-block !important; margin:2px auto 14px !important; padding:10px 16px !important; border-radius:12px !important; background:#fff1f3 !important; border-width:1.5px !important; border-style:dashed !important; border-color:#b5536b; color:#7a2f42 !important; font:700 14px/1.35 'Montserrat',sans-serif !important; text-align:center !important; animation:sqNeverPulse 2.4s ease-in-out infinite !important; }
+#sq .sq-never b{ color:#b3261e !important; font-weight:900 !important; text-transform:uppercase !important; }
+#sq .sq-never2{ display:block !important; margin:12px auto 0 !important; max-width:420px !important; font-size:13px !important; }
+@keyframes sqNeverPulse{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.03); } }
+#sq .sq-offer .sq-prices{ margin-top:34px !important; }
+#sq .sq-img img{ width:100% !important; height:auto !important; aspect-ratio:1/1 !important; }
+#sq .sq-flag{ position:absolute !important; top:12px !important; left:12px !important; font:800 11px/1 'Montserrat',sans-serif !important; letter-spacing:1.5px !important; padding:9px 12px !important; border-radius:99px !important; color:#000 !important; background:var(--gold) !important; box-shadow:0 0 16px rgba(var(--gold-rgb),.9); }
+#sq .sq-name{ font:900 clamp(18px,5vw,26px)/1.2 'Unbounded',sans-serif !important; margin:0 0 6px !important; }
+#sq .sq-name .sq-p{ color:var(--pink) !important; text-shadow:0 0 14px rgba(var(--pink-rgb),.8); }
+#sq .sq-name .sq-g{ color:var(--gold) !important; text-shadow:0 0 14px rgba(var(--gold-rgb),.8); }
+#sq .sq-spec{ font:700 12px/1.3 'Montserrat',sans-serif !important; letter-spacing:2px !important; color:var(--muted) !important; margin-bottom:18px !important; }
+#sq .sq-prices{ display:flex !important; align-items:center !important; justify-content:center !important; gap:14px !important; flex-wrap:wrap !important; margin-bottom:6px !important; }
+#sq .sq-was{ font:700 20px/1 'Unbounded',sans-serif !important; color:var(--muted) !important; text-decoration:line-through !important; text-decoration-color:var(--pink) !important; text-decoration-thickness:3px !important; }
+#sq .sq-price{ position:relative !important; font:900 clamp(46px,13vw,72px)/1 'Unbounded',sans-serif !important; padding:14px 22px !important; border-radius:18px !important; background:#000 !important; }
+#sq .sq-price small{ font-size:.42em !important; vertical-align:super !important; margin-left:2px !important; }
+#sq .sq-badge{ position:absolute !important; top:-40px !important; right:-34px !important; width:66px !important; height:66px !important; border-radius:50% !important; display:flex !important; flex-direction:column !important; align-items:center !important; justify-content:center !important; font:900 16px/1 'Unbounded',sans-serif !important; white-space:nowrap !important; color:#000 !important; background:var(--gold) !important; box-shadow:0 0 0 3px #000,0 0 20px rgba(var(--gold-rgb),.95); transform:rotate(10deg); }
+#sq .sq-badge small{ font:800 7.5px/1.1 'Montserrat',sans-serif !important; letter-spacing:.5px !important; margin-top:4px !important; text-transform:uppercase !important; }
+#sq .sq-save{ display:inline-block !important; margin:14px 0 4px !important; font:800 13px/1 'Montserrat',sans-serif !important; letter-spacing:1px !important; padding:10px 16px !important; border-radius:99px !important; color:#000 !important; background:linear-gradient(90deg,var(--pink),var(--gold)) !important; }
+#sq .sq-only{ font-size:13px !important; color:var(--muted) !important; margin:6px 0 0 !important; }
+
+/* двата аромата */
+#sq .sq-duo{ display:grid !important; grid-template-columns:1fr 1fr !important; gap:12px !important; margin:22px 0 0 !important; }
+#sq .sq-mini{ border-radius:18px !important; padding:8px 8px 14px !important; background:var(--card) !important; text-align:center !important; }
+#sq .sq-mini .sq-ph{ aspect-ratio:1/1 !important; border-radius:12px !important; overflow:hidden !important; background:#fff !important; margin-bottom:10px !important; }
+#sq .sq-mini .sq-ph img{ width:100% !important; height:100% !important; object-fit:cover !important; }
+#sq .sq-mini .sq-ph.sq-half{ aspect-ratio:1/1.8 !important; }
+#sq .sq-mini .sq-half img{ width:200% !important; max-width:none !important; height:auto !important; object-fit:fill !important; margin-top:-10% !important; }
+#sq .sq-mini b{ display:block !important; font:700 13px/1.2 'Unbounded',sans-serif !important; }
+#sq .sq-mini.sq-pk b{ color:var(--pink) !important; text-shadow:0 0 12px rgba(var(--pink-rgb),.7); }
+#sq .sq-mini.sq-gd b{ color:var(--gold) !important; text-shadow:0 0 12px rgba(var(--gold-rgb),.7); }
+#sq .sq-mini small{ display:block !important; font-size:11px !important; letter-spacing:1px !important; color:var(--muted) !important; margin:4px 0 6px !important; }
+#sq .sq-mini span{ display:block !important; font-size:12px !important; color:var(--text) !important; line-height:1.4 !important; }
+
+/* предимства */
+#sq .sq-why{ display:grid !important; gap:10px !important; margin:22px 0 0 !important; text-align:left !important; }
+#sq .sq-why div{ display:flex !important; gap:12px !important; align-items:center !important; padding:13px 15px !important; border-radius:14px !important; background:var(--card) !important; font-weight:600 !important; font-size:14px !important; }
+#sq .sq-why div i{ flex:none !important; width:30px !important; height:30px !important; border-radius:50% !important; display:flex !important; align-items:center !important; justify-content:center !important; font-style:normal !important; color:#000 !important; background:linear-gradient(135deg,var(--pink),var(--gold)) !important; }
+
+/* бутони ДА / НЕ */
+#sq .sq-actions{ display:flex !important; flex-direction:column !important; align-items:center !important; gap:12px !important; margin:26px 0 0 !important; }
+#sq a.sq-yes{ display:flex !important; flex-direction:column !important; align-items:center !important; justify-content:center !important; gap:6px !important; width:100% !important; max-width:480px !important; text-align:center !important; text-decoration:none !important; cursor:pointer !important; padding:20px 16px !important; border-radius:18px !important; color:#000 !important; background:linear-gradient(100deg,var(--pink),var(--hot) 45%,var(--gold)) !important; background-size:220% 100% !important; animation:sqGrad 5s ease-in-out infinite, sqPulse 2.2s ease-in-out infinite !important; box-shadow:0 0 0 2px rgba(255,255,255,.14),0 0 34px rgba(var(--pink-rgb),.6),0 0 60px rgba(var(--gold-rgb),.3); }
+#sq a.sq-yes b{ font:900 14px/1.25 'Unbounded',sans-serif !important; letter-spacing:.5px !important; text-transform:uppercase !important; }
+#sq a.sq-yes small{ font:700 12px/1.2 'Montserrat',sans-serif !important; letter-spacing:.5px !important; }
+#sq a.sq-yes:active{ transform:scale(.97); }
+#sq a.sq-no{ display:inline-block !important; font:600 13px/1.3 'Montserrat',sans-serif !important; color:#5a2a36 !important; text-decoration:none !important; cursor:pointer !important; padding:10px 18px !important; border-radius:12px !important; border-width:1.5px !important; border-style:solid !important; border-color:rgba(42,26,14,.28); background:#fff !important; text-align:center !important; max-width:340px !important; box-shadow:0 3px 10px -6px rgba(42,26,14,.4); }
+#sq a.sq-no:hover{ color:var(--text) !important; }
+#sq .sq-note{ text-align:center !important; font-size:12px !important; color:var(--muted) !important; margin:10px 0 0 !important; }
+
+/* отзиви */
+#sq .sq-sec-t{ text-align:center !important; font:900 clamp(20px,5.6vw,30px)/1.2 'Unbounded',sans-serif !important; margin:40px 0 8px !important; }
+#sq .sq-sec-s{ text-align:center !important; color:var(--muted) !important; margin:0 0 18px !important; font-size:14px !important; }
+#sq .sq-revs{ display:grid !important; gap:10px !important; }
+#sq .sq-rev{ border-radius:14px !important; padding:5px !important; background:#fff !important; }
+#sq .sq-rev img{ width:100% !important; height:auto !important; border-radius:10px !important; }
+
+
+/* ===== СВЕТЛА ТЕМА ===== */
+#sq .sq-nt{ color:var(--pink) !important; }
+#sq .sq-okbar{ background:#e9f9f0 !important; border-bottom:1px solid rgba(31,164,99,.35) !important; color:#14794a !important; }
+#sq .sq-okbar i{ color:#fff !important; box-shadow:none !important; }
+#sq .sq-st b{ border-color:rgba(42,26,14,.18) !important; background:#fff !important; }
+#sq .sq-st.sq-done b{ color:#fff !important; }
+#sq .sq-st.sq-now b{ color:#fff !important; box-shadow:0 4px 14px rgba(var(--pink-rgb),.45) !important; }
+#sq .sq-ln.sq-off{ background:rgba(42,26,14,.12) !important; }
+#sq .sq-wait{ color:var(--goldd) !important; text-shadow:0 2px 0 #fff,0 0 18px rgba(var(--gold-rgb),.55) !important; }
+#sq .sq-offer, #sq .sq-mini, #sq .sq-why div{ background:#ffffff !important; }
+#sq .sq-offer{ box-shadow:0 18px 50px -20px rgba(var(--pink-rgb),.45) !important; }
+#sq .sq-why div{ box-shadow:0 6px 20px -10px rgba(42,26,14,.25) !important; border:1px solid rgba(var(--pink-rgb),.15) !important; }
+#sq .sq-name .sq-p{ text-shadow:none !important; }
+#sq .sq-name .sq-g{ color:var(--goldd) !important; text-shadow:none !important; }
+#sq .sq-mini.sq-pk b{ text-shadow:none !important; }
+#sq .sq-mini.sq-gd b{ color:var(--goldd) !important; text-shadow:none !important; }
+#sq .sq-price{ background:#fff !important; color:var(--text) !important; }
+#sq .sq-badge{ box-shadow:0 0 0 3px #fff,0 6px 18px rgba(var(--gold-rgb),.6) !important; }
+#sq .sq-flag{ box-shadow:0 4px 14px rgba(var(--gold-rgb),.6) !important; }
+#sq .sq-save{ color:#fff !important; background:#9c3f56 !important; }
+#sq a.sq-yes{ color:#fff !important; background:linear-gradient(100deg,#c4566f,#8e3048 50%,#c4566f) !important; background-size:220% 100% !important; box-shadow:0 14px 34px -10px rgba(var(--pink-rgb),.7) !important; }
+#sq a.sq-no:hover{ color:var(--text) !important; border-color:rgba(42,26,14,.5) !important; }
+#sq .sq-rev{ border:1px solid rgba(42,26,14,.1) !important; box-shadow:0 6px 18px -10px rgba(42,26,14,.3) !important; }
+#sq .sq-burst{ position:fixed !important; z-index:9999 !important; pointer-events:none !important; font-size:18px !important; animation:sqBurst 1s ease-out forwards; }
+#sq .sq-pad{ padding:0 0 46px !important; }
+@media (min-width:760px){
+  #sq a.sq-yes b{ font-size:17px !important; letter-spacing:1px !important; }
+  #sq .sq-offer{ padding:14px 14px 28px !important; }
+  #sq .sq-why{ grid-template-columns:1fr 1fr !important; }
+}
+@media (prefers-reduced-motion:reduce){
+  #sq#sq *, #sq#sq *::before, #sq#sq *::after{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition:none !important; }
+}
+</style>
+
+<div id="sq">
+  <div class="sq-bg"></div>
+  <div class="sq-okbar"><i>✓</i><span>Поръчката ти е приета! Не затваряй страницата – имаме нещо специално за теб.</span></div>
+
+  <div class="sq-wrap sq-pad">
+    <div class="sq-steps" aria-label="Стъпки">
+      <div class="sq-st sq-done"><b>✓</b>Поръчка</div>
+      <div class="sq-ln"></div>
+      <div class="sq-st sq-now"><b>2</b>Специална<br>оферта</div>
+      <div class="sq-ln sq-off"></div>
+      <div class="sq-st"><b>3</b>Готово</div>
+    </div>
+
+    <div class="sq-head">
+      <div class="sq-wait">ЧАКАЙ!</div>
+      <p class="sq-kicker">Пратката ти още не е тръгнала</p>
+      <div class="sq-never">⚠️ Тази оферта няма да видиш <b>никога повече</b></div>
+      <h1 class="sq-h1">+2 парфюма по 100 ml в пратката ти <span class="sq-nt">само за 13.90 €</span></h1>
+      <p class="sq-lead">Добави <b>Shafaq</b> – свеж и чувствен, и <b>Shafaq Intense</b> – дълбок и ориенталски (2 × 100 ml). Тръгват <b>в същата пратка</b> с поръчката ти. <b>13.90 € за двата</b>, плащаш при получаване.</p>
+    </div>
+
+    <div class="sq-offer sq-neon">
+      <div class="sq-img sq-img-go" data-up="yes" role="button" tabindex="0" aria-label="Да, добави ги към пратката за 13.90 €">
+        <img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/ChatGPT_Image_Mar_5_2026_02_04_12_AM-2670526.png?format=webp" alt="Shafaq Intense и Shafaq, 2 × 100 ml" width="1024" height="1024">
+      </div>
+      <div class="sq-name"><span class="sq-p">SHAFAQ</span> + <span class="sq-g">SHAFAQ INTENSE</span></div>
+      <div class="sq-spec">КОМПЛЕКТ · 2 × 100 ML</div>
+      <div class="sq-prices">
+        <div class="sq-price sq-neon sq-d1">13.90<small>€</small><span class="sq-badge">2 бр.<small>в комплекта</small></span></div>
+      </div>
+      <p class="sq-only">Цената е за целия комплект.</p>
+      <div class="sq-never sq-never2">Само сега, само на тази страница. Ако я затвориш, <b>офертата изчезва завинаги</b>.</div>
+
+      <div class="sq-actions">
+        <a href="#" class="sq-yes" data-up="yes" data-burst><b>Да, добави ги към пратката ➜</b><small>2 парфюма × 100 ml · 13.90 € за двата</small></a>
+        <a href="#" class="sq-no" data-up="no">Не, отказвам се от 2 парфюма за 13.90 €</a>
+      </div>
+    </div>
+
+    <div class="sq-duo">
+      <div class="sq-mini sq-pk sq-neon sq-d1">
+        <div class="sq-ph sq-half"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/ChatGPT_Image_Mar_5_2026_02_04_12_AM-2670526.png?format=webp" alt="Shafaq 100 ml" width="1024" height="1024" loading="lazy" style="margin-left:-100% !important;margin-top:-10% !important"></div>
+        <b>SHAFAQ</b><small>🤍 СВЕЖ, ЧУВСТВЕН · 100 ML</small>
+        <span>Бергамот, портокал, кокос, иланг-иланг, сандалово дърво и мускус.</span>
+      </div>
+      <div class="sq-mini sq-gd sq-neon sq-d2">
+        <div class="sq-ph sq-half"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/ChatGPT_Image_Mar_5_2026_02_04_12_AM-2670526.png?format=webp" alt="Shafaq Intense 100 ml" width="1024" height="1024" loading="lazy"></div>
+        <b>SHAFAQ INTENSE</b><small>🖤 ДЪЛБОК, ОРИЕНТАЛСКИ · 100 ML</small>
+        <span>Лавандула, индийско орехче, кедрово дърво, пачули и боб тонка.</span>
+      </div>
+    </div>
+
+    <div class="sq-why">
+      <div><i>💑</i>Shafaq за нея, Shafaq Intense за него – или и двата за теб</div>
+      <div><i>💶</i>13.90 € за целия комплект от 2 × 100 ml</div>
+      <div><i>📦</i>Тръгват в същата пратка с поръчката ти</div>
+      <div><i>🎁</i>Чудесни и за подарък – за празниците или за близък човек</div>
+      <div><i>🤝</i>Плащаш на куриера при получаване, заедно с поръчката</div>
+    </div>
+
+    <div class="sq-actions">
+      <a href="#" class="sq-yes" data-up="yes" data-burst><b>Да, искам ги за 13.90 € ➜</b><small>Shafaq + Shafaq Intense · 2 × 100 ml</small></a>
+      <a href="#" class="sq-no" data-up="no">Не, благодаря – не искам 2 парфюма на тази цена</a>
+    </div>
+
+    <h2 class="sq-sec-t">Какво казват <span class="sq-nt">клиентите</span></h2>
+    <p class="sq-sec-s">Отзиви от клиенти, които вече получиха поръчката си.</p>
+    <div class="sq-otz" style="max-width:720px !important;margin:0 auto !important;border-radius:16px !important;overflow:hidden !important;background:#fff !important"><iframe src="https://potvardi.com/otzivi.php?k=97bc78218d48de8b&embed=1" title="Отзиви от клиенти" style="display:block !important;width:100% !important;height:520px !important;border:0 !important" loading="lazy"></iframe></div>
+
+    <div class="sq-actions">
+      <a href="#" class="sq-yes" data-up="yes" data-burst><b>Добави ги за 13.90 € ➜</b><small>Последен шанс – няма да я видиш повече</small></a>
+      <a href="#" class="sq-no" data-up="no">Не, благодаря – продължи без офертата</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var root=document.getElementById('sq'); if(!root) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function burst(x,y){
+    if(reduce) return; var em=['✨','🔥','💛','✦','🧡','💥'];
+    for(var i=0;i<16;i++){ var b=document.createElement('span'); b.className='sq-burst'; b.textContent=em[i%em.length];
+      var a=Math.random()*Math.PI*2, d=60+Math.random()*100; b.style.left=x+'px'; b.style.top=y+'px';
+      b.style.setProperty('--x',Math.cos(a)*d+'px'); b.style.setProperty('--y',Math.sin(a)*d+'px');
+      root.appendChild(b); setTimeout(function(n){ n.remove(); },1050,b); }
+  }
+  /* ▼▼▼ КЪДЕ ОТИВА КЛИЕНТЪТ СЛЕД „ДА“ И СЛЕД „НЕ“ ▼▼▼ */
+  /* Празно = след „Да“ и „Не“ платформата сама води към следващата стъпка на фунията (thank you).
+     Ако тук сложиш адрес, и двата бутона водят натам. */
+  var UP_THANK_YOU = 'https://uni-arabian.eu/ty';
+  var UP_FALLBACK = 'https://uni-arabian.eu/ty';
+
+  function go(u){ try{ window.top.location.href=u; }catch(x){ window.location.href=u; } }
+  /* Истинският бутон на платформата (widget „Upsell Button“) – той добавя продукта към поръчката.
+     Скриваме го; нашите бутони го натискат вместо клиента. */
+  function nativeYes(){ return document.querySelector('.upsell-positive-action'); }
+  function hideNative(){
+    var y=nativeYes(); if(!y) return;
+    var w=y.closest('.widget-row')||y.closest('.widget')||y.parentNode;
+    if(w && !w.contains(root)){ ['position:absolute','left:-9999px','top:0','width:1px','height:1px','overflow:hidden','opacity:0'].forEach(function(d){ var kv=d.split(':'); w.style.setProperty(kv[0],kv[1],'important'); }); }
+  }
+  hideNative(); setTimeout(hideNative,800); setTimeout(hideNative,2500);
+  /* след успешно добавяне платформата отива на „следващата стъпка“ – пращаме към нашата thank you */
+  function hookThankYou(){
+    var W=window.WebPlatform; if(!W||!W.Store||W.Store.__upHooked) return;
+    W.Store.goToThankYouPage=function(){ go(UP_THANK_YOU); }; W.Store.__upHooked=true;
+    if(W.Funnels){ W.Funnels.show=function(){ go(UP_THANK_YOU); }; }
+  }
+  var busy=false;
+  function accept(){
+    if(busy) return; busy=true;
+    root.querySelectorAll('[data-up="yes"]').forEach(function(b){ b.style.setProperty('opacity','.6','important'); b.style.setProperty('pointer-events','none','important'); });
+    var y=nativeYes();
+    if(y){ if(UP_THANK_YOU) hookThankYou(); y.click(); }
+    else { if(window.console) console.warn('[ъпсел] Липсва widget „Upsell Button“ на страницата – продуктът НЕ е добавен.'); go(UP_THANK_YOU||UP_FALLBACK); }
+  }
+  /* „Не“ натиска „Не, благодаря“ на платформата – тя води към следващата стъпка */
+  function decline(){ var n=document.querySelector('.upsell-negative-action'); if(!UP_THANK_YOU&&n){ n.click(); } else go(UP_THANK_YOU||UP_FALLBACK); }
+  root.addEventListener('click',function(e){
+    var t=e.target.closest('[data-up]'); if(!t) return; e.preventDefault();
+    if(t.getAttribute('data-up')==='yes'){ burst(e.clientX,e.clientY); setTimeout(accept, reduce?0:350); }
+    else decline();
+  });
+})();
+</script>
+<!-- ===================== /ЪПСЕЛ ===================== -->
