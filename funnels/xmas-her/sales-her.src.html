@@ -1,0 +1,369 @@
+<!-- =====================================================================
+     КОЛЕДЕН ПОДАРЪК ЗА НЕЯ · LARA PINK + ECLAT BANOFFEE + GREAT GIRL ПОДАРЪК · 25.90 € — ЛЕНДИНГ
+     Един HTML (code) блок най-отгоре. Префикс cg-.
+     Чекаутът е най-долу на същата страница (отделен елемент) – бутоните плъзгат до него.
+     БАНЕРИТЕ: качи 4-те коледни банера в ConvertBuilder и сложи линковете им в CG_BANNERS (в настройките най-долу в кода).
+     ===================================================================== -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600;700;800&display=swap');
+#cg, #cg *, #cg *::before, #cg *::after { box-sizing:border-box; }
+#cg#cg * { float:none; }
+#cg { --bor:#7a0f24; --bor2:#4a0716; --red:#c8102e; --gold:#d6a84f; --gold2:#f3d58c; --pine:#0b3a2c; --cream:#fff8ee; --ink:#1d1a16; --muted:rgba(29,26,22,.68);
+  display:block; width:100%; max-width:100%; margin:0; padding:0 0 10px; overflow:hidden; position:relative;
+  background:linear-gradient(180deg,#fffaf3,#fff3e6); color:var(--ink); font-family:'Golos Text',Arial,sans-serif; line-height:1.55; text-align:center; -webkit-font-smoothing:antialiased; }
+#cg h1, #cg h2, #cg h3, #cg p, #cg div, #cg section, #cg header, #cg span, #cg a, #cg img, #cg b, #cg i, #cg em, #cg small, #cg strong, #cg details, #cg summary, #cg figure { margin:0; padding:0; border-width:0; border-style:none; background:none; }
+#cg i, #cg em { font-style:normal; }
+#cg img { max-width:100%; height:auto; display:block; }
+#cg .cg-wrap { max-width:760px; margin:0 auto; padding:0 16px; position:relative; z-index:2; }
+#cg h2 { font:800 30px/1.12 'Playfair Display',Georgia,serif; color:var(--bor); margin-bottom:8px; text-wrap:balance; }
+#cg h2 em { color:var(--pine); font-style:italic; }
+#cg .cg-lead { font-size:15.5px; color:var(--muted); max-width:520px; margin:0 auto; }
+#cg .cg-tag { display:inline-flex; align-items:center; gap:6px; font:600 12.5px/1 'Oswald',sans-serif; letter-spacing:2.5px; text-transform:uppercase; color:var(--pine); margin-bottom:10px; }
+#cg .cg-tag::before, #cg .cg-tag::after { content:''; width:22px; height:1.5px; background:var(--gold); }
+
+/* горна лента */
+#cg .cg-top { background:var(--bor2); border-bottom:2px solid var(--gold); overflow:hidden; white-space:nowrap; padding:8px 0; position:relative; z-index:5; }
+#cg .cg-run { display:flex; width:max-content; align-items:center; gap:18px; padding-left:18px; animation:cgRun 30s linear infinite; }
+#cg .cg-run b, #cg .cg-run em { font:600 13.5px/1 'Oswald',sans-serif; letter-spacing:2px; text-transform:uppercase; color:#fff; }
+#cg .cg-run em { color:var(--gold2); }
+#cg .cg-run i { font-size:12px; line-height:1; }
+@keyframes cgRun { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+/* бутони */
+#cg .cg-btnw { margin-top:20px; }
+#cg a.cg-cta { position:relative; display:block; width:100%; max-width:480px; margin:0 auto; padding:17px 14px 15px; border-radius:16px; overflow:hidden;
+  background:linear-gradient(180deg,#d8243f,#a50f2a 55%,#7a0f24); color:#fff; text-decoration:none; text-align:center;
+  font:700 21px/1.15 'Oswald',Impact,sans-serif; letter-spacing:1.4px; text-transform:uppercase; white-space:nowrap; cursor:pointer;
+  border:2px solid var(--gold); animation:cgPulse 2.4s ease-in-out infinite; }
+#cg a.cg-cta::after { content:''; position:absolute; top:0; left:0; width:30%; height:100%; background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent); animation:cgShine 3.4s ease-in-out infinite; pointer-events:none; }
+#cg a.cg-cta small { display:block; margin-top:4px; font:600 12px/1.2 'Golos Text',sans-serif; letter-spacing:.3px; text-transform:none; color:#ffe7b0; white-space:normal; }
+@keyframes cgPulse { 0%,100% { transform:scale(1); box-shadow:0 12px 26px -12px rgba(122,15,36,.75); } 50% { transform:scale(1.022); box-shadow:0 16px 34px -10px rgba(122,15,36,.95); } }
+@keyframes cgShine { 0% { transform:translateX(-120%) skewX(-18deg); } 60%,100% { transform:translateX(380%) skewX(-18deg); } }
+#cg .cg-safe { margin-top:9px; font-size:12.5px; color:var(--muted); }
+
+/* първи екран */
+#cg .cg-hero { position:relative; padding:0 0 22px; color:#fff; overflow:hidden;
+  background:radial-gradient(520px 300px at 50% 12%, rgba(214,168,79,.28), transparent 65%), radial-gradient(500px 360px at 100% 100%, rgba(11,58,44,.45), transparent 60%), linear-gradient(180deg,#8a1630,#4a0716); }
+#cg .cg-snow { position:absolute; inset:0; pointer-events:none; z-index:1; opacity:.85;
+  background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 80px 120px,#fff,transparent),radial-gradient(2.5px 2.5px at 150px 60px,#fff,transparent),radial-gradient(1.5px 1.5px at 210px 160px,#fff,transparent),radial-gradient(2px 2px at 260px 20px,#fff,transparent),radial-gradient(1px 1px at 120px 190px,#fff,transparent);
+  background-size:280px 210px; animation:cgSnow 14s linear infinite; }
+#cg .cg-snow.cg-s2 { background-size:190px 170px; opacity:.5; animation-duration:22s; }
+@keyframes cgSnow { from { background-position:0 0; } to { background-position:40px 210px; } }
+#cg .cg-lights { position:relative; z-index:3; display:flex; justify-content:space-between; padding:0 6px; height:26px; margin-bottom:6px; }
+#cg .cg-lights i { width:9px; height:13px; border-radius:50% 50% 50% 50% / 60% 60% 40% 40%; margin-top:11px; background:var(--gold2); box-shadow:0 0 10px 2px rgba(243,213,140,.8); animation:cgBlink 1.6s ease-in-out infinite; }
+#cg .cg-lights i:nth-child(3n+1) { background:#ff4d63; box-shadow:0 0 10px 2px rgba(255,77,99,.85); animation-delay:.5s; }
+#cg .cg-lights i:nth-child(3n+2) { background:#7fe0a3; box-shadow:0 0 10px 2px rgba(127,224,163,.8); animation-delay:1s; }
+@keyframes cgBlink { 0%,100% { opacity:1; } 50% { opacity:.35; } }
+#cg .cg-hero .cg-wrap { z-index:3; }
+#cg .cg-label { display:inline-block; font:600 13px/1 'Oswald',sans-serif; letter-spacing:3px; text-transform:uppercase; color:var(--gold2); margin:2px 0 10px; }
+#cg h1 { font:800 33px/1.08 'Playfair Display',Georgia,serif; color:#fff; text-wrap:balance; }
+#cg h1 em { display:block; font-style:italic; color:var(--gold2); font-size:.78em; margin-top:4px; }
+/* банерът (ако е сложен линк) */
+#cg a.cg-ban { display:block; max-width:520px; margin:0 auto; border-radius:18px; overflow:hidden; border:2px solid var(--gold); box-shadow:0 22px 44px -20px rgba(0,0,0,.7); text-decoration:none; background:#2a0610; }
+#cg a.cg-ban img { width:100%; height:auto; aspect-ratio:1/1; }
+#cg .cg-hero.cg-hasban h1, #cg .cg-hero.cg-hasban .cg-stage { display:none; }
+#cg .cg-hero:not(.cg-hasban) a.cg-ban { display:none; }
+/* резервна сцена с продуктите (ако банерът още не е качен) */
+#cg .cg-stage { position:relative; isolation:isolate; max-width:440px; margin:14px auto 0; padding:22px 10px 12px; border-radius:22px; background:radial-gradient(120% 80% at 50% 0%, #fff, #fff6e6 70%, #f6e4c4); border:2px solid var(--gold); box-shadow:0 24px 46px -22px rgba(0,0,0,.65); }
+#cg .cg-row { display:flex; align-items:flex-end; justify-content:center; gap:2%; }
+#cg .cg-row .cg-pi { position:relative; width:31%; }
+#cg .cg-row img { mix-blend-mode:multiply; }
+#cg .cg-crop { width:100%; aspect-ratio:1/2.6; overflow:hidden; position:relative; }
+#cg .cg-crop img { position:absolute; top:0; height:100%; width:auto; max-width:none; }
+#cg .cg-giftlbl { position:absolute; z-index:3; left:50%; top:-14px; transform:translateX(-50%) rotate(-4deg); background:var(--red); color:#fff; font:700 12px/1 'Oswald',sans-serif; letter-spacing:1.3px; padding:6px 9px; border-radius:6px; white-space:nowrap; box-shadow:0 6px 12px -6px rgba(0,0,0,.6); }
+#cg .cg-stage-b { margin-top:8px; font:600 12.5px/1.3 'Oswald',sans-serif; letter-spacing:1.3px; text-transform:uppercase; color:var(--bor); }
+#cg .cg-price { display:flex; align-items:center; justify-content:center; gap:10px; margin:16px 0 0; }
+#cg .cg-price span { font:600 13px/1.2 'Oswald',sans-serif; letter-spacing:1.5px; text-transform:uppercase; text-align:right; color:rgba(255,255,255,.85); }
+#cg .cg-price b { font:700 46px/1 'Oswald',sans-serif; color:var(--bor2); background:linear-gradient(180deg,#fbe3a6,#d6a84f); padding:5px 14px 3px; border-radius:12px; box-shadow:0 8px 18px -8px rgba(0,0,0,.6); }
+#cg .cg-hero .cg-btnw { margin-top:14px; }
+#cg .cg-chips { display:grid; grid-template-columns:repeat(3,1fr); gap:7px; max-width:480px; margin:12px auto 0; }
+#cg .cg-chips div { display:flex; flex-direction:column; align-items:center; gap:3px; padding:8px 4px; border-radius:12px; background:rgba(255,255,255,.08); border:1px solid rgba(243,213,140,.35); font:600 11.5px/1.25 'Golos Text',sans-serif; color:#fff; }
+#cg .cg-chips i { font-size:18px; line-height:1; }
+
+/* разделител */
+#cg .cg-div { display:flex; align-items:center; gap:10px; max-width:520px; margin:6px auto; padding:0 16px; }
+#cg .cg-div::before, #cg .cg-div::after { content:''; flex:1; height:1.5px; background:linear-gradient(90deg,transparent,var(--gold),transparent); }
+#cg .cg-div i { font-size:18px; line-height:1; }
+
+/* секции */
+#cg .cg-sec { padding:24px 0 30px; position:relative; }
+#cg .cg-card { position:relative; background:#fff; border-radius:20px; border:1px solid rgba(214,168,79,.5); box-shadow:0 16px 36px -24px rgba(74,7,22,.45); }
+
+/* ароматите */
+#cg .cg-pf { display:grid; gap:12px; margin-top:16px; }
+#cg .cg-pf .cg-card { display:flex; gap:12px; padding:12px; text-align:left; align-items:flex-start; }
+#cg .cg-pimg { flex:none; width:96px; height:132px; border-radius:14px; background:#fff; border:1px solid rgba(214,168,79,.35); display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative; }
+#cg .cg-pimg img { width:100%; height:100%; object-fit:contain; }
+#cg .cg-pimg .cg-crop { width:44px; aspect-ratio:auto; height:124px; }
+#cg .cg-pt b { display:block; font:700 21px/1.1 'Playfair Display',Georgia,serif; color:var(--ink); }
+#cg .cg-pt small { display:inline-block; margin:5px 0 6px; font:600 11px/1 'Oswald',sans-serif; letter-spacing:1.3px; text-transform:uppercase; color:#fff; background:var(--bor); padding:4px 8px; border-radius:99px; }
+#cg .cg-pt p { font-size:13.5px; line-height:1.45; color:var(--muted); }
+#cg .cg-notes { margin-top:7px; display:grid; gap:3px; font-size:12.5px; line-height:1.35; color:var(--ink); }
+#cg .cg-notes span { color:var(--gold); font-weight:800; letter-spacing:.5px; text-transform:uppercase; font-size:11px; margin-right:4px; }
+#cg .cg-pf .cg-free { border:2px solid var(--red); background:linear-gradient(180deg,#fff,#fff4f4); }
+#cg .cg-free .cg-pt small { background:var(--red); }
+#cg .cg-ribbon { position:absolute; z-index:3; top:-12px; right:12px; background:var(--red); color:#fff; font:700 13px/1 'Oswald',sans-serif; letter-spacing:2px; padding:7px 12px; border-radius:6px; transform:rotate(3deg); box-shadow:0 6px 14px -6px rgba(200,16,46,.8); }
+
+/* подаръците */
+#cg .cg-gifts { display:grid; gap:12px; margin-top:16px; }
+#cg .cg-gg { padding:18px 14px 16px; border:2px solid var(--red); background:radial-gradient(300px 160px at 50% 0%, rgba(200,16,46,.08), transparent 70%), #fff; }
+#cg .cg-gg-in { display:flex; align-items:center; justify-content:center; gap:10px; }
+#cg .cg-gg-img { width:120px; flex:none; }
+#cg .cg-gg-img img { mix-blend-mode:multiply; }
+#cg .cg-gg-lbl { display:flex; flex-direction:column; align-items:flex-start; gap:6px; text-align:left; }
+#cg .cg-gg-lbl b { display:inline-block; font:700 30px/1 'Oswald',sans-serif; letter-spacing:2px; color:#fff; background:var(--red); padding:8px 14px 6px; border-radius:10px; transform:rotate(-3deg); box-shadow:0 10px 20px -8px rgba(200,16,46,.8); animation:cgWob 3s ease-in-out infinite; }
+@keyframes cgWob { 0%,100% { transform:rotate(-3deg) scale(1); } 50% { transform:rotate(-1deg) scale(1.05); } }
+#cg .cg-gg-lbl svg { width:74px; height:46px; }
+#cg .cg-gg-lbl span { font:700 18px/1.15 'Playfair Display',Georgia,serif; color:var(--ink); }
+#cg .cg-gg-lbl small { font-size:13px; color:var(--muted); }
+#cg .cg-gg2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+#cg .cg-mini { padding:14px 10px; display:flex; flex-direction:column; align-items:center; gap:6px; }
+#cg .cg-mini svg { width:96px; height:auto; }
+#cg .cg-q { width:74px; height:74px; border-radius:16px; background:linear-gradient(180deg,#f8dc8f,#c99232); color:var(--bor2); font:700 46px/74px 'Playfair Display',serif; box-shadow:0 10px 18px -8px rgba(0,0,0,.5); transform:rotate(-6deg); }
+#cg .cg-mini b { font:700 17px/1.15 'Playfair Display',Georgia,serif; color:var(--bor); }
+#cg .cg-mini span { font-size:12.5px; color:var(--muted); line-height:1.35; }
+
+/* защо */
+#cg .cg-why { display:grid; gap:10px; margin-top:16px; text-align:left; }
+#cg .cg-why div { display:flex; gap:12px; align-items:center; background:#fff; border-radius:16px; padding:12px 14px; border:1px solid rgba(214,168,79,.45); font-weight:600; font-size:15px; }
+#cg .cg-why i { flex:none; width:40px; height:40px; border-radius:50%; background:linear-gradient(180deg,#0e4434,#06271d); display:flex; align-items:center; justify-content:center; font-size:19px; }
+
+/* галерия */
+#cg .cg-gal { display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 16px 14px; margin:14px -16px 0; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+#cg .cg-gal::-webkit-scrollbar { display:none; }
+#cg .cg-gal a { flex:none; width:82%; max-width:420px; scroll-snap-align:center; border-radius:16px; overflow:hidden; border:2px solid var(--gold); box-shadow:0 14px 30px -18px rgba(74,7,22,.6); }
+#cg .cg-gal img { width:100%; height:auto; aspect-ratio:1/1; }
+#cg .cg-galhint { font-size:12.5px; color:var(--muted); }
+#cg .cg-nogal { display:none; }
+
+/* оферта */
+#cg .cg-offer { margin-top:6px; padding:22px 16px 20px; color:#fff; border:2px solid var(--gold); background:radial-gradient(400px 200px at 50% 0%, rgba(214,168,79,.25), transparent 70%), linear-gradient(180deg,#8a1630,#4a0716); overflow:hidden; }
+#cg .cg-offer h3 { font:700 26px/1.15 'Playfair Display',Georgia,serif; color:#fff; }
+#cg .cg-offer .cg-big { display:inline-block; margin:12px 0 4px; font:700 58px/1 'Oswald',sans-serif; color:var(--bor2); background:linear-gradient(180deg,#fbe3a6,#d6a84f); padding:6px 18px 3px; border-radius:14px; box-shadow:0 10px 22px -10px rgba(0,0,0,.7); }
+#cg .cg-offer .cg-per { font-size:13px; color:rgba(255,255,255,.78); }
+#cg .cg-pts { display:grid; gap:8px; max-width:400px; margin:16px auto 0; text-align:left; }
+#cg .cg-pts div { display:flex; gap:10px; align-items:center; font-weight:600; font-size:15px; color:#fff; }
+#cg .cg-pts i { flex:none; width:24px; height:24px; border-radius:50%; background:var(--gold2); color:var(--bor2); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:800; }
+#cg .cg-offer a.cg-cta { margin-top:18px; }
+#cg .cg-offer .cg-safe { color:rgba(255,255,255,.75); }
+
+/* отзиви / въпроси */
+#cg .cg-otz { max-width:720px; margin:14px auto 0; border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 18px 40px -20px rgba(74,7,22,.4); }
+#cg .cg-otz iframe { display:block; width:100%; height:520px; border:0; }
+#cg .cg-faq { display:grid; gap:8px; margin-top:14px; text-align:left; }
+#cg .cg-faq details { padding:14px 16px; border-radius:14px; background:#fff; border:1px solid rgba(214,168,79,.45); }
+#cg .cg-faq summary { cursor:pointer; list-style:none; font-weight:700; font-size:15px; color:var(--ink); display:flex; justify-content:space-between; gap:10px; }
+#cg .cg-faq summary::-webkit-details-marker { display:none; }
+#cg .cg-faq summary::after { content:'+'; color:var(--bor); font-size:20px; line-height:1; }
+#cg .cg-faq details[open] summary::after { content:'–'; }
+#cg .cg-faq p { margin-top:8px; font-size:14px; color:var(--muted); }
+
+/* залепен бутон (телефон) */
+#cg .cg-sticky { display:none; }
+@media (max-width:768px) {
+  #cg { padding-bottom:84px; }
+  #cg .cg-sticky { display:block; position:fixed; left:0; right:0; bottom:0; z-index:999; padding:10px 12px calc(10px + env(safe-area-inset-bottom)); background:rgba(74,7,22,.96); border-top:2px solid var(--gold); box-shadow:0 -8px 20px -10px rgba(0,0,0,.45); transform:translateY(120%); transition:transform .3s; }
+  #cg .cg-sticky.cg-on { transform:none; }
+  #cg .cg-sticky a.cg-cta { font-size:18px; padding:13px 10px; animation:none; }
+}
+@media (max-width:380px) { #cg h1 { font-size:29px; } #cg a.cg-cta { font-size:18px; letter-spacing:.8px; } #cg h2 { font-size:27px; } }
+@media (min-width:769px) {
+  #cg h1 { font-size:44px; } #cg h2 { font-size:36px; }
+  #cg .cg-pf { grid-template-columns:1fr 1fr 1fr; } #cg .cg-pf .cg-card { flex-direction:column; align-items:center; text-align:center; }
+  #cg .cg-pf .cg-pimg { width:100%; height:200px; } #cg .cg-pimg .cg-crop { width:68px; height:190px; }
+  #cg .cg-why { grid-template-columns:1fr 1fr; }
+  #cg .cg-gal a { width:46%; }
+}
+@media (prefers-reduced-motion:reduce) { #cg#cg *, #cg#cg *::before, #cg#cg *::after { animation-duration:.001ms !important; animation-iteration-count:1 !important; } }
+</style>
+
+<div id="cg">
+  <div class="cg-top" aria-hidden="true"><div class="cg-run"><!--TOPRUN--></div></div>
+
+  <!-- 1. ПЪРВИ ЕКРАН -->
+  <header class="cg-hero" id="cgHero">
+    <div class="cg-snow"></div><div class="cg-snow cg-s2"></div>
+    <div class="cg-lights" aria-hidden="true"><!--LIGHTS--></div>
+    <div class="cg-wrap">
+      <div class="cg-label">🎄 Коледна оферта 🎄</div>
+      <a href="#" class="cg-ban" data-go data-ban="0" aria-label="Поръчай коледния подарък"><img alt="Коледен подарък за нея: Lara Pink + Eclat Banoffee + Great Girl подарък + кафява крафт кутия + подарък изненада – само 25.90 €" width="1254" height="1254"></a>
+      <h1>Коледен подарък за нея <em>3 аромата + подарък изненада</em></h1>
+      <div class="cg-stage">
+        <div class="cg-row" aria-label="Lara Pink, Eclat Banoffee и Great Girl">
+          <div class="cg-pi"><div class="cg-crop"><img src="IMG_LARA3" alt="Lara Pink 100 мл" width="688" height="688" style="left:-173%"></div></div>
+          <div class="cg-pi"><div class="cg-crop"><img src="IMG_BAN" alt="Eclat Banoffee 100 мл" width="1200" height="1200" style="left:-25%"></div></div>
+          <div class="cg-pi"><div class="cg-giftlbl">🎁 Подарък</div><img src="IMG_GG" alt="Great Girl 100 мл – подарък" width="1200" height="1200" style="aspect-ratio:1/2.6;object-fit:cover"></div>
+        </div>
+        <div class="cg-stage-b">+ кафява крафт кутия + подарък изненада</div>
+      </div>
+      <div class="cg-price"><span>Всичко<br>само за</span><b>25.90 €</b></div>
+      <div class="cg-btnw"><a href="#" class="cg-cta" data-go>Поръчай сега<small>Плащаш при получаване · доставка с Еконт</small></a></div>
+      <div class="cg-chips">
+        <div><i>🌸</i>3 аромата по 100 мл</div>
+        <div><i>🎁</i>Great Girl подарък</div>
+        <div><i>💶</i>Наложен платеж</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. АРОМАТИТЕ -->
+  <section class="cg-sec"><div class="cg-wrap">
+    <div class="cg-tag">Ароматите</div>
+    <h2>3 аромата, които <em>ще я зарадват</em></h2>
+    <p class="cg-lead">Нежен, сладък и изкусителен – три дамски парфюма по 100 мл в оригиналните им опаковки.</p>
+    <div class="cg-pf">
+      <div class="cg-card"><div class="cg-pimg"><div class="cg-crop"><img src="IMG_LARA3" alt="Lara Pink 100 мл" width="688" height="688" style="left:-185%" loading="lazy"></div></div><div class="cg-pt">
+        <b>Lara Pink</b><small>Плодово-гурме · 100 мл</small>
+        <p>Нежен, женствен и модерен – плодова свежест, цветна мекота и сладък гурме характер.</p>
+        <div class="cg-notes"><div><span>Връх</span>ябълка, кокос, хелиотроп, орхидея, мандарина</div><div><span>Сърце</span>жасмин, роза, гурме акорди</div><div><span>База</span>сандалово дърво, кашмир, ванилия, мускус</div></div>
+      </div></div>
+      <div class="cg-card"><div class="cg-pimg"><div class="cg-crop"><img src="IMG_BAN" alt="Eclat Banoffee 100 мл" width="1200" height="1200" style="left:-32%" loading="lazy"></div></div><div class="cg-pt">
+        <b>Eclat Banoffee</b><small>Гурме · сладък, кремообразен · 100 мл</small>
+        <p>Съблазнителен десертен аромат с кремообразна сладост – за жената, която обича да бъде забелязвана.</p>
+        <div class="cg-notes"><div><span>Връх</span>бананов крем, дулче де лече</div><div><span>Сърце</span>разбита сметана, ванилия</div><div><span>База</span>пралина, мускус</div></div>
+      </div></div>
+      <div class="cg-card cg-free"><div class="cg-ribbon">🎁 Подарък</div><div class="cg-pimg"><img src="IMG_GG" alt="Great Girl 100 мл" width="1200" height="1200" loading="lazy"></div><div class="cg-pt">
+        <b>Great Girl</b><small>Подарък · 100 мл</small>
+        <p>Изкусителен и женствен – топла комбинация от бадем, кафе и какао.</p>
+        <div class="cg-notes"><div><span>Връх</span>бадем, кафе, бергамот</div><div><span>Сърце</span>жасмин самбак, тубероза, ирис</div><div><span>База</span>тонка, какао, ванилия, кедрово дърво</div></div>
+      </div></div>
+    </div>
+    <div class="cg-btnw"><a href="#" class="cg-cta" data-go>Поръчай сега<small>3 аромата + изненада · 25.90 €</small></a></div>
+  </div></section>
+
+  <div class="cg-div" aria-hidden="true"><i>❄️</i></div>
+
+  <!-- 3. ПОДАРЪЦИТЕ -->
+  <section class="cg-sec"><div class="cg-wrap">
+    <div class="cg-tag">Подаръците</div>
+    <h2>Great Girl е <em>подарък</em> – и това не е всичко</h2>
+    <div class="cg-gifts">
+      <div class="cg-card cg-gg"><div class="cg-gg-in">
+        <div class="cg-gg-lbl"><b>ПОДАРЪК</b><svg viewBox="0 0 74 46" aria-hidden="true"><path d="M4 8 C 30 6, 52 14, 64 34" fill="none" stroke="#c8102e" stroke-width="4.5" stroke-linecap="round"/><path d="M52 32 L66 38 L66 22" fill="none" stroke="#c8102e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Great Girl 100 мл</span><small>Получаваш го безплатно към комплекта.</small></div>
+        <div class="cg-gg-img"><img src="IMG_GG" alt="Great Girl 100 мл – подарък" width="1200" height="1200" loading="lazy"></div>
+      </div></div>
+      <div class="cg-gg2">
+        <div class="cg-card cg-mini"><div class="cg-q" aria-hidden="true">?</div><b>Подарък изненада</b><span>Още един подарък в кутията – ще разбереш какъв, когато я отвориш.</span></div>
+        <div class="cg-card cg-mini"><!--BOX--><b>Кафява крафт кутия</b><span>Всичко пристига заедно в обикновена кафява кутия.</span></div>
+      </div>
+    </div>
+    <div class="cg-btnw"><a href="#" class="cg-cta" data-go>Искам подаръците<small>Идват с комплекта · 25.90 €</small></a></div>
+  </div></section>
+
+  <div class="cg-div" aria-hidden="true"><i>🎄</i></div>
+
+  <!-- 4. ЗАЩО -->
+  <section class="cg-sec"><div class="cg-wrap">
+    <div class="cg-tag">Защо този комплект</div>
+    <h2>Подаръкът, който <em>винаги улучва</em></h2>
+    <div class="cg-why">
+      <div><i>🌸</i>Три дамски аромата в един комплект</div>
+      <div><i>🎄</i>Прекрасна идея за коледен подарък</div>
+      <div><i>💝</i>За съпруга, приятелка, майка или сестра</div>
+      <div><i>💶</i>Всичко заедно само за 25.90 €</div>
+    </div>
+    <div class="cg-btnw"><a href="#" class="cg-cta" data-go>Поръчай сега<small>Плащаш при получаване</small></a></div>
+  </div></section>
+
+  <!-- 5. ГАЛЕРИЯ -->
+  <section class="cg-sec cg-galsec" style="padding-top:6px"><div class="cg-wrap">
+    <div class="cg-tag">Галерия</div>
+    <h2>Коледа <em>в една кутия</em></h2>
+    <div class="cg-gal">
+      <a href="#" data-go data-ban="1" aria-label="Поръчай"><img alt="Коледен подарък за нея – зимна визия" width="1254" height="1254" loading="lazy"></a>
+      <a href="#" data-go data-ban="2" aria-label="Поръчай"><img alt="Коледен подарък за нея – уютна визия" width="1254" height="1254" loading="lazy"></a>
+      <a href="#" data-go data-ban="3" aria-label="Поръчай"><img alt="Коледен подарък за нея – зелено и златно" width="1254" height="1254" loading="lazy"></a>
+    </div>
+    <div class="cg-galhint">← плъзни за още →</div>
+  </div></section>
+
+  <!-- ОТЗИВИ -->
+  <section class="cg-sec" style="padding-top:8px"><div class="cg-wrap">
+    <div class="cg-tag">Отзиви</div>
+    <h2>Какво казват <em>клиентите</em></h2>
+    <p class="cg-lead">Отзиви от клиенти, които вече получиха поръчката си.</p>
+    <div class="cg-otz"><iframe src="https://potvardi.com/otzivi.php?k=97bc78218d48de8b&embed=1" title="Отзиви от клиенти" loading="lazy"></iframe></div>
+    <div class="cg-btnw"><a href="#" class="cg-cta" data-go>Поръчай сега<small>25.90 € · плащаш при получаване</small></a></div>
+  </div></section>
+
+  <!-- 6. ВЪПРОСИ -->
+  <section class="cg-sec" style="padding-top:6px"><div class="cg-wrap">
+    <div class="cg-tag">Въпроси</div>
+    <h2>Често задавани <em>въпроси</em></h2>
+    <div class="cg-faq">
+      <details><summary>Какво включва комплектът?</summary><p>Lara Pink 100 мл и Eclat Banoffee 100 мл, Great Girl 100 мл подарък, подарък изненада и кафява крафт кутия. Всичко за 25.90 €.</p></details>
+      <details><summary>Наистина ли Great Girl е подарък?</summary><p>Да. Плащаш 25.90 € за комплекта, а Great Girl 100 мл получаваш към него безплатно.</p></details>
+      <details><summary>Подходящ ли е за подарък?</summary><p>Да – три дамски аромата в оригиналните им опаковки. Кутията е обикновена кафява, без подаръчна декорация – ако искаш, добави панделка и картичка.</p></details>
+      <details><summary>Как плащам?</summary><p>С наложен платеж – плащаш на куриера, когато получиш пратката. Нищо не плащаш предварително.</p></details>
+      <details><summary>Как се доставя?</summary><p>С Еконт – до офис или до адрес. Цената на доставката виждаш във формата, преди да потвърдиш поръчката. Поръчай навреме, за да е при теб за празниците.</p></details>
+    </div>
+    <div class="cg-btnw"><a href="#" class="cg-cta" data-go>Поръчай сега<small>25.90 € за комплекта</small></a></div>
+  </div></section>
+
+  <!-- 8. ФИНАЛ (формата за поръчка е точно отдолу) -->
+  <section class="cg-sec" id="cgFinal"><div class="cg-wrap">
+    <div class="cg-card cg-offer">
+      <h3>Коледен подарък за нея</h3>
+      <div class="cg-big">25.90 €</div>
+      <div class="cg-per">за всичко</div>
+      <div class="cg-pts">
+        <div><i>✓</i>Lara Pink – 100 мл</div>
+        <div><i>✓</i>Eclat Banoffee – 100 мл</div>
+        <div><i>🎁</i>Great Girl – 100 мл подарък</div>
+        <div><i>🎁</i>Подарък изненада</div>
+        <div><i>📦</i>Кафява крафт кутия</div>
+      </div>
+      <a href="#" class="cg-cta" data-go>Поръчай сега<small>Формата е точно отдолу</small></a>
+      <div class="cg-safe">🚚 Еконт до офис или адрес · 💶 Наложен платеж</div>
+    </div>
+  </div></section>
+
+  <div class="cg-sticky" id="cgSticky"><a href="#" class="cg-cta" data-go>Поръчай сега – 25.90 €</a></div>
+</div>
+
+<script>
+/* ▼▼▼ НАСТРОЙКИ ▼▼▼
+   CG_BANNERS     – линковете на 4-те коледни банера (качи ги в ConvertBuilder → копирай линка).
+                    1-ият е за първия екран, 2–4 са за галерията. Празен линк = този банер не се показва
+                    (без 1-ия първият екран показва снимките на парфюмите).
+   CG_CHECKOUT_URL – празно = бутоните плъзгат до чекаута най-долу на същата страница.
+   CG_PIXEL        – ViewContent и InitiateCheckout към Facebook Pixel, по веднъж. Purchase го праща платформата. */
+var CG_BANNERS = [
+  '',  /* 1 – бордо банер (първи екран) */
+  '',  /* 2 – снежен банер */
+  '',  /* 3 – уютен банер с фенер */
+  ''   /* 4 – зелено-златен банер */
+];
+var CG_CHECKOUT_URL = '';
+var CG_PIXEL = true;
+(function(){
+  var root=document.getElementById('cg'); if(!root) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* банери */
+  var shown=0;
+  root.querySelectorAll('[data-ban]').forEach(function(a){
+    var u=(CG_BANNERS[+a.getAttribute('data-ban')]||'').trim(), img=a.querySelector('img');
+    if(!u){ a.style.setProperty('display','none','important'); return; }
+    img.src=u; if(+a.getAttribute('data-ban')>0) shown++;
+    if(a.classList.contains('cg-ban')) document.getElementById('cgHero').classList.add('cg-hasban');
+    img.addEventListener('error',function(){ a.style.setProperty('display','none','important'); if(a.classList.contains('cg-ban')) document.getElementById('cgHero').classList.remove('cg-hasban'); });
+  });
+  if(!shown){ var g=root.querySelector('.cg-galsec'); if(g) g.style.setProperty('display','none','important'); }
+  function co(){ return document.querySelector('.cgc')||document.querySelector('.widget-checkout'); }
+  function px(ev){ try{ if(!CG_PIXEL||!window.fbq) return; var k='cg_'+ev; if(window[k]) return; window[k]=1; fbq('track',ev,{content_name:'Коледен подарък за нея',value:25.90,currency:'EUR'}); }catch(e){} }
+  px('ViewContent');
+  root.querySelectorAll('a[data-go]').forEach(function(a){
+    if(CG_CHECKOUT_URL){ a.setAttribute('href',CG_CHECKOUT_URL); a.setAttribute('target','_top'); }
+    a.addEventListener('click',function(e){
+      px('InitiateCheckout');
+      if(CG_CHECKOUT_URL) return;
+      var c=co(); if(!c) return; e.preventDefault();
+      c.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+      setTimeout(function(){ if(Math.abs(c.getBoundingClientRect().top)>40) c.scrollIntoView({behavior:'smooth',block:'start'}); },1200);
+    });
+  });
+  var st=document.getElementById('cgSticky'), hero=document.getElementById('cgHero');
+  function onScroll(){ var c=co(), past=hero.getBoundingClientRect().bottom<0, atCo=c&&c.getBoundingClientRect().top<innerHeight*.9&&c.getBoundingClientRect().bottom>0; if(st) st.classList.toggle('cg-on',past&&!atCo); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+})();
+</script>
