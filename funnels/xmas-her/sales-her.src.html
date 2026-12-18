@@ -66,7 +66,8 @@
 /* резервна сцена с продуктите (ако банерът още не е качен) */
 #cg .cg-stage { position:relative; isolation:isolate; max-width:440px; margin:14px auto 0; padding:22px 10px 12px; border-radius:22px; background:radial-gradient(120% 80% at 50% 0%, #fff, #fff6e6 70%, #f6e4c4); border:2px solid var(--gold); box-shadow:0 24px 46px -22px rgba(0,0,0,.65); }
 #cg .cg-row { display:flex; align-items:flex-end; justify-content:center; gap:2%; }
-#cg .cg-row .cg-pi { position:relative; width:31%; }
+#cg .cg-row .cg-pi { position:relative; width:30%; }
+#cg .cg-row .cg-pi img { width:100%; height:auto; max-height:230px; object-fit:contain; }
 #cg .cg-row img { mix-blend-mode:multiply; }
 #cg .cg-crop { width:100%; aspect-ratio:1/2.6; overflow:hidden; position:relative; }
 #cg .cg-crop img { position:absolute; top:0; height:100%; width:auto; max-width:none; }
@@ -93,7 +94,7 @@
 #cg .cg-pf { display:grid; gap:12px; margin-top:16px; }
 #cg .cg-pf .cg-card { display:flex; gap:12px; padding:12px; text-align:left; align-items:flex-start; }
 #cg .cg-pimg { flex:none; width:96px; height:132px; border-radius:14px; background:#fff; border:1px solid rgba(214,168,79,.35); display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative; }
-#cg .cg-pimg img { width:100%; height:100%; object-fit:contain; }
+#cg .cg-pimg img { width:100%; height:100%; object-fit:contain; padding:6px; }
 #cg .cg-pimg .cg-crop { width:44px; aspect-ratio:auto; height:124px; }
 #cg .cg-pt b { display:block; font:700 21px/1.1 'Playfair Display',Georgia,serif; color:var(--ink); }
 #cg .cg-pt small { display:inline-block; margin:5px 0 6px; font:600 11px/1 'Oswald',sans-serif; letter-spacing:1.3px; text-transform:uppercase; color:#fff; background:var(--bor); padding:4px 8px; border-radius:99px; }
@@ -108,7 +109,7 @@
 #cg .cg-gifts { display:grid; gap:12px; margin-top:16px; }
 #cg .cg-gg { padding:18px 14px 16px; border:2px solid var(--red); background:radial-gradient(300px 160px at 50% 0%, rgba(200,16,46,.08), transparent 70%), #fff; }
 #cg .cg-gg-in { display:flex; align-items:center; justify-content:center; gap:10px; }
-#cg .cg-gg-img { width:120px; flex:none; }
+#cg .cg-gg-img { width:118px; flex:none; transform:rotate(3deg); filter:drop-shadow(0 12px 16px rgba(0,0,0,.25)); }
 #cg .cg-gg-img img { mix-blend-mode:multiply; }
 #cg .cg-gg-lbl { display:flex; flex-direction:column; align-items:flex-start; gap:6px; text-align:left; }
 #cg .cg-gg-lbl b { display:inline-block; font:700 30px/1 'Oswald',sans-serif; letter-spacing:2px; color:#fff; background:var(--red); padding:8px 14px 6px; border-radius:10px; transform:rotate(-3deg); box-shadow:0 10px 20px -8px rgba(200,16,46,.8); animation:cgWob 3s ease-in-out infinite; }
@@ -190,9 +191,9 @@
       <h1>Коледен подарък за нея <em>3 аромата + подарък изненада</em></h1>
       <div class="cg-stage">
         <div class="cg-row" aria-label="Lara Pink, Eclat Banoffee и Great Girl">
-          <div class="cg-pi"><div class="cg-crop"><img src="IMG_LARA3" alt="Lara Pink 100 мл" width="688" height="688" style="left:-173%"></div></div>
-          <div class="cg-pi"><div class="cg-crop"><img src="IMG_BAN" alt="Eclat Banoffee 100 мл" width="1200" height="1200" style="left:-25%"></div></div>
-          <div class="cg-pi"><div class="cg-giftlbl">🎁 Подарък</div><img src="IMG_GG" alt="Great Girl 100 мл – подарък" width="1200" height="1200" style="aspect-ratio:1/2.6;object-fit:cover"></div>
+          <div class="cg-pi"><img src="P_LARA" alt="Lara Pink 100 мл" width="238" height="520"></div>
+          <div class="cg-pi"><img src="P_BAN" alt="Eclat Banoffee 100 мл" width="233" height="520"></div>
+          <div class="cg-pi"><div class="cg-giftlbl">🎁 Подарък</div><img src="P_GG" alt="Great Girl 100 мл – подарък" width="259" height="520"></div>
         </div>
         <div class="cg-stage-b">+ кафява крафт кутия + подарък изненада</div>
       </div>
@@ -212,17 +213,17 @@
     <h2>3 аромата, които <em>ще я зарадват</em></h2>
     <p class="cg-lead">Нежен, сладък и изкусителен – три дамски парфюма по 100 мл в оригиналните им опаковки.</p>
     <div class="cg-pf">
-      <div class="cg-card"><div class="cg-pimg"><div class="cg-crop"><img src="IMG_LARA3" alt="Lara Pink 100 мл" width="688" height="688" style="left:-185%" loading="lazy"></div></div><div class="cg-pt">
+      <div class="cg-card"><div class="cg-pimg"><img src="P_LARA" alt="Lara Pink 100 мл" width="238" height="520" loading="lazy"></div><div class="cg-pt">
         <b>Lara Pink</b><small>Плодово-гурме · 100 мл</small>
         <p>Нежен, женствен и модерен – плодова свежест, цветна мекота и сладък гурме характер.</p>
         <div class="cg-notes"><div><span>Връх</span>ябълка, кокос, хелиотроп, орхидея, мандарина</div><div><span>Сърце</span>жасмин, роза, гурме акорди</div><div><span>База</span>сандалово дърво, кашмир, ванилия, мускус</div></div>
       </div></div>
-      <div class="cg-card"><div class="cg-pimg"><div class="cg-crop"><img src="IMG_BAN" alt="Eclat Banoffee 100 мл" width="1200" height="1200" style="left:-32%" loading="lazy"></div></div><div class="cg-pt">
+      <div class="cg-card"><div class="cg-pimg"><img src="P_BAN" alt="Eclat Banoffee 100 мл" width="233" height="520" loading="lazy"></div><div class="cg-pt">
         <b>Eclat Banoffee</b><small>Гурме · сладък, кремообразен · 100 мл</small>
         <p>Съблазнителен десертен аромат с кремообразна сладост – за жената, която обича да бъде забелязвана.</p>
         <div class="cg-notes"><div><span>Връх</span>бананов крем, дулче де лече</div><div><span>Сърце</span>разбита сметана, ванилия</div><div><span>База</span>пралина, мускус</div></div>
       </div></div>
-      <div class="cg-card cg-free"><div class="cg-ribbon">🎁 Подарък</div><div class="cg-pimg"><img src="IMG_GG" alt="Great Girl 100 мл" width="1200" height="1200" loading="lazy"></div><div class="cg-pt">
+      <div class="cg-card cg-free"><div class="cg-ribbon">🎁 Подарък</div><div class="cg-pimg"><img src="P_GG" alt="Great Girl 100 мл" width="259" height="520" loading="lazy"></div><div class="cg-pt">
         <b>Great Girl</b><small>Подарък · 100 мл</small>
         <p>Изкусителен и женствен – топла комбинация от бадем, кафе и какао.</p>
         <div class="cg-notes"><div><span>Връх</span>бадем, кафе, бергамот</div><div><span>Сърце</span>жасмин самбак, тубероза, ирис</div><div><span>База</span>тонка, какао, ванилия, кедрово дърво</div></div>
@@ -240,7 +241,7 @@
     <div class="cg-gifts">
       <div class="cg-card cg-gg"><div class="cg-gg-in">
         <div class="cg-gg-lbl"><b>ПОДАРЪК</b><svg viewBox="0 0 74 46" aria-hidden="true"><path d="M4 8 C 30 6, 52 14, 64 34" fill="none" stroke="#c8102e" stroke-width="4.5" stroke-linecap="round"/><path d="M52 32 L66 38 L66 22" fill="none" stroke="#c8102e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Great Girl 100 мл</span><small>Получаваш го безплатно към комплекта.</small></div>
-        <div class="cg-gg-img"><img src="IMG_GG" alt="Great Girl 100 мл – подарък" width="1200" height="1200" loading="lazy"></div>
+        <div class="cg-gg-img"><img src="P_GG" alt="Great Girl 100 мл – подарък" width="259" height="520" loading="lazy"></div>
       </div></div>
       <div class="cg-gg2">
         <div class="cg-card cg-mini"><div class="cg-q" aria-hidden="true">?</div><b>Подарък изненада</b><span>Още един подарък в кутията – ще разбереш какъв, когато я отвориш.</span></div>
