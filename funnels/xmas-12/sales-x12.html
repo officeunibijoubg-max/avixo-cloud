@@ -1,0 +1,409 @@
+<!-- =====================================================================
+     КОЛЕДА · 8 ПАРФЮМА + 4 ПОДАРЪК + КУТИЯ + ИЗНЕНАДА · 28,90 € — ЛЕНДИНГ
+     Един HTML (code) блок най-отгоре. Префикс xt-. Чекаутът е най-долу на същата страница.
+     ===================================================================== -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Oswald:wght@500;600;700&family=Golos+Text:wght@400;500;600;700;800&display=swap');
+#xt, #xt *, #xt *::before, #xt *::after { box-sizing:border-box !important; }
+#xt#xt * { float:none !important; }
+#xt { --pine:#0b3a2c; --pine2:#06271d; --red:#c8102e; --red2:#e3243f; --gold:#d8ac55; --gold2:#f3d58c; --cream:#fff8ee; --ink:#1d1a16; --muted:rgba(29,26,22,.68); display:block !important; width:100% !important; max-width:100% !important; margin:0 !important; padding:0 0 10px !important; overflow:hidden !important; position:relative !important; background:linear-gradient(180deg,#fffaf2,#fff4e4) !important; color:var(--ink) !important; font-family:'Golos Text',Arial,sans-serif !important; line-height:1.55 !important; text-align:center !important; -webkit-font-smoothing:antialiased !important; }
+#xt h1, #xt h2, #xt h3, #xt p, #xt div, #xt section, #xt header, #xt span, #xt a, #xt img, #xt b, #xt i, #xt em, #xt small, #xt strong, #xt details, #xt summary { margin:0 !important; padding:0 !important; border-width:0 !important; border-style:none !important; background:none !important; }
+#xt i, #xt em { font-style:normal !important; }
+#xt img { max-width:100% !important; height:auto !important; display:block !important; }
+#xt .xt-wrap { max-width:760px !important; margin:0 auto !important; padding:0 16px !important; position:relative !important; z-index:2 !important; }
+#xt .xt-sr { position:absolute !important; width:1px !important; height:1px !important; padding:0 !important; margin:-1px !important; overflow:hidden !important; clip:rect(0,0,0,0) !important; white-space:nowrap !important; border:0 !important; }
+#xt h2 { font:800 30px/1.12 'Playfair Display',Georgia,serif !important; color:var(--pine) !important; margin-bottom:8px !important; text-wrap:balance !important; }
+#xt h2 em { color:var(--red) !important; font-style:italic !important; }
+#xt .xt-lead { font-size:15.5px !important; color:var(--muted) !important; max-width:520px !important; margin:0 auto !important; }
+#xt .xt-tag { display:inline-flex !important; align-items:center !important; gap:6px !important; font:600 12.5px/1 'Oswald',sans-serif !important; letter-spacing:2.5px !important; text-transform:uppercase !important; color:var(--red) !important; margin-bottom:10px !important; }
+#xt .xt-tag::before, #xt .xt-tag::after { content:'' !important; width:22px !important; height:1.5px !important; background:var(--gold) !important; }
+
+/* ---------- горна лента ---------- */
+#xt .xt-top { background:var(--red) !important; border-bottom:2px solid var(--gold) !important; overflow:hidden !important; white-space:nowrap !important; padding:8px 0 !important; position:relative !important; z-index:5 !important; }
+#xt .xt-run { display:flex !important; width:max-content !important; align-items:center !important; gap:18px !important; padding-left:18px !important; animation:xtRun 30s linear infinite !important; }
+#xt .xt-run b { font:600 13.5px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; text-transform:uppercase !important; color:#fff !important; }
+#xt .xt-run em { font:600 13.5px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; text-transform:uppercase !important; color:var(--gold2) !important; }
+#xt .xt-run i { font-size:12px !important; line-height:1 !important; }
+@keyframes xtRun { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+/* ---------- бутони ---------- */
+#xt .xt-btnw { margin-top:20px !important; }
+#xt a.xt-cta { position:relative !important; display:block !important; width:100% !important; max-width:480px !important; margin:0 auto !important; padding:17px 14px 15px !important; border-radius:16px !important; overflow:hidden !important; background:linear-gradient(180deg,#ef2c47,#c8102e 55%,#a30c24) !important; color:#fff !important; text-decoration:none !important; text-align:center !important; font:700 20px/1.15 'Oswald',Impact,sans-serif !important; letter-spacing:1.2px !important; text-transform:uppercase !important; white-space:nowrap !important; cursor:pointer !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); animation:xtPulse 2.4s ease-in-out infinite !important; }
+#xt a.xt-cta::after { content:'' !important; position:absolute !important; top:0 !important; left:0 !important; width:30% !important; height:100% !important; background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent) !important; animation:xtShine 3.4s ease-in-out infinite !important; pointer-events:none !important; }
+#xt a.xt-cta small { display:block !important; margin-top:4px !important; font:600 12px/1.2 'Golos Text',sans-serif !important; letter-spacing:.3px !important; text-transform:none !important; color:#ffe7b0 !important; white-space:normal !important; }
+@keyframes xtPulse { 0%,100% { transform:scale(1); box-shadow:0 12px 26px -12px rgba(200,16,46,.75); } 50% { transform:scale(1.022); box-shadow:0 16px 34px -10px rgba(200,16,46,.95); } }
+@keyframes xtShine { 0% { transform:translateX(-120%) skewX(-18deg); } 60%,100% { transform:translateX(380%) skewX(-18deg); } }
+#xt .xt-safe { margin-top:9px !important; font-size:12.5px !important; color:var(--muted) !important; }
+
+/* ---------- първи екран ---------- */
+#xt .xt-hero { position:relative !important; padding:0 0 22px !important; color:#fff !important; overflow:hidden !important; background:radial-gradient(520px 300px at 50% 18%, rgba(216,172,85,.28), transparent 65%), radial-gradient(500px 360px at 0% 100%, rgba(200,16,46,.25), transparent 60%), linear-gradient(180deg,#0e4434,#06271d) !important; }
+#xt .xt-snow { position:absolute !important; inset:0 !important; pointer-events:none !important; z-index:1 !important; opacity:.85; background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 80px 120px,#fff,transparent),radial-gradient(2.5px 2.5px at 150px 60px,#fff,transparent),radial-gradient(1.5px 1.5px at 210px 160px,#fff,transparent),radial-gradient(2px 2px at 260px 20px,#fff,transparent),radial-gradient(1px 1px at 120px 190px,#fff,transparent) !important; background-size:280px 210px !important; animation:xtSnow 14s linear infinite; }
+#xt .xt-snow.xt-s2 { background-size:190px 170px !important; opacity:.5; animation-duration:22s; }
+@keyframes xtSnow { from { background-position:0 0; } to { background-position:40px 210px; } }
+#xt .xt-lights { position:relative !important; z-index:3 !important; display:flex !important; justify-content:space-between !important; padding:0 6px !important; height:26px !important; margin-bottom:4px !important; background:radial-gradient(120% 34px at 50% -12px, transparent 70%, rgba(216,172,85,.75) 71%, transparent 75%) 0 0/72px 26px repeat-x !important; }
+#xt .xt-lights i { width:9px !important; height:13px !important; border-radius:50% 50% 50% 50% / 60% 60% 40% 40% !important; margin-top:11px !important; background:var(--gold2) !important; box-shadow:0 0 10px 2px rgba(243,213,140,.8); animation:xtBlink 1.6s ease-in-out infinite !important; }
+#xt .xt-lights i:nth-child(3n+1) { background:#ff4d63 !important; box-shadow:0 0 10px 2px rgba(255,77,99,.85); animation-delay:.5s !important; }
+#xt .xt-lights i:nth-child(3n+2) { background:#7fe0a3 !important; box-shadow:0 0 10px 2px rgba(127,224,163,.8); animation-delay:1s !important; }
+@keyframes xtBlink { 0%,100% { opacity:1; } 50% { opacity:.35; } }
+#xt .xt-hero .xt-wrap { z-index:3 !important; }
+#xt .xt-label { display:inline-block !important; font:600 13px/1 'Oswald',sans-serif !important; letter-spacing:3px !important; text-transform:uppercase !important; color:var(--gold2) !important; margin:4px 0 8px !important; }
+#xt h1 { font:800 35px/1.08 'Playfair Display',Georgia,serif !important; color:#fff !important; text-wrap:balance !important; }
+#xt h1 em { display:block !important; font-style:italic !important; color:var(--gold2) !important; }
+#xt .xt-sub { margin:8px auto 0 !important; font:500 16px/1.35 'Golos Text',sans-serif !important; color:rgba(255,255,255,.88) !important; max-width:460px !important; }
+#xt .xt-sub b { color:#fff !important; }
+#xt .xt-stage { position:relative !important; isolation:isolate !important; max-width:440px !important; margin:14px auto 0 !important; padding:18px 8px 10px !important; border-radius:22px !important; background:radial-gradient(120% 80% at 50% 0%, #fff, #fff6e6 70%, #f8e7c6) !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); box-shadow:0 24px 46px -22px rgba(0,0,0,.65); }
+#xt .xt-row { display:flex !important; align-items:flex-end !important; justify-content:center !important; }
+#xt .xt-row img { mix-blend-mode:multiply !important; }
+#xt .xt-row .xt-hm { width:29% !important; margin-right:-3% !important; }
+#xt .xt-row .xt-lr { width:46% !important; position:relative !important; z-index:2 !important; }
+#xt .xt-row .xt-bn { width:29% !important; margin-left:-3% !important; }
+#xt .xt-badge { position:absolute !important; z-index:4 !important; right:-8px !important; top:-16px !important; width:92px !important; height:92px !important; border-radius:50% !important; background:radial-gradient(circle at 35% 30%,#ef2c47,#a30c24) !important; color:#fff !important; display:flex !important; flex-direction:column !important; align-items:center !important; justify-content:center !important; border-width:3px !important; border-style:solid !important; border-color:var(--gold2); transform:rotate(9deg); box-shadow:0 10px 20px -8px rgba(0,0,0,.6); animation:xtWob 4s ease-in-out infinite !important; }
+#xt .xt-badge small { font:600 11px/1 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; }
+#xt .xt-badge b { font:700 25px/1 'Oswald',sans-serif !important; margin-top:3px !important; color:var(--gold2) !important; }
+@keyframes xtWob { 0%,100% { transform:rotate(9deg) scale(1); } 50% { transform:rotate(3deg) scale(1.06); } }
+#xt .xt-ltd { position:absolute !important; z-index:4 !important; left:-8px !important; top:-12px !important; background:var(--gold2) !important; color:var(--pine2) !important; font:700 12px/1 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; padding:7px 11px !important; border-radius:6px !important; transform:rotate(-6deg); box-shadow:0 6px 14px -6px rgba(0,0,0,.6); }
+#xt .xt-gift { display:inline-flex !important; align-items:center !important; gap:4px !important; background:#fff !important; border-width:1.5px !important; border-style:solid !important; border-color:var(--red); border-radius:99px !important; padding:3px 10px 3px 3px !important; font:700 12px/1 'Oswald',sans-serif !important; letter-spacing:.8px !important; text-transform:uppercase !important; color:var(--red) !important; box-shadow:0 6px 14px -8px rgba(0,0,0,.5); }
+#xt .xt-gift img { width:30px !important; height:30px !important; mix-blend-mode:multiply !important; }
+#xt .xt-ml { display:flex !important; align-items:center !important; justify-content:center !important; flex-wrap:wrap !important; gap:8px !important; margin-top:8px !important; font:600 12.5px/1 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; color:var(--pine) !important; }
+#xt .xt-price { display:flex !important; align-items:center !important; justify-content:center !important; gap:10px !important; margin:14px 0 0 !important; }
+#xt .xt-price span { font:600 13px/1.2 'Oswald',sans-serif !important; letter-spacing:1.5px !important; text-transform:uppercase !important; text-align:right !important; color:rgba(255,255,255,.85) !important; }
+#xt .xt-price b { font:700 46px/1 'Oswald',sans-serif !important; color:var(--pine2) !important; background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; padding:5px 14px 3px !important; border-radius:12px !important; box-shadow:0 8px 18px -8px rgba(0,0,0,.6); }
+#xt .xt-hero .xt-btnw { margin-top:14px !important; }
+#xt .xt-chips { display:grid !important; grid-template-columns:repeat(3,1fr) !important; gap:7px !important; max-width:480px !important; margin:12px auto 0 !important; }
+#xt .xt-chips div { display:flex !important; flex-direction:column !important; align-items:center !important; gap:3px !important; padding:8px 4px !important; border-radius:12px !important; background:rgba(255,255,255,.08) !important; border-width:1px !important; border-style:solid !important; border-color:rgba(243,213,140,.35); font:600 11.5px/1.25 'Golos Text',sans-serif !important; color:#fff !important; }
+#xt .xt-chips i { font-size:18px !important; line-height:1 !important; }
+
+/* ---------- разделител (бонбон-бастунче) ---------- */
+#xt .xt-cane { display:flex !important; align-items:center !important; gap:10px !important; max-width:520px !important; margin:6px auto !important; padding:0 16px !important; }
+#xt .xt-cane::before, #xt .xt-cane::after { content:'' !important; flex:1 !important; height:8px !important; border-radius:99px !important; background:repeating-linear-gradient(135deg,var(--red) 0 9px,#fff 9px 18px) !important; box-shadow:inset 0 0 0 1px rgba(200,16,46,.25); }
+#xt .xt-cane i { font-size:20px !important; line-height:1 !important; }
+
+/* ---------- секции ---------- */
+#xt .xt-sec { padding:24px 0 30px !important; position:relative !important; }
+#xt .xt-card { position:relative !important; background:#fff !important; border-radius:20px !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.45); box-shadow:0 16px 36px -24px rgba(60,30,0,.45); }
+
+/* без да се чудиш */
+#xt .xt-who { display:grid !important; gap:10px !important; margin-top:16px !important; }
+#xt .xt-who .xt-card { display:flex !important; align-items:center !important; gap:14px !important; padding:14px 16px !important; text-align:left !important; }
+#xt .xt-who i { flex:none !important; width:52px !important; height:52px !important; border-radius:50% !important; display:flex !important; align-items:center !important; justify-content:center !important; font-size:26px !important; background:linear-gradient(180deg,#fff4df,#f6e2b8) !important; border-width:1.5px !important; border-style:solid !important; border-color:var(--gold); }
+#xt .xt-who b { display:block !important; font:700 19px/1.2 'Playfair Display',Georgia,serif !important; color:var(--pine) !important; }
+#xt .xt-who span { font-size:14px !important; color:var(--muted) !important; line-height:1.4 !important; }
+
+/* ароматите */
+#xt .xt-grp { margin:18px 0 10px !important; font:600 14px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; text-transform:uppercase !important; color:var(--pine) !important; }
+#xt .xt-pf { display:grid !important; gap:10px !important; }
+#xt .xt-pf .xt-card { display:flex !important; gap:12px !important; padding:12px !important; text-align:left !important; align-items:flex-start !important; }
+#xt .xt-pimg { flex:none !important; width:92px !important; height:124px !important; border-radius:14px !important; background:#fff !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.35); display:flex !important; align-items:center !important; justify-content:center !important; overflow:hidden !important; }
+#xt .xt-pimg img { width:100% !important; height:100% !important; object-fit:contain !important; }
+#xt .xt-lara { width:35px !important; height:118px !important; background-image:url(https://content.app-sources.com/s/698084040813523351/uploads/Images/ddc979fab335aa32_photo_1-9278260.webp?format=webp) !important; background-size:auto 104% !important; background-repeat:no-repeat !important; }
+#xt .xt-pt b { display:block !important; font:700 20px/1.1 'Playfair Display',Georgia,serif !important; color:var(--ink) !important; }
+#xt .xt-pt small { display:inline-block !important; margin:5px 0 6px !important; font:600 11px/1 'Oswald',sans-serif !important; letter-spacing:1.3px !important; text-transform:uppercase !important; color:#fff !important; background:var(--red) !important; padding:4px 8px !important; border-radius:99px !important; }
+#xt .xt-pf .xt-m small { background:var(--pine) !important; }
+#xt .xt-pt p { font-size:13.5px !important; line-height:1.45 !important; color:var(--muted) !important; }
+#xt .xt-notes { margin-top:7px !important; display:grid !important; gap:3px !important; font-size:12.5px !important; line-height:1.35 !important; color:var(--ink) !important; }
+#xt .xt-notes span { color:var(--gold) !important; font-weight:800 !important; letter-spacing:.5px !important; text-transform:uppercase !important; font-size:11px !important; margin-right:4px !important; }
+#xt .xt-plus { font:700 32px/1 'Oswald',sans-serif !important; color:var(--red) !important; margin:12px 0 2px !important; }
+#xt .xt-sur { display:flex !important; align-items:center !important; gap:14px !important; padding:14px 16px !important; text-align:left !important; border-width:2px !important; border-style:dashed !important; border-color:var(--red); background:linear-gradient(180deg,#fff,#fff3f3) !important; }
+#xt .xt-sur img { flex:none !important; width:84px !important; height:84px !important; mix-blend-mode:multiply !important; animation:xtWob2 3s ease-in-out infinite !important; }
+@keyframes xtWob2 { 0%,100% { transform:rotate(-4deg); } 50% { transform:rotate(4deg) translateY(-3px); } }
+#xt .xt-sur b { display:block !important; font:700 21px/1.15 'Playfair Display',Georgia,serif !important; color:var(--red) !important; }
+#xt .xt-sur span { font-size:14px !important; color:var(--muted) !important; }
+
+/* готов за подаряване */
+#xt .xt-steps { display:grid !important; gap:10px !important; margin-top:16px !important; text-align:left !important; }
+#xt .xt-steps div { display:flex !important; gap:12px !important; align-items:center !important; background:#fff !important; border-radius:16px !important; padding:12px 14px !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.4); }
+#xt .xt-steps i { flex:none !important; width:36px !important; height:36px !important; border-radius:50% !important; background:var(--pine) !important; color:var(--gold2) !important; display:flex !important; align-items:center !important; justify-content:center !important; font:700 17px/1 'Oswald',sans-serif !important; }
+#xt .xt-steps b { display:block !important; font-size:15px !important; color:var(--ink) !important; }
+#xt .xt-steps span { font-size:13.5px !important; color:var(--muted) !important; line-height:1.4 !important; }
+
+/* оферта */
+#xt .xt-offer { margin-top:18px !important; padding:22px 16px 20px !important; color:#fff !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); background:radial-gradient(400px 200px at 50% 0%, rgba(216,172,85,.25), transparent 70%), linear-gradient(180deg,#0e4434,#06271d) !important; overflow:hidden !important; }
+#xt .xt-offer h3 { font:700 26px/1.15 'Playfair Display',Georgia,serif !important; color:#fff !important; }
+#xt .xt-offer .xt-big { display:inline-block !important; margin:12px 0 4px !important; font:700 58px/1 'Oswald',sans-serif !important; color:var(--pine2) !important; background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; padding:6px 18px 3px !important; border-radius:14px !important; box-shadow:0 10px 22px -10px rgba(0,0,0,.7); }
+#xt .xt-offer .xt-per { font-size:13px !important; color:rgba(255,255,255,.75) !important; }
+#xt .xt-pts { display:grid !important; gap:8px !important; max-width:400px !important; margin:16px auto 0 !important; text-align:left !important; }
+#xt .xt-pts div { display:flex !important; gap:10px !important; align-items:center !important; font-weight:600 !important; font-size:15px !important; color:#fff !important; }
+#xt .xt-pts i { flex:none !important; width:24px !important; height:24px !important; border-radius:50% !important; background:var(--gold2) !important; color:var(--pine2) !important; display:flex !important; align-items:center !important; justify-content:center !important; font-size:13px !important; font-weight:800 !important; }
+#xt .xt-limit { margin:16px auto 0 !important; max-width:420px !important; display:flex !important; gap:10px !important; align-items:center !important; text-align:left !important; background:rgba(200,16,46,.22) !important; border-width:1px !important; border-style:solid !important; border-color:rgba(255,120,135,.55); border-radius:12px !important; padding:10px 12px !important; font-size:13.5px !important; line-height:1.4 !important; color:#fff !important; }
+#xt .xt-limit i { font-size:20px !important; flex:none !important; }
+#xt .xt-offer a.xt-cta { margin-top:16px !important; }
+#xt .xt-offer .xt-safe { color:rgba(255,255,255,.7) !important; }
+
+/* отзиви / въпроси */
+#xt .xt-otz { max-width:720px !important; margin:14px auto 0 !important; border-radius:16px !important; overflow:hidden !important; background:#fff !important; box-shadow:0 18px 40px -20px rgba(60,30,0,.4); }
+#xt .xt-otz iframe { display:block !important; width:100% !important; height:520px !important; border:0 !important; }
+#xt .xt-faq { display:grid !important; gap:8px !important; margin-top:14px !important; text-align:left !important; }
+#xt .xt-faq details { padding:14px 16px !important; border-radius:14px !important; background:#fff !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.45); }
+#xt .xt-faq summary { cursor:pointer !important; list-style:none !important; font-weight:700 !important; font-size:15px !important; color:var(--ink) !important; display:flex !important; justify-content:space-between !important; gap:10px !important; }
+#xt .xt-faq summary::-webkit-details-marker { display:none !important; }
+#xt .xt-faq summary::after { content:'+' !important; color:var(--red) !important; font-size:20px !important; line-height:1 !important; }
+#xt .xt-faq details[open] summary::after { content:'–' !important; }
+#xt .xt-faq p { margin-top:8px !important; font-size:14px !important; color:var(--muted) !important; }
+
+/* финал */
+#xt .xt-final { padding:24px 16px 22px !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); background:linear-gradient(180deg,#fff,#fff6e6) !important; }
+#xt .xt-final .xt-row { max-width:340px !important; margin:12px auto 0 !important; }
+#xt .xt-final .xt-sum { font:600 15px/1.4 'Golos Text',sans-serif !important; color:var(--ink) !important; margin-top:10px !important; }
+#xt .xt-final .xt-big { display:inline-block !important; margin-top:10px !important; font:700 52px/1 'Oswald',sans-serif !important; color:var(--pine2) !important; background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; padding:6px 16px 3px !important; border-radius:14px !important; }
+#xt .xt-foot { margin-top:18px !important; font-size:12.5px !important; color:var(--muted) !important; }
+
+/* залепен бутон (телефон) */
+#xt .xt-sticky { display:none !important; }
+@media (max-width:768px) {
+  #xt { padding-bottom:84px !important; }
+  #xt .xt-sticky { display:block !important; position:fixed !important; left:0 !important; right:0 !important; bottom:0 !important; z-index:999 !important; padding:10px 12px calc(10px + env(safe-area-inset-bottom)) !important; background:rgba(6,39,29,.96) !important; border-top:2px solid var(--gold) !important; box-shadow:0 -8px 20px -10px rgba(0,0,0,.45); transform:translateY(120%); transition:transform .3s !important; }
+  #xt .xt-sticky.xt-on { transform:none; }
+  #xt .xt-sticky a.xt-cta { font-size:18px !important; padding:13px 10px !important; animation:none !important; }
+}
+@media (max-width:768px) { #xt h1 { font-size:32px !important; } }
+@media (max-width:380px) { #xt h1 { font-size:29px !important; } #xt a.xt-cta { font-size:18px !important; letter-spacing:.8px !important; } #xt h2 { font-size:27px !important; } }
+@media (min-width:769px) {
+  #xt h1 { font-size:46px !important; } #xt h2 { font-size:36px !important; }
+  #xt .xt-who { grid-template-columns:repeat(3,1fr) !important; } #xt .xt-who .xt-card { flex-direction:column !important; text-align:center !important; }
+  #xt .xt-pf { grid-template-columns:1fr 1fr !important; }
+}
+@media (prefers-reduced-motion:reduce) { #xt#xt *, #xt#xt *::before, #xt#xt *::after { animation-duration:.001ms !important; animation-iteration-count:1 !important; } }
+
+/* ===== КОЛЕДА 8+4: допълнителни блокове ===== */
+#xt .xt-vis { position:relative !important; height:272px !important; max-width:400px !important; margin:10px auto 0 !important; }
+#xt .xt-ph { position:absolute !important; width:120px !important; height:120px !important; border-radius:16px !important; overflow:hidden !important; background:#fff !important; border-width:4px !important; border-style:solid !important; border-color:#fff; box-shadow:0 14px 26px -12px rgba(0,0,0,.6); }
+#xt .xt-ph img { width:100% !important; height:100% !important; object-fit:cover !important; }
+#xt .xt-p1 { left:8px !important; top:34px !important; transform:rotate(-11deg); }
+#xt .xt-p2 { left:50% !important; top:4px !important; margin-left:-60px !important; z-index:2 !important; }
+#xt .xt-p3 { right:8px !important; top:34px !important; transform:rotate(11deg); }
+#xt .xt-box { position:absolute !important; left:50% !important; bottom:0 !important; width:280px !important; margin-left:-140px !important; z-index:3 !important; filter:drop-shadow(0 16px 20px rgba(0,0,0,.45)) !important; }
+#xt .xt-box svg { display:block !important; width:100% !important; height:auto !important; }
+#xt .xt-q { position:absolute !important; z-index:4 !important; left:0 !important; bottom:20px !important; width:54px !important; height:54px !important; border-radius:14px !important; background:linear-gradient(180deg,#f8dc8f,#c99232) !important; color:var(--pine2) !important; font:800 34px/54px 'Playfair Display',serif !important; transform:rotate(-12deg); box-shadow:0 8px 16px -6px rgba(0,0,0,.6); }
+#xt .xt-blk { padding:16px 14px 18px !important; margin-top:14px !important; }
+#xt .xt-blk h3 { font:700 24px/1.15 'Playfair Display',Georgia,serif !important; color:var(--pine) !important; }
+#xt .xt-mf { display:inline-flex !important; gap:8px !important; margin:8px 0 12px !important; }
+#xt .xt-mf span { font:600 12.5px/1 'Oswald',sans-serif !important; letter-spacing:1.2px !important; text-transform:uppercase !important; padding:7px 12px !important; border-radius:99px !important; background:var(--pine) !important; color:#fff !important; }
+#xt .xt-mf span.xt-f { background:var(--red) !important; }
+#xt .xt-grid { display:grid !important; grid-template-columns:repeat(4,1fr) !important; gap:8px !important; }
+#xt .xt-grid div { position:relative !important; aspect-ratio:1/1 !important; border-radius:12px !important; overflow:hidden !important; background:#f4efe6 !important; box-shadow:0 6px 14px -8px rgba(0,0,0,.35); }
+#xt .xt-grid img { width:100% !important; height:100% !important; object-fit:cover !important; }
+#xt .xt-gb { border-width:2px !important; border-style:dashed !important; border-color:var(--red); background:linear-gradient(180deg,#fff,#fff4f4) !important; }
+#xt .xt-ribbon { position:absolute !important; top:-14px !important; left:50% !important; transform:translateX(-50%) rotate(-2deg); background:var(--red) !important; color:#fff !important; font:700 13px/1 'Oswald',sans-serif !important; letter-spacing:2px !important; padding:7px 14px !important; border-radius:6px !important; white-space:nowrap !important; box-shadow:0 6px 14px -6px rgba(200,16,46,.8); }
+#xt .xt-gb .xt-grid div { outline:2px solid var(--gold2) !important; outline-offset:-2px !important; }
+#xt .xt-gb .xt-grid div::after { content:'🎁' !important; position:absolute !important; right:4px !important; top:4px !important; font-size:15px !important; }
+#xt .xt-duo { display:grid !important; grid-template-columns:1fr 1fr !important; gap:10px !important; margin-top:10px !important; }
+#xt .xt-mini { padding:14px 10px !important; display:flex !important; flex-direction:column !important; align-items:center !important; gap:6px !important; }
+#xt .xt-mini svg { width:96px !important; height:auto !important; }
+#xt .xt-mini b { font:700 17px/1.15 'Playfair Display',Georgia,serif !important; color:var(--pine) !important; }
+#xt .xt-mini span { font-size:12.5px !important; color:var(--muted) !important; line-height:1.35 !important; }
+#xt .xt-qbig { width:78px !important; height:78px !important; border-radius:18px !important; background:linear-gradient(180deg,#f8dc8f,#c99232) !important; color:var(--pine2) !important; font:800 50px/78px 'Playfair Display',serif !important; transform:rotate(-6deg); box-shadow:0 10px 18px -8px rgba(0,0,0,.5); }
+#xt .xt-note { margin:12px auto 0 !important; max-width:560px !important; font-size:12.5px !important; line-height:1.45 !important; color:var(--muted) !important; }
+#xt .xt-eq { display:flex !important; flex-wrap:wrap !important; align-items:center !important; justify-content:center !important; gap:8px !important; margin:10px 0 4px !important; }
+#xt .xt-eq span { font:600 16px/1 'Oswald',sans-serif !important; letter-spacing:.8px !important; text-transform:uppercase !important; padding:10px 12px !important; border-radius:12px !important; background:#fff !important; border-width:1.5px !important; border-style:solid !important; border-color:var(--pine); color:var(--pine) !important; }
+#xt .xt-eq span.xt-r { background:var(--red) !important; color:#fff !important; border-color:var(--red); }
+#xt .xt-eq span.xt-y { background:linear-gradient(180deg,#fbe3a6,#d8ac55) !important; border-color:#c99232; color:var(--pine2) !important; }
+#xt .xt-eq i { font:700 20px/1 'Oswald',sans-serif !important; color:var(--red) !important; }
+#xt .xt-who2 { display:grid !important; grid-template-columns:repeat(3,1fr) !important; gap:8px !important; margin-top:14px !important; }
+#xt .xt-who2 div { background:#fff !important; border-width:1px !important; border-style:solid !important; border-color:rgba(216,172,85,.5); border-radius:14px !important; padding:12px 6px !important; font:600 12.5px/1.3 'Golos Text',sans-serif !important; color:var(--ink) !important; }
+#xt .xt-who2 i { display:block !important; font-size:24px !important; margin-bottom:4px !important; }
+#xt .xt-packs { display:grid !important; gap:10px !important; margin-top:16px !important; }
+#xt .xt-pack { display:flex !important; align-items:center !important; justify-content:space-between !important; gap:10px !important; padding:14px 16px !important; text-align:left !important; }
+#xt .xt-pack b { display:block !important; font:700 19px/1.15 'Playfair Display',Georgia,serif !important; color:var(--pine) !important; }
+#xt .xt-pack span { font-size:13px !important; color:var(--muted) !important; }
+#xt .xt-pack strong { flex:none !important; font:700 26px/1 'Oswald',sans-serif !important; color:var(--pine2) !important; }
+#xt .xt-pack em { display:inline-block !important; margin-left:6px !important; font:700 12px/1 'Oswald',sans-serif !important; letter-spacing:.5px !important; color:#fff !important; background:var(--red) !important; padding:4px 7px !important; border-radius:6px !important; vertical-align:middle !important; }
+#xt .xt-pack.xt-best { border-width:2px !important; border-style:solid !important; border-color:var(--gold); background:linear-gradient(180deg,#fffaf0,#fff3d6) !important; }
+#xt .xt-pack.xt-best .xt-ribbon { top:-12px !important; font-size:11.5px !important; }
+@media (max-width:380px) { #xt .xt-ph { width:104px !important; height:104px !important; } #xt .xt-p2 { margin-left:-52px !important; } #xt .xt-box { width:250px !important; margin-left:-125px !important; } }
+@media (min-width:769px) { #xt .xt-vis { height:330px !important; max-width:520px !important; } #xt .xt-ph { width:156px !important; height:156px !important; } #xt .xt-p2 { margin-left:-78px !important; } #xt .xt-box { width:340px !important; margin-left:-170px !important; } }
+</style>
+
+<div id="xt">
+  <div class="xt-top" aria-hidden="true"><div class="xt-run"><b>🎄 Коледна оферта</b><i>✦</i><em>8 + 4 парфюма подарък</em><i>✦</i><b>Само 28,90 €</b><i>✦</i><em>Подаръци за цялото семейство</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i><b>🎄 Коледна оферта</b><i>✦</i><em>8 + 4 парфюма подарък</em><i>✦</i><b>Само 28,90 €</b><i>✦</i><em>Подаръци за цялото семейство</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i><b>🎄 Коледна оферта</b><i>✦</i><em>8 + 4 парфюма подарък</em><i>✦</i><b>Само 28,90 €</b><i>✦</i><em>Подаръци за цялото семейство</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i><b>🎄 Коледна оферта</b><i>✦</i><em>8 + 4 парфюма подарък</em><i>✦</i><b>Само 28,90 €</b><i>✦</i><em>Подаръци за цялото семейство</em><i>✦</i><b>Плащаш при получаване</b><i>✦</i></div></div>
+
+  <!-- 1. ПЪРВИ ЕКРАН -->
+  <header class="xt-hero" id="xtHero">
+    <div class="xt-snow"></div><div class="xt-snow xt-s2"></div>
+    <div class="xt-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="xt-wrap">
+      <div class="xt-label">🎄 Коледна оферта 🎄</div>
+      <h1>12 парфюма в една кутия <em>подаръци за цялото семейство</em></h1>
+      <p class="xt-sub"><b>8 парфюма + 4 подарък</b> + кутия + подарък изненада – всичко за 28,90 €.</p>
+      <div class="xt-vis" aria-label="Комплект от 12 парфюма в кутия">
+        <div class="xt-ph xt-p1"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-ab39d92cc185749616a9dd75b9bf41312b6c560b404dc765478f2f958251245f_22a373766b1-4375222.webp?format=webp" alt="" width="1200" height="1200"></div>
+        <div class="xt-ph xt-p2"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/IMG_6420-0966253.jpeg?format=webp" alt="" width="1200" height="1200"></div>
+        <div class="xt-ph xt-p3"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/ac8d5db3-07ae-4b97-b11c-b4360791d1c7-2602202.png?format=webp" alt="" width="1200" height="1200"></div>
+        <div class="xt-box"><svg viewBox="0 0 300 175" role="img" aria-label="Кафява кутия за доставка">
+<path d="M40 62 L196 62 L250 34 L94 34 Z" fill="#d8a56c"/><path d="M196 62 L250 34 L250 128 L196 162 Z" fill="#a9733f"/>
+<rect x="40" y="62" width="156" height="100" fill="#c99760"/>
+<rect x="104" y="62" width="26" height="100" fill="#9c6b38" opacity=".38"/><path d="M104 62 L130 62 L184 34 L158 34 Z" fill="#9c6b38" opacity=".38"/>
+<rect x="52" y="86" width="44" height="38" rx="4" fill="#fffaf0"/><rect x="52" y="86" width="44" height="11" rx="3" fill="#c8102e"/>
+<text x="74" y="94.5" font-family="Oswald,Arial" font-size="7" font-weight="700" fill="#fff" text-anchor="middle">КОЛЕДА</text>
+<text x="74" y="110" font-family="Oswald,Arial" font-size="13" font-weight="700" fill="#0b3a2c" text-anchor="middle">12</text>
+<text x="74" y="119.5" font-family="Oswald,Arial" font-size="6" font-weight="700" fill="#0b3a2c" text-anchor="middle">ПАРФЮМА</text>
+<path d="M150 128 l6 -8 l6 8 M156 120 v16 M168 128 l6 -8 l6 8 M174 120 v16" stroke="#6b4422" stroke-width="2.2" fill="none" opacity=".55"/>
+</svg></div>
+        <div class="xt-badge"><small>Само</small><b>28,90 €</b></div>
+        <div class="xt-q" aria-hidden="true">?</div>
+      </div>
+      <div class="xt-price"><span>Целият<br>комплект</span><b>28,90 €</b></div>
+      <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Поръчай за Коледа<small>Плащаш при получаване · доставка с Еконт</small></a></div>
+      <div class="xt-chips">
+        <div><i>🎁</i>8 + 4 парфюма подарък</div>
+        <div><i>🚚</i>Еконт до офис или адрес</div>
+        <div><i>💶</i>Наложен платеж</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. ЕДИН ПОДАРЪК ЗА ВСИЧКИ -->
+  <section class="xt-sec"><div class="xt-wrap">
+    <div class="xt-tag">Коледа без стрес</div>
+    <h2>Един комплект – <em>подаръци за всички</em></h2>
+    <p class="xt-lead">Не обикаляш магазините и не мислиш какво да вземеш на всеки. В една кутия има 12 парфюма – мъжки и дамски – и сам решаваш на кого какво да подариш.</p>
+    <div class="xt-who2">
+      <div><i>💝</i>За нея</div>
+      <div><i>🎩</i>За него</div>
+      <div><i>👨‍👩‍👧</i>За семейството</div>
+      <div><i>🥂</i>За приятели</div>
+      <div><i>💼</i>За колеги</div>
+      <div><i>🎄</i>Под елхата</div>
+    </div>
+    <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Искам коледната кутия<small>12 парфюма · 28,90 €</small></a></div>
+  </div></section>
+
+  <div class="xt-cane" aria-hidden="true"><i>🎄</i></div>
+
+  <!-- 3. КАКВО ИМА В КУТИЯТА -->
+  <section class="xt-sec"><div class="xt-wrap">
+    <div class="xt-tag">Какво има в кутията</div>
+    <h2>Една кутия. 12 аромата. <em>Още повече подаръци!</em></h2>
+    <div class="xt-card xt-blk">
+      <h3>8 парфюма в комплекта</h3>
+      <div class="xt-mf"><span>4 мъжки</span><span class="xt-f">4 дамски</span></div>
+      <div class="xt-grid"><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-ab39d92cc185749616a9dd75b9bf41312b6c560b404dc765478f2f958251245f_22a373766b1-4375222.webp?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/IMG_6420-0966253.jpeg?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/IMG_6419-0966253.jpeg?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/ac8d5db3-07ae-4b97-b11c-b4360791d1c7-2602202.png?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/0-02-05-347e9bbe8edc2701593be6a2dc30e7ff3a9deabb8d623dfe30b5223c34fe5a41_22a3737f0f8-4375217.webp?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/57d5f244-4b0f-4077-b58f-7637d88f165e-2601562.png?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/thumbnails/640x480/Images/3a52da47-83a0-41ed-9748-a554238863ca-0162751.png?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/a0828692-8860-477c-aa45-33aca10b470e-2601992.png?format=webp" alt="" width="600" height="600" loading="lazy"></div></div>
+    </div>
+    <div class="xt-plus">+</div>
+    <div class="xt-card xt-blk xt-gb">
+      <div class="xt-ribbon">🎁 Подарък</div>
+      <h3>4 парфюма подарък</h3>
+      <div class="xt-mf"><span>2 мъжки</span><span class="xt-f">2 дамски</span></div>
+      <div class="xt-grid"><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/7a1ef8e0-bdc3-4b4b-a92a-9f4d4314af7c-2134633.png?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/da53be3e-c482-453e-a82a-2003544798f3-3971838.png?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/81056299-fe5e-4d77-ada0-c74817eb2708-2134598.png?format=webp" alt="" width="600" height="600" loading="lazy"></div><div><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/bc6bb449-efe1-4c05-870d-ea79986f828a-2134623.png?format=webp" alt="" width="600" height="600" loading="lazy"></div></div>
+    </div>
+    <div class="xt-plus">+</div>
+    <div class="xt-duo">
+      <div class="xt-card xt-mini"><svg viewBox="0 0 120 100" aria-hidden="true"><path d="M10 34 L82 34 L104 18 L32 18 Z" fill="#cfa067"/><path d="M82 34 L104 18 L104 76 L82 94 Z" fill="#9f6d3d"/><rect x="10" y="34" width="72" height="60" fill="#c99760"/><rect x="40" y="34" width="12" height="60" fill="#9c6b38" opacity=".45"/><path d="M40 34 L52 34 L74 18 L62 18 Z" fill="#9c6b38" opacity=".45"/></svg><b>Кутия</b><span>Всичко пристига заедно в една кутия.</span></div>
+      <div class="xt-card xt-mini"><div class="xt-qbig" aria-hidden="true">?</div><b>Подарък изненада</b><span>Още един подарък в пратката.</span></div>
+    </div>
+    <p class="xt-note">Парфюмите в комплекта се подбират на случаен принцип според наличността. Показаните изображения са илюстративни и конкретните аромати могат да се различават.</p>
+    <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Поръчай за Коледа<small>Целият комплект – 28,90 €</small></a></div>
+  </div></section>
+
+  <div class="xt-cane" aria-hidden="true"><i>⭐</i></div>
+
+  <!-- 4. ОФЕРТАТА -->
+  <section class="xt-sec"><div class="xt-wrap">
+    <div class="xt-tag">Коледната оферта</div>
+    <h2>Не 8, а цели <em>12 парфюма!</em></h2>
+    <div class="xt-eq">
+      <span>8 парфюма</span><i>+</i><span class="xt-r">4 подарък</span><i>+</i><span>кутия</span><i>+</i><span class="xt-y">изненада</span>
+    </div>
+    <div class="xt-card xt-offer">
+      <h3>Коледната кутия</h3>
+      <div class="xt-big">28,90 €</div>
+      <div class="xt-per">за целия комплект</div>
+      <div class="xt-pts">
+        <div><i>✓</i>4 мъжки + 4 дамски парфюма</div>
+        <div><i>🎁</i>+ 2 мъжки + 2 дамски парфюма подарък</div>
+        <div><i>🎁</i>+ кутия и подарък изненада</div>
+        <div><i>✓</i>Плащаш едва когато получиш пратката</div>
+      </div>
+      <a href="#" class="xt-cta" data-go>Поръчай за Коледа<small>12 парфюма · 28,90 €</small></a>
+      <div class="xt-safe">🚚 Еконт до офис или адрес · 💶 Наложен платеж</div>
+    </div>
+  </div></section>
+
+  <!-- 5. ПОВЕЧЕ КУТИИ -->
+  <section class="xt-sec" style="padding-top:6px !important"><div class="xt-wrap">
+    <div class="xt-tag">Повече подаръци</div>
+    <h2>Вземи повече кутии <em>и спести</em></h2>
+    <p class="xt-lead">Много хора за зарадване? Избираш пакета във формата за поръчка.</p>
+    <div class="xt-packs">
+      <div class="xt-card xt-pack"><div><b>1 кутия</b><span>12 парфюма + изненада</span></div><strong>28,90 €</strong></div>
+      <div class="xt-card xt-pack"><div><b>2 кутии <em>−14%</em></b><span>24 парфюма + 2 изненади</span></div><strong>49,90 €</strong></div>
+      <div class="xt-card xt-pack xt-best"><div class="xt-ribbon">🎁 Най-изгодно</div><div><b>3 кутии <em>−19%</em></b><span>36 парфюма + 3 изненади</span></div><strong>69,90 €</strong></div>
+    </div>
+    <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Избери пакета<small>Плащаш при получаване</small></a></div>
+  </div></section>
+
+  <!-- 6. ИЗНЕНАДАТА -->
+  <section class="xt-sec" style="padding-top:6px !important"><div class="xt-wrap">
+    <div class="xt-card xt-sur"><img src="https://content.app-sources.com/s/698084040813523351/uploads/Images/2458160d-07f8-4d8e-a176-9b5b9a1600b2-7570212.png?format=webp" alt="" width="480" height="480" loading="lazy"><div><b>Има и още една изненада! 🎁</b><span>Освен 12-те парфюма и кутията, към комплекта получаваш и допълнителен подарък изненада.</span></div></div>
+    <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Искам изненадата<small>Идва с комплекта · 28,90 €</small></a></div>
+  </div></section>
+
+  <!-- ОТЗИВИ -->
+  <section class="xt-sec" style="padding-top:8px !important"><div class="xt-wrap">
+    <div class="xt-tag">Отзиви</div>
+    <h2>Какво казват <em>клиентите</em></h2>
+    <p class="xt-lead">Отзиви от клиенти, които вече получиха поръчката си.</p>
+    <div class="xt-otz"><iframe src="https://potvardi.com/otzivi.php?k=97bc78218d48de8b&embed=1" title="Отзиви от клиенти" loading="lazy"></iframe></div>
+    <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Поръчай за Коледа<small>28,90 € · плащаш при получаване</small></a></div>
+  </div></section>
+
+  <!-- ВЪПРОСИ -->
+  <section class="xt-sec" style="padding-top:6px !important"><div class="xt-wrap">
+    <div class="xt-tag">Въпроси</div>
+    <h2>Често задавани <em>въпроси</em></h2>
+    <div class="xt-faq">
+      <details><summary>Мога ли да избера ароматите?</summary><p>Не. Парфюмите в комплекта се подбират на случаен принцип според наличността. Гарантирано получаваш 4 мъжки + 4 дамски парфюма и още 2 мъжки + 2 дамски подарък.</p></details>
+      <details><summary>Подходящ ли е за подарък?</summary><p>Да – в една кутия има подаръци за няколко души. Кутията е обикновена, без подаръчна опаковка – ако искаш, добави панделка или торбичка.</p></details>
+      <details><summary>Как плащам?</summary><p>С наложен платеж – плащаш на куриера, когато получиш пратката.</p></details>
+      <details><summary>Как се доставя и колко струва доставката?</summary><p>С Еконт – до офис или до адрес. Цената на доставката виждаш във формата, преди да потвърдиш поръчката. Поръчай навреме, за да е при теб за празниците.</p></details>
+      <details><summary>Мога ли да поръчам повече от един комплект?</summary><p>Да, и колкото повече вземеш, толкова повече спестяваш: 1 кутия – 28,90 €, 2 кутии – 49,90 € (−14%), 3 кутии – 69,90 € (−19%).</p></details>
+    </div>
+    <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Поръчай за Коледа<small>28,90 € за комплекта</small></a></div>
+  </div></section>
+
+  <div class="xt-cane" aria-hidden="true"><i>🎁</i></div>
+
+  <!-- ФИНАЛ -->
+  <section class="xt-sec" id="xtFinal"><div class="xt-wrap">
+    <div class="xt-card xt-final">
+      <div class="xt-tag">Коледна оферта</div>
+      <h2>Вземи своята <em>коледна кутия!</em></h2>
+      <div class="xt-sum">8 парфюма + 4 подарък + кутия + изненада</div>
+      <div class="xt-big">28,90 €</div>
+      <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Поръчай за Коледа<small>Формата е точно отдолу</small></a></div>
+      <p class="xt-note">Парфюмите в комплекта се подбират на случаен принцип според наличността. Показаните изображения са илюстративни и конкретните аромати могат да се различават.</p>
+    </div>
+  </div></section>
+
+  <div class="xt-sticky" id="xtSticky"><a href="#" class="xt-cta" data-go>🎄 Поръчай · 28,90 €</a></div>
+</div>
+
+<script>
+/* ▼▼▼ НАСТРОЙКИ ▼▼▼
+   XT_CHECKOUT_URL – празно = бутоните плъзгат до чекаута най-долу на същата страница;
+                     иначе пълен адрес на отделна чекаут страница.
+   XT_PIXEL       – true = праща ViewContent и InitiateCheckout към Facebook Pixel (ако е зареден), по веднъж.
+                     Purchase НЕ се праща оттук – него го праща платформата след истинска поръчка.        */
+var XT_CHECKOUT_URL = '';
+var XT_PIXEL = true;
+(function(){
+  var root=document.getElementById('xt'); if(!root) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function co(){ return document.querySelector('.xtc')||document.querySelector('.widget-checkout'); }
+  function px(ev){ try{ if(!XT_PIXEL||!window.fbq) return; var k='xt_'+ev; if(window[k]) return; window[k]=1; fbq('track',ev,{content_name:'Коледна кутия – 12 парфюма',value:28.90,currency:'EUR'}); }catch(e){} }
+  px('ViewContent');
+  root.querySelectorAll('a[data-go]').forEach(function(a){
+    if(XT_CHECKOUT_URL){ a.setAttribute('href',XT_CHECKOUT_URL); a.setAttribute('target','_top'); }
+    a.addEventListener('click',function(e){
+      px('InitiateCheckout');
+      if(XT_CHECKOUT_URL) return;
+      var c=co(); if(!c) return; e.preventDefault();
+      c.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+      setTimeout(function(){ if(Math.abs(c.getBoundingClientRect().top)>40) c.scrollIntoView({behavior:'smooth',block:'start'}); },1200);
+    });
+  });
+  /* залепеният бутон: показва се след първия екран, скрива се при чекаута */
+  var st=document.getElementById('xtSticky'), hero=document.getElementById('xtHero');
+  function onScroll(){ var c=co(), past=hero.getBoundingClientRect().bottom<0, atCo=c&&c.getBoundingClientRect().top<innerHeight*.9&&c.getBoundingClientRect().bottom>0; if(st) st.classList.toggle('xt-on',past&&!atCo); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+})();
+</script>

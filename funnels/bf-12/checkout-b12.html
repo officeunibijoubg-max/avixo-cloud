@@ -646,6 +646,14 @@ select[name="phoneCountryIso"],
 .widget-checkout .cart-container .cart-row .image img {
   border-radius: 8px !important;
 }
+
+/* значки за отстъпка по пакети */
+.widget-checkout .cart-row .bxd-badge{ display:inline-block !important; margin-left:8px !important; padding:3px 8px !important; border-radius:6px !important; background:#d90f1f !important; color:#fff !important; font:700 12px/1.2 'Oswald',Arial,sans-serif !important; letter-spacing:.5px !important; vertical-align:middle !important; transform:rotate(-2deg); }
+.widget-checkout .cart-row .bxd-badge.bxd-best{ background:#ffd21a !important; color:#111 !important; }
+.widget-checkout .cart-row .bxd-save{ display:block !important; margin-top:3px !important; font:600 12px/1.3 'Golos Text',Arial,sans-serif !important; color:#1fa463 !important; }
+.widget-checkout .cart-row .bxd-old{ display:block !important; font-size:12px !important; font-weight:500 !important; color:#999 !important; text-decoration:line-through !important; }
+.widget-checkout .cart-row.bxd-gift{ position:relative !important; outline:2px solid #ffd21a !important; outline-offset:-2px !important; border-radius:12px !important; margin-top:16px !important; background:#fffbea !important; }
+.widget-checkout .cart-row .bxd-ribbon{ position:absolute !important; top:-12px !important; left:50% !important; transform:translateX(-50%) rotate(-1.5deg); z-index:3 !important; white-space:nowrap !important; padding:5px 12px !important; border-radius:6px !important; background:#d90f1f !important; color:#fff !important; font:700 12px/1.1 'Oswald',Arial,sans-serif !important; letter-spacing:1px !important; text-transform:uppercase !important; box-shadow:0 6px 14px -6px rgba(217,15,31,.8) !important; pointer-events:none !important; }
 </style>
 
 <div class="bxc">
@@ -664,7 +672,7 @@ select[name="phoneCountryIso"],
     <div class="bxc-set">
       <div class="bxc-set-name">8 парфюма + <em>4 подарък</em><br>+ кутия + изненада</div>
       <div class="bxc-set-price">28,90 €</div>
-      <div class="bxc-qty">Можеш да поръчаш и повече комплекти: <b>2&nbsp;–&nbsp;57,80&nbsp;€</b> · <b>3&nbsp;–&nbsp;86,70&nbsp;€</b>. Цената на доставката се показва във формата преди потвърждение.</div>
+      <div class="bxc-qty">Вземи повече и спести: <b>2&nbsp;кутии&nbsp;–&nbsp;49,90&nbsp;€ (−14%)</b> · <b>3&nbsp;кутии&nbsp;–&nbsp;69,90&nbsp;€ (−19%)</b>. Цената на доставката се показва във формата преди потвърждение.</div>
     </div>
     <div class="bxc-cod"><i>💶</i><div><b>Наложен платеж</b><span>Без карта и без предплащане – плащаш на куриера при получаване.</span></div></div>
     <p class="bxc-dis">Парфюмите се подбират на случаен принцип според наличността. Не се предлага избор на конкретни аромати.</p>
@@ -740,6 +748,36 @@ select[name="phoneCountryIso"],
   (function tick(){
     var ok=placeBottom(); phoneBG(); codDefault(); noSurprise(); agreeBox();
     if(++tries<20&&!(ok&&tries>6)) setTimeout(tick,500);
+  })();
+})();
+
+/* ОТСТЪПКИ ПО ПАКЕТИ: значка с %, зачеркната стара цена и „спестяваш“ */
+(function(){
+  var D={'2':{old:'57.80',save:'7,90',pct:'−14%'},'3':{old:'86.70',save:'16,80',pct:'−19%',best:1}};
+  function run(){
+    document.querySelectorAll('.widget-checkout .cart-row').forEach(function(r){
+      var h=r.querySelector('.product-info h4'); if(!h||h.querySelector('.bxd-badge')) return;
+      var m=h.textContent.match(/(\d)\s*кути/); if(!m||!D[m[1]]) return; var d=D[m[1]];
+      var b=document.createElement('span'); b.className='bxd-badge'+(d.best?' bxd-best':''); b.textContent=d.pct+(d.best?' · Най-изгодно':''); h.appendChild(b);
+      if(d.best){ r.classList.add('bxd-gift'); var g=document.createElement('span'); g.className='bxd-ribbon'; g.textContent='🎁 Най-купуван за подарък'; r.insertBefore(g,r.firstChild); }
+      var sv=document.createElement('span'); sv.className='bxd-save'; sv.textContent='Спестяваш '+d.save+' €'; h.appendChild(sv);
+      var t=r.querySelector('.row-total'); if(t&&!t.querySelector('.bxd-old')){ var o=document.createElement('span'); o.className='bxd-old'; o.textContent=d.old+'€'; t.insertBefore(o,t.firstChild); }
+    });
+  }
+  run(); new MutationObserver(run).observe(document.body,{childList:true,subtree:true});
+})();
+
+/* ПО ПОДРАЗБИРАНЕ: избран е пакетът „1 кутия“ (веднъж при зареждане, ако клиентът още не е избирал) */
+(function(){
+  var done=false, tries=0;
+  document.addEventListener('click',function(e){ if(e.isTrusted&&e.target.closest&&e.target.closest('.widget-checkout .cart-row')) done=true; },true);
+  (function pick(){
+    if(done||tries++>40) return;
+    var rows=[].slice.call(document.querySelectorAll('.widget-checkout .cart-row'));
+    var r1=rows.filter(function(r){ var h=r.querySelector('.product-info h4'); return h&&/1\s*кутия/.test(h.textContent); })[0];
+    if(!r1){ setTimeout(pick,250); return; }
+    if(!/\bchecked\b/.test(r1.className)) r1.click();
+    done=true;
   })();
 })();
 </script>
