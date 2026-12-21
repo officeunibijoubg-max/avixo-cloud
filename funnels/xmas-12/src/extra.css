@@ -46,3 +46,10 @@
 #xt .xt-pack.xt-best .xt-ribbon { top:-12px; font-size:11.5px; }
 @media (max-width:380px) { #xt .xt-ph { width:104px; height:104px; } #xt .xt-p2 { margin-left:-52px; } #xt .xt-box { width:250px; margin-left:-125px; } }
 @media (min-width:769px) { #xt .xt-vis { height:330px; max-width:520px; } #xt .xt-ph { width:156px; height:156px; } #xt .xt-p2 { margin-left:-78px; } #xt .xt-box { width:340px; margin-left:-170px; } }
+
+/* ===== коледните банери (линковете са в XT_BANNERS) ===== */
+#xt a.xt-ban { display:block; max-width:540px; margin:12px auto 14px; border-radius:18px; overflow:hidden; border:2px solid var(--gold); box-shadow:0 22px 44px -22px rgba(0,0,0,.6); text-decoration:none; background:#2a0610; }
+#xt a.xt-ban img { display:block; width:100%; height:auto; aspect-ratio:1199/1312; max-width:none; }
+#xt .xt-hasban .xt-sub, #xt .xt-hasban .xt-vis, #xt .xt-hasban .xt-blk, #xt .xt-hasban .xt-plus, #xt .xt-hasban .xt-duo { display:none; }
+#xt .xt-hero.xt-hasban h1 { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+#xt .xt-final a.xt-ban { margin-top:6px; box-shadow:none; }

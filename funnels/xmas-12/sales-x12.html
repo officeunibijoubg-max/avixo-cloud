@@ -211,6 +211,13 @@
 #xt .xt-pack.xt-best .xt-ribbon { top:-12px !important; font-size:11.5px !important; }
 @media (max-width:380px) { #xt .xt-ph { width:104px !important; height:104px !important; } #xt .xt-p2 { margin-left:-52px !important; } #xt .xt-box { width:250px !important; margin-left:-125px !important; } }
 @media (min-width:769px) { #xt .xt-vis { height:330px !important; max-width:520px !important; } #xt .xt-ph { width:156px !important; height:156px !important; } #xt .xt-p2 { margin-left:-78px !important; } #xt .xt-box { width:340px !important; margin-left:-170px !important; } }
+
+/* ===== коледните банери (линковете са в XT_BANNERS) ===== */
+#xt a.xt-ban { display:block !important; max-width:540px !important; margin:12px auto 14px !important; border-radius:18px !important; overflow:hidden !important; border-width:2px !important; border-style:solid !important; border-color:var(--gold); box-shadow:0 22px 44px -22px rgba(0,0,0,.6); text-decoration:none !important; background:#2a0610 !important; }
+#xt a.xt-ban img { display:block !important; width:100% !important; height:auto !important; aspect-ratio:1199/1312 !important; max-width:none !important; }
+#xt .xt-hasban .xt-sub, #xt .xt-hasban .xt-vis, #xt .xt-hasban .xt-blk, #xt .xt-hasban .xt-plus, #xt .xt-hasban .xt-duo { display:none !important; }
+#xt .xt-hero.xt-hasban h1 { position:absolute !important; width:1px !important; height:1px !important; overflow:hidden !important; clip:rect(0,0,0,0) !important; white-space:nowrap !important; }
+#xt .xt-final a.xt-ban { margin-top:6px !important; box-shadow:none; }
 </style>
 
 <div id="xt">
@@ -222,6 +229,7 @@
     <div class="xt-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="xt-wrap">
       <div class="xt-label">🎄 Коледна оферта 🎄</div>
+      <a href="#" class="xt-ban" data-go data-ban="0" aria-label="Поръчай коледната кутия"><img alt="Коледна оферта: вземи 8 парфюма и получи още 4 подарък – 12 парфюма + кутия + изненада, само 28,90 €" width="1199" height="1312"></a>
       <h1>12 парфюма в една кутия <em>подаръци за цялото семейство</em></h1>
       <p class="xt-sub"><b>8 парфюма + 4 подарък</b> + кутия + подарък изненада – всичко за 28,90 €.</p>
       <div class="xt-vis" aria-label="Комплект от 12 парфюма в кутия">
@@ -273,6 +281,7 @@
   <section class="xt-sec"><div class="xt-wrap">
     <div class="xt-tag">Какво има в кутията</div>
     <h2>Една кутия. 12 аромата. <em>Още повече подаръци!</em></h2>
+    <a href="#" class="xt-ban" data-go data-ban="1" aria-label="Поръчай коледната кутия"><img alt="Какво има в коледната кутия: 8 парфюма + 4 парфюма подарък + кутия + подарък изненада" width="1199" height="1312" loading="lazy"></a>
     <div class="xt-card xt-blk">
       <h3>8 парфюма в комплекта</h3>
       <div class="xt-mf"><span>4 мъжки</span><span class="xt-f">4 дамски</span></div>
@@ -303,6 +312,7 @@
     <div class="xt-eq">
       <span>8 парфюма</span><i>+</i><span class="xt-r">4 подарък</span><i>+</i><span>кутия</span><i>+</i><span class="xt-y">изненада</span>
     </div>
+    <a href="#" class="xt-ban" data-go data-ban="2" aria-label="Поръчай коледната кутия"><img alt="Коледната кутия: 12 парфюма + кутия + изненада за 28,90 €" width="1199" height="1312" loading="lazy"></a>
     <div class="xt-card xt-offer">
       <h3>Коледната кутия</h3>
       <div class="xt-big">28,90 €</div>
@@ -367,6 +377,7 @@
     <div class="xt-card xt-final">
       <div class="xt-tag">Коледна оферта</div>
       <h2>Вземи своята <em>коледна кутия!</em></h2>
+      <a href="#" class="xt-ban" data-go data-ban="3" aria-label="Поръчай коледната кутия"><img alt="Вземи своята коледна кутия: 8 парфюма + 4 подарък + кутия + изненада за 28,90 €" width="1199" height="1312" loading="lazy"></a>
       <div class="xt-sum">8 парфюма + 4 подарък + кутия + изненада</div>
       <div class="xt-big">28,90 €</div>
       <div class="xt-btnw"><a href="#" class="xt-cta" data-go>Поръчай за Коледа<small>Формата е точно отдолу</small></a></div>
@@ -378,6 +389,25 @@
 </div>
 
 <script>
+/* ▼▼▼ КОЛЕДНИТЕ БАНЕРИ ▼▼▼  Качи банерите в ConvertBuilder и сложи линковете им тук.
+   1 – първи екран (червено-златен), 2 – „Какво има в кутията“ (снежен),
+   3 – офертата (тъмносин), 4 – финал (с камбанките).
+   Празен линк = банерът не се показва и остават снимките/кутията.        */
+var XT_BANNERS = [
+  '',  /* 1 */
+  '',  /* 2 */
+  '',  /* 3 */
+  ''   /* 4 */
+];
+(function(){
+  document.querySelectorAll('#xt [data-ban]').forEach(function(a){
+    var u=(XT_BANNERS[+a.getAttribute('data-ban')]||'').trim(), sec=a.closest('section,header');
+    if(!u){ a.style.setProperty('display','none','important'); return; }
+    var img=a.querySelector('img'); img.src=u; if(sec) sec.classList.add('xt-hasban');
+    img.addEventListener('error',function(){ a.style.setProperty('display','none','important'); if(sec) sec.classList.remove('xt-hasban'); });
+  });
+})();
+
 /* ▼▼▼ НАСТРОЙКИ ▼▼▼
    XT_CHECKOUT_URL – празно = бутоните плъзгат до чекаута най-долу на същата страница;
                      иначе пълен адрес на отделна чекаут страница.

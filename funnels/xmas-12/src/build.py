@@ -24,7 +24,27 @@ extra=open(S+'xt/body.html').read()
 body=open(S+'xt/page.html').read()
 js=X[X.index('<script>'):]
 js=js.replace('XM_','XT_').replace("'xm'","'xt'").replace('xm-','xt-').replace('.xmc','.xtc').replace("getElementById('xm')","getElementById('xt')")
-js=re.sub(r'\bxm([A-Z])',r'xt\1',js).replace("'xm_'","'xt_'").replace('Коледен комплект – 5 парфюма','Коледна кутия – 12 парфюма').replace('value:29.90','value:28.90')
+js=re.sub(r'\bxm([A-Z])',r'xt\1',js)
+BANJS="""/* ▼▼▼ КОЛЕДНИТЕ БАНЕРИ ▼▼▼  Качи банерите в ConvertBuilder и сложи линковете им тук.
+   1 – първи екран (червено-златен), 2 – „Какво има в кутията“ (снежен),
+   3 – офертата (тъмносин), 4 – финал (с камбанките).
+   Празен линк = банерът не се показва и остават снимките/кутията.        */
+var XT_BANNERS = [
+  '',  /* 1 */
+  '',  /* 2 */
+  '',  /* 3 */
+  ''   /* 4 */
+];
+(function(){
+  document.querySelectorAll('#xt [data-ban]').forEach(function(a){
+    var u=(XT_BANNERS[+a.getAttribute('data-ban')]||'').trim(), sec=a.closest('section,header');
+    if(!u){ a.style.setProperty('display','none','important'); return; }
+    var img=a.querySelector('img'); img.src=u; if(sec) sec.classList.add('xt-hasban');
+    img.addEventListener('error',function(){ a.style.setProperty('display','none','important'); if(sec) sec.classList.remove('xt-hasban'); });
+  });
+})();
+"""
+js=js.replace('<script>','<script>\n'+BANJS,1).replace("'xm_'","'xt_'").replace('Коледен комплект – 5 парфюма','Коледна кутия – 12 парфюма').replace('value:29.90','value:28.90')
 head='''<!-- =====================================================================
      КОЛЕДА · 8 ПАРФЮМА + 4 ПОДАРЪК + КУТИЯ + ИЗНЕНАДА · 28,90 € — ЛЕНДИНГ
      Един HTML (code) блок най-отгоре. Префикс xt-. Чекаутът е най-долу на същата страница.
