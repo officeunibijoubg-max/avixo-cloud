@@ -28,12 +28,13 @@ js=re.sub(r'\bxm([A-Z])',r'xt\1',js)
 BANJS="""/* ▼▼▼ КОЛЕДНИТЕ БАНЕРИ ▼▼▼  Качи банерите в ConvertBuilder и сложи линковете им тук.
    1 – първи екран (червено-златен), 2 – „Какво има в кутията“ (снежен),
    3 – офертата (тъмносин), 4 – финал (с камбанките).
-   Празен линк = банерът не се показва и остават снимките/кутията.        */
+   Банерите вече са вградени в кода. Ако ги качиш в ConvertBuilder, можеш да сложиш линка вместо дългия текст.
+   Празно = този банер не се показва.        */
 var XT_BANNERS = [
-  '',  /* 1 */
-  '',  /* 2 */
-  '',  /* 3 */
-  ''   /* 4 */
+  'BAN0',  /* 1 */
+  'BAN1',  /* 2 */
+  'BAN2',  /* 3 */
+  'BAN3'   /* 4 */
 ];
 (function(){
   document.querySelectorAll('#xt [data-ban]').forEach(function(a){
@@ -64,13 +65,16 @@ BOX='''<svg viewBox="0 0 300 175" role="img" aria-label="Кафява кутия
 <path d="M150 128 l6 -8 l6 8 M156 120 v16 M168 128 l6 -8 l6 8 M174 120 v16" stroke="#6b4422" stroke-width="2.2" fill="none" opacity=".55"/>
 </svg>'''
 BOXMINI='<svg viewBox="0 0 120 100" aria-hidden="true"><path d="M10 34 L82 34 L104 18 L32 18 Z" fill="#cfa067"/><path d="M82 34 L104 18 L104 76 L82 94 Z" fill="#9f6d3d"/><rect x="10" y="34" width="72" height="60" fill="#c99760"/><rect x="40" y="34" width="12" height="60" fill="#9c6b38" opacity=".45"/><path d="M40 34 L52 34 L74 18 L62 18 Z" fill="#9c6b38" opacity=".45"/></svg>'
+import json
+BN=json.load(open(S+'xt/bans640.json'))
+for i,bn in enumerate(BN): t=t.replace("'BAN%d'"%i,"'"+bn['url']+"'")
 t=t.replace('<!--BOX-->',BOX).replace('<!--BOXMINI-->',BOXMINI)
 DIS='Парфюмите в комплекта се подбират на случаен принцип според наличността. Показаните изображения са илюстративни и конкретните аромати могат да се различават.'
 t=t.replace('<!--DISCLAIMER-->',DIS)
 grid=lambda ns:''.join(f'<div><img src="{U[n]}" alt="" width="600" height="600" loading="lazy"></div>' for n in ns)
 t=t.replace('<!--GRID8-->',grid(['hum50','dpink','dgold','eclat','bun50','choc','cblack','conf'])).replace('<!--GRID4-->',grid(['inv','eclat2','sav','voro']))
 for k,v in U.items(): t=t.replace('U_'+k+'"',v+'"')
-for k in ['<!--','U_hum50','U_dpink','U_eclat','U_gift','xm-','#xm','XM_','крафт']:
+for k in ['<!--','U_gift','xm-','#xm','XM_','крафт',"'BAN"]:
     body_only=t.split('<style>')[0]+t.split('</style>')[1]
     if k=='<!--': assert not re.search(r'<!--[A-Z0-9]+-->',body_only), re.findall(r'<!--[A-Z0-9]+-->',body_only)
     else: assert k not in t, k
