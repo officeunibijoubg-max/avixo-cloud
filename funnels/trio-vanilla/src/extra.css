@@ -1,0 +1,21 @@
+
+/* ===== ТРОЙНО КОМБО: топъл лукс (еспресо, ванилия, злато) ===== */
+#hv .hv-hero { background:radial-gradient(520px 320px at 50% 14%, rgba(201,154,82,.32), transparent 65%), radial-gradient(500px 360px at 100% 100%, rgba(140,60,20,.35), transparent 60%), linear-gradient(180deg,#2e1d12,#140b06); }
+#hv .hv-snow { opacity:.6; background-image:radial-gradient(1.6px 1.6px at 20px 30px,#f0d49a,transparent),radial-gradient(1.2px 1.2px at 80px 120px,#f0d49a,transparent),radial-gradient(2px 2px at 150px 60px,#f0d49a,transparent),radial-gradient(1.2px 1.2px at 210px 160px,#f0d49a,transparent),radial-gradient(1.6px 1.6px at 260px 20px,#f0d49a,transparent); animation-duration:26s; }
+#hv .hv-snow.hv-s2 { opacity:.3; animation-duration:38s; }
+#hv .hv-hero .hv-wrap { padding-top:14px; }
+#hv a.hv-photo { position:relative; display:block; max-width:440px; margin:14px auto 0; border-radius:20px; overflow:hidden; border:2px solid var(--gold); box-shadow:0 24px 46px -22px rgba(0,0,0,.7); text-decoration:none; background:#1e120a; }
+#hv a.hv-photo > img { display:block; width:100%; height:auto; aspect-ratio:1/1; max-width:none; }
+#hv a.hv-photo .hv-badge { right:10px; top:10px; width:86px; height:86px; }
+#hv a.hv-photo .hv-badge b { font-size:23px; }
+#hv .hv-gpill { position:absolute; left:10px; bottom:10px; display:inline-flex; align-items:center; gap:5px; background:#fff; border:1.5px solid var(--red); border-radius:99px; padding:3px 11px 3px 3px; font:700 12px/1 'Oswald',sans-serif; letter-spacing:.8px; text-transform:uppercase; color:var(--red); box-shadow:0 6px 14px -8px rgba(0,0,0,.6); }
+#hv .hv-gpill img { width:28px; height:28px; mix-blend-mode:multiply; }
+#hv .hv-photo2 { border-width:1.5px; box-shadow:none; margin:14px auto 4px; }
+#hv .hv-c1 { background-image:url(@@PH1@@); background-repeat:no-repeat; background-size:165px 165px; }
+#hv .hv-pimg .hv-crop { width:68px; height:128px; -webkit-mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent); mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent); aspect-ratio:auto; position:static; overflow:visible; }
+#hv .hv-pimg { background:#f6efe6; }
+#hv .hv-cane::before, #hv .hv-cane::after { height:1.5px; background:linear-gradient(90deg,transparent,var(--gold),transparent); box-shadow:none; }
+#hv .hv-cane i { color:var(--gold); font-size:16px; }
+#hv .hv-plus { font:700 32px/1 'Oswald',sans-serif; color:var(--red); margin:14px 0 4px; }
+#hv .hv-offer { background:radial-gradient(400px 200px at 50% 0%, rgba(201,154,82,.25), transparent 70%), linear-gradient(180deg,#2e1d12,#140b06); }
+#hv .hv-sticky { background:rgba(20,11,6,.96); }
